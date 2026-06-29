@@ -1,0 +1,116 @@
+Output dir: /home/thyellas/LnQM_workspace/data/refcode_2026
+Elements:   ['La', 'Ce', 'Pr', 'Nd', 'Sm', 'Eu', 'Gd', 'Tb', 'Dy', 'Ho', 'Er', 'Tm', 'Yb', 'Lu']
+
+[1/14] Starting La ...
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No TLS backend is available
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No TLS backend is available
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No TLS backend is available
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No TLS backend is available
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No functional TLS backend was found
+  [La] raw_hits= 6595  unique_refcodes= 4592  elapsed= 145.3s
+  [La] DONE: wrote 4592 refcodes to /home/thyellas/LnQM_workspace/data/refcode_2026/refcode_La.txt in 154.3s
+  ETA: ~2006s for remaining 13 elements
+
+[2/14] Starting Ce ...
+  [Ce] raw_hits= 6059  unique_refcodes= 3921  elapsed= 187.2s
+  [Ce] DONE: wrote 3921 refcodes to /home/thyellas/LnQM_workspace/data/refcode_2026/refcode_Ce.txt in 187.3s
+  ETA: ~2248s for remaining 12 elements
+
+[3/14] Starting Pr ...
+  [Pr] raw_hits= 3633  unique_refcodes= 2537  elapsed= 137.3s
+  [Pr] DONE: wrote 2537 refcodes to /home/thyellas/LnQM_workspace/data/refcode_2026/refcode_Pr.txt in 137.3s
+  ETA: ~1510s for remaining 11 elements
+
+[4/14] Starting Nd ...
+  [Nd] raw_hits= 6548  unique_refcodes= 4585  elapsed= 146.7s
+  [Nd] DONE: wrote 4585 refcodes to /home/thyellas/LnQM_workspace/data/refcode_2026/refcode_Nd.txt in 146.8s
+  ETA: ~1468s for remaining 10 elements
+
+[5/14] Starting Sm ...
+  [Sm] raw_hits= 6656  unique_refcodes= 4839  elapsed= 203.1s
+  [Sm] DONE: wrote 4839 refcodes to /home/thyellas/LnQM_workspace/data/refcode_2026/refcode_Sm.txt in 203.2s
+  ETA: ~1829s for remaining 9 elements
+
+[6/14] Starting Eu ...
+  [Eu] raw_hits=10555  unique_refcodes= 7297  elapsed= 232.5s
+  [Eu] DONE: wrote 7297 refcodes to /home/thyellas/LnQM_workspace/data/refcode_2026/refcode_Eu.txt in 232.6s
+  ETA: ~1861s for remaining 8 elements
+
+[7/14] Starting Gd ...
+  [Gd] raw_hits= 9463  unique_refcodes= 5545  elapsed= 229.6s
+  [Gd] DONE: wrote 5545 refcodes to /home/thyellas/LnQM_workspace/data/refcode_2026/refcode_Gd.txt in 229.7s
+  ETA: ~1608s for remaining 7 elements
+
+[8/14] Starting Tb ...
+  [Tb] raw_hits= 8018  unique_refcodes= 5481  elapsed= 343.2s
+  [Tb] DONE: wrote 5481 refcodes to /home/thyellas/LnQM_workspace/data/refcode_2026/refcode_Tb.txt in 343.3s
+  ETA: ~2060s for remaining 6 elements
+
+[9/14] Starting Dy ...
+  [Dy] raw_hits=12684  unique_refcodes= 7418  elapsed= 269.1s
+  [Dy] DONE: wrote 7418 refcodes to /home/thyellas/LnQM_workspace/data/refcode_2026/refcode_Dy.txt in 269.3s
+  ETA: ~1346s for remaining 5 elements
+
+[10/14] Starting Ho ...
+  [Ho] raw_hits= 3072  unique_refcodes= 2027  elapsed= 289.5s
+  [Ho] DONE: wrote 2027 refcodes to /home/thyellas/LnQM_workspace/data/refcode_2026/refcode_Ho.txt in 289.6s
+  ETA: ~1158s for remaining 4 elements
+
+[11/14] Starting Er ...
+  [Er] raw_hits= 5379  unique_refcodes= 3571  elapsed= 159.9s
+  [Er] DONE: wrote 3571 refcodes to /home/thyellas/LnQM_workspace/data/refcode_2026/refcode_Er.txt in 160.0s
+  ETA: ~480s for remaining 3 elements
+
+[12/14] Starting Tm ...
+  [Tm] raw_hits= 1259  unique_refcodes=  913  elapsed=  98.2s
+  [Tm] DONE: wrote 913 refcodes to /home/thyellas/LnQM_workspace/data/refcode_2026/refcode_Tm.txt in 98.2s
+  ETA: ~196s for remaining 2 elements
+
+[13/14] Starting Yb ...
+  [Yb] raw_hits= 6421  unique_refcodes= 4629  elapsed= 101.5s
+  [Yb] DONE: wrote 4629 refcodes to /home/thyellas/LnQM_workspace/data/refcode_2026/refcode_Yb.txt in 101.6s
+  ETA: ~102s for remaining 1 elements
+
+[14/14] Starting Lu ...
+  [Lu] raw_hits= 2759  unique_refcodes= 2009  elapsed=  83.6s
+  [Lu] DONE: wrote 2009 refcodes to /home/thyellas/LnQM_workspace/data/refcode_2026/refcode_Lu.txt in 83.6s
+
+
+============================================================
+Summary
+============================================================
+Element    Refcodes   Time (s)
+La             4592      154.3
+Ce             3921      187.3
+Pr             2537      137.3
+Nd             4585      146.8
+Sm             4839      203.2
+Eu             7297      232.6
+Gd             5545      229.7
+Tb             5481      343.3
+Dy             7418      269.3
+Ho             2027      289.6
+Er             3571      160.0
+Tm              913       98.2
+Yb             4629      101.6
+Lu             2009       83.6
+
+Total elapsed: 2637.0s (43.9 min)
+Files written to: /home/thyellas/LnQM_workspace/data/refcode_2026

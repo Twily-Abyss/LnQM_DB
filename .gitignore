@@ -1,0 +1,23 @@
+# Ignore CSD installation artifacts and broken symlinks
+# (refcode_2026/*.py are symlinks into scripts/ — they're operational, not source-of-truth)
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Local secrets / credentials
+*.env
+.env
