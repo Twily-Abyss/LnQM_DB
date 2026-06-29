@@ -1,0 +1,132 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_TOVLAR
+_chemical_formula_moiety         'C27 H58 O2 Si4 Yb1'
+_chemical_name_systematic        
+(\h^5^-Pentamethyl-cyclopentadienyl)-tris(trimethylsilyl)silyl-bis(tetrahydrofuran)-ytterbium(ii)
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/n'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2yn'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2-z
+3 -x,-y,-z
+4 1/2+x,1/2-y,1/2+z
+_cell_length_a                   11.848(3)
+_cell_length_b                   17.039(4)
+_cell_length_c                   18.098(9)
+_cell_angle_alpha                90
+_cell_angle_beta                 103.04(3)
+_cell_angle_gamma                90
+_cell_volume                     3559.37
+_exptl_crystal_colour            orange
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Yb1 Yb 0.13986(4) 0.28690(3) 0.84141(3)
+Si1 Si -0.0956(2) 0.2249(2) 0.8525(2)
+Si2 Si -0.1368(5) 0.0941(4) 0.8136(4)
+Si3 Si -0.2621(6) 0.2876(5) 0.7861(7)
+Si4 Si -0.1204(8) 0.2225(6) 0.9772(6)
+O1 O 0.1690(7) 0.2073(5) 0.7387(6)
+O2 O 0.2722(8) 0.2062(7) 0.9264(6)
+C1 C 0.2243(19) 0.4225(9) 0.9028(9)
+C2 C 0.2973(11) 0.4012(8) 0.8539(10)
+C3 C 0.2312(16) 0.4048(8) 0.7794(10)
+C4 C 0.1235(13) 0.4287(10) 0.7826(12)
+C5 C 0.1189(15) 0.4411(9) 0.8542(15)
+C6 C 0.2674(34) 0.4333(13) 0.9874(11)
+C7 C 0.4259(14) 0.3836(12) 0.8773(19)
+C8 C 0.2856(28) 0.3893(14) 0.7101(14)
+C9 C 0.0311(24) 0.4449(15) 0.7107(18)
+C10 C 0.0183(21) 0.4736(10) 0.8829(22)
+C11 C 0.0825(13) 0.1983(10) 0.6722(9)
+C12 C 0.1078(16) 0.1243(11) 0.6332(10)
+C13 C 0.2343(17) 0.1196(10) 0.6589(12)
+C14 C 0.2633(17) 0.1595(16) 0.7315(13)
+C15 C 0.4087(45) 0.1956(25) 0.9494(28)
+C16 C 0.4205(33) 0.1148(24) 0.9850(21)
+C17 C 0.2949(43) 0.1002(28) 0.9774(32)
+C18 C 0.2677(47) 0.1834(38) 1.0017(42)
+C19 C -0.2323(16) 0.0387(9) 0.8664(11)
+C20 C 0.0025(14) 0.0358(9) 0.8289(13)
+C21 C -0.1964(32) 0.0834(21) 0.7063(18)
+C22 C -0.2604(21) 0.3156(15) 0.6940(16)
+C23 C -0.4024(12) 0.2148(12) 0.7775(12)
+C24 C -0.2875(25) 0.3834(19) 0.8140(28)
+C25 C -0.2764(15) 0.2149(11) 0.9895(10)
+C26 C -0.0460(18) 0.3104(12) 1.0332(10)
+C27 C -0.0487(28) 0.1501(24) 1.0373(18)
+Si5? Si -0.2610(7) 0.2271(7) 0.7547(5)
+Si6? Si -0.0701(9) 0.0942(5) 0.8842(7)
+Si7? Si -0.1609(9) 0.2722(8) 0.9566(6)
+C28? C 0.0184(47) 0.0976(29) 0.9942(32)
+C29? C -0.2420(24) 0.1421(25) 0.6804(17)
+C30? C -0.2610(36) 0.3707(20) 0.9140(37)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Yb1 Si1 1_555 1_555
+Si1 Si2 1_555 1_555
+Si2 C19 1_555 1_555
+Si3 Si1 1_555 1_555
+Si4 Si1 1_555 1_555
+O1 Yb1 1_555 1_555
+O2 Yb1 1_555 1_555
+C1 Yb1 1_555 1_555
+C2 Yb1 1_555 1_555
+C3 Yb1 1_555 1_555
+C4 Yb1 1_555 1_555
+C5 Yb1 1_555 1_555
+C6 C1 1_555 1_555
+C7 C2 1_555 1_555
+C8 C3 1_555 1_555
+C9 C4 1_555 1_555
+C10 C5 1_555 1_555
+C11 O1 1_555 1_555
+C12 C11 1_555 1_555
+C13 C12 1_555 1_555
+C14 O1 1_555 1_555
+C15 O2 1_555 1_555
+C16 C15 1_555 1_555
+C17 C16 1_555 1_555
+C18 O2 1_555 1_555
+C20 Si2 1_555 1_555
+C21 Si2 1_555 1_555
+C22 Si3 1_555 1_555
+C23 Si3 1_555 1_555
+C24 Si3 1_555 1_555
+C25 Si4 1_555 1_555
+C26 Si4 1_555 1_555
+C27 Si4 1_555 1_555
+C1 C2 1_555 1_555
+C1 C5 1_555 1_555
+C2 C3 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C13 C14 1_555 1_555
+C17 C18 1_555 1_555
+
+#END

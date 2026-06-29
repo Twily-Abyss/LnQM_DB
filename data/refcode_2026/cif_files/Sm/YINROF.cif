@@ -1,0 +1,128 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_YINROF
+_chemical_name_common            MFM-550(Sm)
+_chemical_formula_moiety         '(C12 H9 O6 P2 Sm1)n'
+_chemical_name_systematic        
+"catena-((\m-hydrogen 1,1'-biphenyl-4,4'-diyldiphosphonato)-samarium(iii))"
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'C 2/c'
+_symmetry_Int_Tables_number      15
+_space_group_name_Hall           '-C 2yc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,y,1/2-z
+3 x,-y,1/2+z
+4 -x,-y,-z
+5 1/2+x,1/2+y,z
+6 1/2-x,1/2+y,1/2-z
+7 1/2+x,1/2-y,1/2+z
+8 1/2-x,1/2-y,-z
+_cell_length_a                   5.53454
+_cell_length_b                   28.69323
+_cell_length_c                   8.225118
+_cell_angle_alpha                90
+_cell_angle_beta                 71.02882
+_cell_angle_gamma                90
+_cell_volume                     1235.23
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_thermal_displace_type
+Sm1 Sm 0 0.26069 0.25 0.0206 Uiso
+C1_1 C 0.5690015 0.3785285 -0.003095394 0.0206 Uiso
+C2_1 C 0.7803857 0.40663 -0.04035075 0.0206 Uiso
+C3_1 C 0.7533652 0.4541379 -0.03911818 0.0206 Uiso
+C4_1 C 0.5149604 0.4735442 -0.0006302531 0.0206 Uiso
+C5_1 C 0.3035762 0.4454426 0.0366251 0.0206 Uiso
+C6_1 C 0.3305968 0.3979348 0.03539253 0.0206 Uiso
+P2_1 P 0.63557 0.31459 -0.0098 0.0206 Uiso
+O4_1 O 0.7905907 0.3062562 0.1048903 0.0206 Uiso
+O5_1 O 0.374172 0.2898314 0.05525433 0.0206 Uiso
+O6_1 O 0.7838223 0.3023334 -0.1990087 0.0206 Uiso
+C7 C 0.4309985 0.6214715 0.003095394 0.0206 Uiso
+C8 C 0.2196143 0.59337 0.04035075 0.0206 Uiso
+C9 C 0.2466348 0.5458621 0.03911818 0.0206 Uiso
+C10 C 0.4850396 0.5264558 0.0006302531 0.0206 Uiso
+C11 C 0.6964238 0.5545574 -0.0366251 0.0206 Uiso
+C12 C 0.6694032 0.6020652 -0.03539253 0.0206 Uiso
+P2 P 0.36443 0.68541 0.0098 0.0206 Uiso
+O4 O 0.2094093 0.6937438 -0.1048903 0.0206 Uiso
+O5 O 0.625828 0.7101686 -0.05525433 0.0206 Uiso
+O6 O 0.2161777 0.6976666 0.1990087 0.0206 Uiso
+Sm1_2 Sm 1 0.26069 0.25 0.0206 Uiso
+Sm1_3 Sm 0 0.73931 -0.25 0.0206 Uiso
+Sm1_4 Sm 1 0.73931 -0.25 0.0206 Uiso
+Sm1_5 Sm 0.5 0.76069 0.25 0.0206 Uiso
+Sm1_6 Sm 0.5 0.23931 -0.25 0.0206 Uiso
+O4_1_2 O -0.2094093 0.3062562 0.1048903 0.0206 Uiso
+O4_1_3 O 0.2094093 0.3062562 0.3951097 0.0206 Uiso
+O5_1_2 O -0.374172 0.2898314 0.44474567 0.0206 Uiso
+O5_1_3 O -0.125828 0.2101686 0.55525433 0.0206 Uiso
+O5_1_4 O 0.125828 0.2101686 -0.05525433 0.0206 Uiso
+O6_1_2 O 0.2838223 0.1976666 0.3009913 0.0206 Uiso
+O6_1_3 O -0.2838223 0.1976666 0.1990087 0.0206 Uiso
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Sm1 O5_1 1_555 1_555
+Sm1 O4_1_2 1_555 1_555
+Sm1 O4_1_3 1_555 1_555
+Sm1 O5_1_2 1_555 1_555
+Sm1 O5_1_3 1_555 1_555
+Sm1 O5_1_4 1_555 1_555
+Sm1 O6_1_2 1_555 1_555
+Sm1 O6_1_3 1_555 1_555
+C1_1 C2_1 1_555 1_555
+C1_1 C6_1 1_555 1_555
+C1_1 P2_1 1_555 1_555
+C2_1 C3_1 1_555 1_555
+C3_1 C4_1 1_555 1_555
+C4_1 C5_1 1_555 1_555
+C4_1 C10 1_555 1_555
+C5_1 C6_1 1_555 1_555
+P2_1 O4_1 1_555 1_555
+P2_1 O5_1 1_555 1_555
+P2_1 O6_1 1_555 1_555
+O4_1 Sm1_2 1_555 1_555
+O5_1 Sm1_6 1_555 1_555
+O6_1 Sm1_6 1_555 1_555
+C7 C8 1_555 1_555
+C7 C12 1_555 1_555
+C7 P2 1_555 1_555
+C8 C9 1_555 1_555
+C9 C10 1_555 1_555
+C10 C11 1_555 1_555
+C11 C12 1_555 1_555
+P2 O4 1_555 1_555
+P2 O5 1_555 1_555
+P2 O6 1_555 1_555
+O4 Sm1_3 1_555 1_555
+O5 Sm1_4 1_555 1_555
+O5 Sm1_5 1_555 1_555
+O6 Sm1_5 1_555 1_555
+Sm1_6 O5_1_4 1_555 1_555
+
+#END

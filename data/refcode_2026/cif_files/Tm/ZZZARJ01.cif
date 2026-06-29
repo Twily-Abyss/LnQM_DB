@@ -1,0 +1,136 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_ZZZARJ01
+_chemical_formula_moiety         '3(C2 H5 O4 S1 1-),H18 O9 Tm1 3+'
+_chemical_name_systematic        'Nona-aqua-thulium tris(ethyl sulfate)'
+_symmetry_cell_setting           hexagonal
+_symmetry_space_group_name_H-M   'P 63/m'
+_symmetry_Int_Tables_number      176
+_space_group_name_Hall           '-P 6c'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -y,x-y,z
+3 -x+y,-x,z
+4 -x,-y,1/2+z
+5 y,-x+y,1/2+z
+6 x-y,x,1/2+z
+7 -x,-y,-z
+8 y,-x+y,-z
+9 x-y,x,-z
+10 x,y,1/2-z
+11 -y,x-y,1/2-z
+12 -x+y,-x,1/2-z
+_cell_length_a                   13.845(1)
+_cell_length_b                   13.845(1)
+_cell_length_c                   6.9841(6)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                120
+_cell_volume                     1159.38
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+S1 S 0.63169 0.68282 0.75000
+O3 O 0.58170 0.75370 0.75000
+O4 O 0.76040 0.77140 0.75000
+O5 O 0.60860 0.61650 0.92310
+C1 C 0.95230 0.81890 0.75000
+C2 C 0.83550 0.72580 0.75000
+H4 H 1.00660 0.79730 0.75000
+H5 H 0.95900 0.86240 0.83370
+H6 H 0.81140 0.66110 0.83550
+O5I O 0.60860 0.61650 0.57690
+H6I H 0.81140 0.66110 0.66450
+H5I H 0.95900 0.86240 0.66630
+O1 O 0.45270 0.78520 0.48810
+O2 O 0.50360 0.64710 0.25000
+H1 H 0.49840 0.77760 0.58470
+H2 H 0.48630 0.84490 0.46970
+H3 H 0.53130 0.62810 0.32380
+Tm1 Tm 0.33330 0.66670 0.25000
+O1A O 0.21480 0.66750 0.48810
+O1B O 0.33250 0.54730 0.48810
+O1I O 0.45270 0.78520 0.01190
+O1J O 0.21480 0.66750 0.01190
+O1K O 0.33250 0.54730 0.01190
+O2A O 0.35290 0.85650 0.25000
+O2B O 0.14350 0.49640 0.25000
+H3I H 0.53130 0.62810 0.17620
+H1A H 0.22240 0.72080 0.58470
+H2A H 0.15510 0.64140 0.46970
+H1B H 0.27920 0.50160 0.58470
+H2B H 0.35860 0.51370 0.46970
+H1I H 0.49840 0.77760 -0.08470
+H2I H 0.48630 0.84490 0.03030
+H1J H 0.22240 0.72080 -0.08470
+H2J H 0.15510 0.64140 0.03030
+H1K H 0.27920 0.50160 -0.08470
+H2K H 0.35860 0.51370 0.03030
+H3A H 0.37190 0.90320 0.32380
+H3J H 0.37190 0.90320 0.17620
+H3B H 0.09680 0.46870 0.32380
+H3K H 0.09680 0.46870 0.17620
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+S1 O3 1_555 1_555
+O1 H1 1_555 1_555
+O2 H3 1_555 1_555
+O4 S1 1_555 1_555
+O5 S1 1_555 1_555
+C1 C2 1_555 1_555
+C2 O4 1_555 1_555
+H2 O1 1_555 1_555
+H4 C1 1_555 1_555
+H5 C1 1_555 1_555
+H6 C2 1_555 1_555
+Tm1 O1 1_555 1_555
+O5I S1 1_555 1_555
+H6I C2 1_555 1_555
+H5I C1 1_555 1_555
+O1A Tm1 1_555 1_555
+O1B Tm1 1_555 1_555
+O1I Tm1 1_555 1_555
+O1J Tm1 1_555 1_555
+O1K Tm1 1_555 1_555
+O2A Tm1 1_555 1_555
+O2B Tm1 1_555 1_555
+H3I O2 1_555 1_555
+H1A O1A 1_555 1_555
+H2A O1A 1_555 1_555
+H1B O1B 1_555 1_555
+H2B O1B 1_555 1_555
+H1I O1I 1_555 1_555
+H2I O1I 1_555 1_555
+H1J O1J 1_555 1_555
+H2J O1J 1_555 1_555
+H1K O1K 1_555 1_555
+H2K O1K 1_555 1_555
+H3A O2A 1_555 1_555
+H3J O2A 1_555 1_555
+H3B O2B 1_555 1_555
+H3K O2B 1_555 1_555
+O2 Tm1 1_555 1_555
+
+#END

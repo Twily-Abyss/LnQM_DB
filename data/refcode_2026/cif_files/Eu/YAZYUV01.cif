@@ -1,0 +1,115 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_YAZYUV01
+_chemical_formula_moiety         '(C8 H12 Eu1 N1 O13)n,2(H2 O1)'
+_chemical_name_systematic        
+'catena-[tetra-aqua-{\m-[2,5-dihydroxybenzene-1,4-dicarboxylato]}-nitrato-europium(iii) dihydrate]'
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P n a 21'
+_symmetry_Int_Tables_number      33
+_space_group_name_Hall           'P 2c -2n'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,1/2+z
+3 1/2+x,1/2-y,z
+4 1/2-x,1/2+y,1/2+z
+_cell_length_a                   15.470(3)
+_cell_length_b                   6.4600(13)
+_cell_length_c                   15.460(3)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     1545.01
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Eu1 Eu 0.72020(4) 0.10028(11) 0.4515(5)
+O1 O 0.676(3) 0.388(5) 0.546(3)
+O2 O 0.590(2) 0.138(4) 0.540(2)
+O1W O 0.767(2) 0.012(5) 0.3091(18)
+O3 O 0.453(2) 0.111(5) 0.638(2)
+H3 H 0.490911 0.069236 0.603104
+O2W O 0.8463(7) 0.313(2) 0.454(3)
+O4 O 0.548(3) 0.868(5) 0.772(2)
+H4 H 0.510970 0.913726 0.807306
+O3W O 0.764(3) -0.006(5) 0.598(3)
+O5 O 0.4106(15) 0.867(6) 0.855(2)
+O4W O 0.6455(8) -0.222(2) 0.442(2)
+O6 O 0.319(2) 0.595(5) 0.853(3)
+O7 O 0.8400(7) -0.169(2) 0.447(3)
+O8 O 0.9636(7) -0.001(3) 0.452(4)
+O9 O 0.9609(10) -0.340(2) 0.444(5)
+N1 N 0.9216(9) -0.168(2) 0.447(3)
+C1 C 0.612(4) 0.323(6) 0.570(3)
+C2 C 0.553(3) 0.419(7) 0.640(3)
+C3 C 0.574(4) 0.602(8) 0.666(3)
+H3A H 0.618353 0.679089 0.638361
+C4 C 0.522(2) 0.691(7) 0.743(3)
+C5 C 0.448(4) 0.601(6) 0.767(3)
+C6 C 0.426(2) 0.395(5) 0.725(3)
+H6 H 0.373120 0.328461 0.739501
+C7 C 0.477(3) 0.307(5) 0.671(3)
+C8 C 0.391(4) 0.700(6) 0.828(3)
+Eu1_2 Eu 0.27980(4) 0.89972(11) 0.9515(5)
+O5_2 O 0.5894(15) 0.133(6) 0.355(2)
+O6_2 O 0.681(2) 0.405(5) 0.353(3)
+O5W O 0.698(3) 0.093(6) 0.143(3)
+O6W O 0.6991(19) 1.105(3) 0.7542(18)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Eu1 O1 1_555 1_555
+Eu1 O2 1_555 1_555
+Eu1 O1W 1_555 1_555
+Eu1 O2W 1_555 1_555
+Eu1 O3W 1_555 1_555
+Eu1 O4W 1_555 1_555
+Eu1 O7 1_555 1_555
+Eu1 O5_2 1_555 1_555
+Eu1 O6_2 1_555 1_555
+O1 C1 1_555 1_555
+O2 C1 1_555 1_555
+O3 H3 1_555 1_555
+O3 C7 1_555 1_555
+O4 H4 1_555 1_555
+O4 C4 1_555 1_555
+O5 C8 1_555 1_555
+O5 Eu1_2 1_555 1_555
+O6 C8 1_555 1_555
+O6 Eu1_2 1_555 1_555
+O7 N1 1_555 1_555
+O8 N1 1_555 1_555
+O9 N1 1_555 1_555
+C1 C2 1_555 1_555
+C2 C3 1_555 1_555
+C2 C7 1_555 1_555
+C3 H3A 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C5 C6 1_555 1_555
+C5 C8 1_555 1_555
+C6 H6 1_555 1_555
+C6 C7 1_555 1_555
+
+#END

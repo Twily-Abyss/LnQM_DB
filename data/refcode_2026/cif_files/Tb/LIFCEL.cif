@@ -1,0 +1,136 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_LIFCEL
+_chemical_formula_moiety         '(C10 H8 Cl4 N2 Tb1 1-)n,C5 H6 N1 1+,C5 H5 N1'
+_chemical_name_systematic        
+"catena-[pyridinium (\m-4,4'-bipyridine)-tetrachloro-terbium(iii) pyridine solvate]"
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'C 2/c'
+_symmetry_Int_Tables_number      15
+_space_group_name_Hall           '-C 2yc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,y,1/2-z
+3 1/2+x,1/2+y,z
+4 1/2-x,1/2+y,1/2-z
+5 -x,-y,-z
+6 x,-y,1/2+z
+7 1/2-x,1/2-y,-z
+8 1/2+x,1/2-y,1/2+z
+_cell_length_a                   14.5387(4)
+_cell_length_b                   12.2326(3)
+_cell_length_c                   13.1136(4)
+_cell_angle_alpha                90
+_cell_angle_beta                 107.7010(10)
+_cell_angle_gamma                90
+_cell_volume                     2221.79
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       block
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Tb1 Tb 0.5000 0.76661(2) 0.2500
+Cl1 Cl 0.68538(3) 0.76649(3) 0.27022(4)
+Cl2 Cl 0.52951(3) 0.76173(3) 0.45743(3)
+N1 N 0.5000 0.55921(16) 0.2500
+N2 N 0.5000 -0.02556(16) 0.2500
+C4 C 0.5000 0.20605(19) 0.2500
+C3 C 0.5000 0.32788(19) 0.2500
+C2 C 0.42609(12) 0.38754(14) 0.27139(14)
+H2 H 0.3745 0.3507 0.2871
+C5 C 0.41711(12) 0.14599(15) 0.24573(14)
+H5 H 0.3589 0.1827 0.2433
+C1 C 0.42832(12) 0.50109(14) 0.26952(14)
+H1 H 0.3765 0.5399 0.2827
+C6 C 0.42006(12) 0.03267(15) 0.24506(14)
+H6 H 0.3624 -0.0061 0.2409
+C12 C 0.57391(12) 0.38754(14) 0.22861(14)
+H12 H 0.6255 0.3507 0.2129
+C13 C 0.58289(12) 0.14599(15) 0.25427(14)
+H13 H 0.6411 0.1827 0.2567
+C14 C 0.57168(12) 0.50109(14) 0.23048(14)
+H14 H 0.6235 0.5399 0.2173
+C15 C 0.57994(12) 0.03267(15) 0.25494(14)
+H15 H 0.6376 -0.0061 0.2591
+Cl3 Cl 0.31462(3) 0.76649(3) 0.22978(4)
+Cl4 Cl 0.47049(3) 0.76173(3) 0.04257(3)
+Tb1_2 Tb 0.5000 -0.23339(2) 0.2500
+N2_2 N 0.5000 0.97444(16) 0.2500
+N3 N 0.74291(10) 0.35585(13) 0.49205(11)
+H3 H 0.7474 0.2841 0.4954
+C11 C 0.66837(14) 0.40570(15) 0.51201(15)
+H11 H 0.6208 0.3630 0.5296
+C10 C 0.65927(15) 0.51806(16) 0.50749(15)
+H10 H 0.6057 0.5526 0.5211
+C7 C 0.81084(14) 0.41453(16) 0.46700(15)
+H7 H 0.8633 0.3780 0.4527
+C9 C 0.72947(15) 0.57959(16) 0.48277(14)
+H9 H 0.7252 0.6571 0.4804
+C8 C 0.80603(15) 0.52708(16) 0.46154(15)
+H8 H 0.8545 0.5679 0.4435
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Tb1 Cl1 1_555 1_555
+Tb1 Cl2 1_555 1_555
+Tb1 N1 1_555 1_555
+Tb1 Cl3 1_555 1_555
+Tb1 Cl4 1_555 1_555
+Tb1 N2_2 1_555 1_555
+N1 C1 1_555 1_555
+N1 C14 1_555 1_555
+N2 C6 1_555 1_555
+N2 C15 1_555 1_555
+N2 Tb1_2 1_555 1_555
+C4 C3 1_555 1_555
+C4 C5 1_555 1_555
+C4 C13 1_555 1_555
+C3 C2 1_555 1_555
+C3 C12 1_555 1_555
+C2 H2 1_555 1_555
+C2 C1 1_555 1_555
+C5 H5 1_555 1_555
+C5 C6 1_555 1_555
+C1 H1 1_555 1_555
+C6 H6 1_555 1_555
+C12 H12 1_555 1_555
+C12 C14 1_555 1_555
+C13 H13 1_555 1_555
+C13 C15 1_555 1_555
+C14 H14 1_555 1_555
+C15 H15 1_555 1_555
+N3 H3 1_555 1_555
+N3 C11 1_555 1_555
+N3 C7 1_555 1_555
+C11 H11 1_555 1_555
+C11 C10 1_555 1_555
+C10 H10 1_555 1_555
+C10 C9 1_555 1_555
+C7 H7 1_555 1_555
+C7 C8 1_555 1_555
+C9 H9 1_555 1_555
+C9 C8 1_555 1_555
+C8 H8 1_555 1_555
+
+#END

@@ -1,0 +1,152 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_NOKLAA01
+_chemical_formula_moiety         '(C4 H10 Cl3 Nd1 O2)n'
+_chemical_name_systematic        
+catena-[tris(\m-chloro)-aqua-tetrahydrofuran-neodymium(iii)]
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   6.6870(14)
+_cell_length_b                   7.4156(16)
+_cell_length_c                   10.176(2)
+_cell_angle_alpha                82.992(2)
+_cell_angle_beta                 76.858(2)
+_cell_angle_gamma                74.254(2)
+_cell_volume                     471.973
+_exptl_crystal_colour            'light blue'
+_exptl_crystal_description       block
+_cell_formula_units_Z            2
+_exptl_crystal_recrystallization_method 'tetrahydrofuran / toluene'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_thermal_displace_type
+Nd1 Nd 0.28584(3) 0.29438(2) 0.55985(2) 0.0174 Uani
+Cl1 Cl 0.13638(16) 0.50536(14) 0.33890(10) 0.0259 Uani
+Cl3 Cl 0.59985(16) -0.01768(13) 0.64265(10) 0.0252 Uani
+Cl2 Cl 0.32875(16) 0.64998(13) 0.60675(11) 0.0280 Uani
+O1 O 0.2520(5) 0.2917(4) 0.8114(3) 0.0286 Uani
+O2 O 0.0652(5) 0.0693(4) 0.6383(4) 0.0324 Uani
+H2A H 0.137000 -0.040019 0.614124 0.0490 Uiso
+H2B H -0.063550 0.063071 0.647542 0.0490 Uiso
+C4 C 0.1272(10) 0.1899(9) 0.9118(5) 0.0457 Uani
+H4A H 0.174460 0.056683 0.897527 0.0540 Uiso
+H4B H -0.021322 0.233161 0.906174 0.0540 Uiso
+C1 C 0.392(6) 0.360(3) 0.873(4) 0.0404 Uani
+H1A H 0.342669 0.495024 0.880894 0.0480 Uiso
+H1B H 0.536082 0.331463 0.820202 0.0480 Uiso
+C3 C 0.1565(10) 0.2251(10) 1.0473(6) 0.0510 Uani
+H3AA H 0.145708 0.118489 1.111519 0.0610 Uiso
+H3AB H 0.052897 0.336236 1.083204 0.0610 Uiso
+H3BC H 0.199491 0.107676 1.099208 0.0610 Uiso
+H3BD H 0.025991 0.300290 1.098115 0.0610 Uiso
+C2 C 0.381(4) 0.254(3) 1.015(2) 0.0465 Uani
+H2C H 0.487231 0.134296 1.012251 0.0560 Uiso
+H2D H 0.400685 0.327974 1.081239 0.0560 Uiso
+C2A C 0.332(3) 0.331(3) 1.0162(19) 0.0482 Uani
+H2AA H 0.273247 0.463162 1.033187 0.0580 Uiso
+H2AB H 0.438616 0.277470 1.070079 0.0580 Uiso
+C1A C 0.418(5) 0.308(3) 0.876(3) 0.0434 Uani
+H1AA H 0.534430 0.195220 0.864326 0.0510 Uiso
+H1AB H 0.472904 0.414328 0.834544 0.0510 Uiso
+Nd2 Nd -0.28584(3) 0.70562(2) 0.44015(2) 0.0174 Uani
+Nd3 Nd 0.71416(3) -0.29438(2) 0.44015(2) 0.0174 Uani
+Nd4 Nd 0.71416(3) 0.70562(2) 0.44015(2) 0.0174 Uani
+Cl4 Cl -0.13638(16) 0.49464(14) 0.66110(10) 0.0259 Uani
+Cl5 Cl 0.40015(16) 0.01768(13) 0.35735(10) 0.0252 Uani
+Cl6 Cl 0.67125(16) 0.35002(13) 0.39325(11) 0.0280 Uani
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_23
+_atom_site_aniso_U_13
+_atom_site_aniso_U_12
+Nd1 0.01767(13) 0.01637(13) 0.01780(13) 0.00035(8) -0.00464(9) -0.00355(8)
+Cl1 0.0213(5) 0.0311(5) 0.0196(5) 0.0019(4) -0.0041(4) 0.0012(4)
+Cl3 0.0287(5) 0.0229(4) 0.0241(5) -0.0014(4) -0.0101(4) -0.0027(4)
+Cl2 0.0264(5) 0.0206(4) 0.0351(6) -0.0056(4) 0.0031(4) -0.0089(4)
+O1 0.0306(16) 0.0351(16) 0.0221(16) 0.0018(13) -0.0082(13) -0.0106(13)
+O2 0.0269(16) 0.0255(14) 0.044(2) -0.0056(13) -0.0014(14) -0.0087(12)
+C4 0.052(3) 0.064(3) 0.028(3) 0.006(2) -0.008(2) -0.030(3)
+C1 0.054(8) 0.050(9) 0.031(4) 0.005(8) -0.021(5) -0.029(8)
+C3 0.055(4) 0.073(4) 0.026(3) 0.006(3) -0.007(3) -0.023(3)
+C2 0.062(8) 0.052(9) 0.032(4) 0.008(8) -0.020(5) -0.021(7)
+C2A 0.063(8) 0.055(9) 0.033(4) -0.001(7) -0.015(5) -0.022(7)
+C1A 0.053(8) 0.053(9) 0.034(4) 0.005(8) -0.014(5) -0.029(8)
+Nd2 0.01767 0.01637 0.0178 0.00035 -0.00464 -0.00355
+Nd3 0.01767 0.01637 0.0178 0.00035 -0.00464 -0.00355
+Nd4 0.01767 0.01637 0.0178 0.00035 -0.00464 -0.00355
+Cl4 0.0213 0.0311 0.0196 0.0019 -0.0041 0.0012
+Cl5 0.0287 0.0229 0.0241 -0.0014 -0.0101 -0.0027
+Cl6 0.0264 0.0206 0.0351 -0.0056 0.0031 -0.0089
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Nd1 Cl1 1_555 1_555
+Nd1 Cl3 1_555 1_555
+Nd1 Cl2 1_555 1_555
+Nd1 O1 1_555 1_555
+Nd1 O2 1_555 1_555
+Nd1 Cl4 1_555 1_555
+Nd1 Cl5 1_555 1_555
+Nd1 Cl6 1_555 1_555
+Cl1 Nd2 1_555 1_555
+Cl3 Nd3 1_555 1_555
+Cl2 Nd4 1_555 1_555
+O1 C4 1_555 1_555
+O1 C1A 1_555 1_555
+O2 H2A 1_555 1_555
+O2 H2B 1_555 1_555
+C4 H4A 1_555 1_555
+C4 H4B 1_555 1_555
+C4 C3 1_555 1_555
+C3 H3BC 1_555 1_555
+C3 H3BD 1_555 1_555
+C3 C2A 1_555 1_555
+C2A H2AA 1_555 1_555
+C2A H2AB 1_555 1_555
+C2A C1A 1_555 1_555
+C1A H1AA 1_555 1_555
+C1A H1AB 1_555 1_555
+Nd2 Cl4 1_555 1_555
+Nd3 Cl5 1_555 1_555
+Nd4 Cl6 1_555 1_555
+O1 C1 1_555 1_555
+C1 H1A 1_555 1_555
+C1 H1B 1_555 1_555
+C1 C2 1_555 1_555
+C3 H3AA 1_555 1_555
+C3 H3AB 1_555 1_555
+C3 C2 1_555 1_555
+C2 H2C 1_555 1_555
+C2 H2D 1_555 1_555
+
+#END

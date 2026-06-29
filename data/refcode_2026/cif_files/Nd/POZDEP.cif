@@ -1,0 +1,133 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_POZDEP
+_chemical_formula_moiety         '(C6 H18 As1 N4 Nd1 S3)n'
+_chemical_name_systematic        
+catena-((\m~2~-Arsenotrithionito)-(N,N'-bis(2-aminoethyl)ethane-1,2-diamine)-neodymium)
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'A b a 2'
+_symmetry_Int_Tables_number      41
+_space_group_name_Hall           'A 2 -2ab'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,z
+3 1/2+x,1/2-y,z
+4 1/2-x,1/2+y,z
+5 x,1/2+y,1/2+z
+6 -x,1/2-y,1/2+z
+7 1/2+x,-y,1/2+z
+8 1/2-x,y,1/2+z
+_cell_length_a                   19.648(4)
+_cell_length_b                   9.625(3)
+_cell_length_c                   14.947(3)
+_cell_angle_alpha                90.00
+_cell_angle_beta                 90.00
+_cell_angle_gamma                90.00
+_cell_volume                     2826.66
+_exptl_crystal_colour            blue
+_exptl_crystal_description       block
+_cell_formula_units_Z            8
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Nd1 Nd 0.684489(6) 0.907689(12) 0.940917(13)
+As1 As 0.649613(15) 1.27525(3) 0.97740(3)
+S1 S 0.57794(3) 1.10573(6) 0.94085(12)
+S2 S 0.74750(4) 1.15818(6) 1.01489(6)
+S3 S 0.68653(4) 1.36377(8) 0.84913(6)
+N1 N 0.67644(18) 1.0121(3) 0.7773(2)
+H1A H 0.6617 1.1005 0.7802
+H1B H 0.7180 1.0124 0.7521
+N2 N 0.63839(15) 0.7285(3) 0.8212(2)
+H2C H 0.6650 0.6516 0.8269
+N3 N 0.57616(14) 0.7700(2) 0.9910(2)
+H3C H 0.5412 0.8295 0.9797
+N4 N 0.65759(17) 0.9133(3) 1.1148(2)
+H4A H 0.6874 0.8575 1.1430
+H4B H 0.6645 1.0003 1.1349
+C1 C 0.6296(3) 0.9299(4) 0.7217(3)
+H1C H 0.6329 0.9598 0.6598
+H1D H 0.5832 0.9443 0.7416
+C2 C 0.6478(3) 0.7764(4) 0.7287(3)
+H2A H 0.6189 0.7228 0.6889
+H2B H 0.6947 0.7625 0.7107
+C3 C 0.5679(2) 0.6816(4) 0.8396(3)
+H3A H 0.5577 0.6002 0.8038
+H3B H 0.5360 0.7543 0.8234
+C4 C 0.56014(16) 0.6473(3) 0.9365(4)
+H4C H 0.5138 0.6176 0.9483
+H4D H 0.5905 0.5717 0.9522
+C5 C 0.5706(2) 0.7422(4) 1.0881(3)
+H5A H 0.6012 0.6673 1.1045
+H5B H 0.5245 0.7135 1.1024
+C6 C 0.58834(19) 0.8704(5) 1.1399(3)
+H6A H 0.5563 0.9441 1.1262
+H6B H 0.5862 0.8515 1.2035
+Nd1_2 Nd 0.815511(6) 1.407689(12) 0.940917(13)
+S2_2 S 0.75250(4) 0.65818(6) 1.01489(6)
+S3_2 S 0.81347(4) 0.86377(8) 0.84913(6)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Nd1 S1 1_555 1_555
+Nd1 S2 1_555 1_555
+Nd1 N1 1_555 1_555
+Nd1 N2 1_555 1_555
+Nd1 N3 1_555 1_555
+Nd1 N4 1_555 1_555
+Nd1 S2_2 1_555 1_555
+Nd1 S3_2 1_555 1_555
+As1 S1 1_555 1_555
+As1 S2 1_555 1_555
+As1 S3 1_555 1_555
+S2 Nd1_2 1_555 1_555
+S3 Nd1_2 1_555 1_555
+N1 H1A 1_555 1_555
+N1 H1B 1_555 1_555
+N1 C1 1_555 1_555
+N2 H2C 1_555 1_555
+N2 C2 1_555 1_555
+N2 C3 1_555 1_555
+N3 H3C 1_555 1_555
+N3 C4 1_555 1_555
+N3 C5 1_555 1_555
+N4 H4A 1_555 1_555
+N4 H4B 1_555 1_555
+N4 C6 1_555 1_555
+C1 H1C 1_555 1_555
+C1 H1D 1_555 1_555
+C1 C2 1_555 1_555
+C2 H2A 1_555 1_555
+C2 H2B 1_555 1_555
+C3 H3A 1_555 1_555
+C3 H3B 1_555 1_555
+C3 C4 1_555 1_555
+C4 H4C 1_555 1_555
+C4 H4D 1_555 1_555
+C5 H5A 1_555 1_555
+C5 H5B 1_555 1_555
+C5 C6 1_555 1_555
+C6 H6A 1_555 1_555
+C6 H6B 1_555 1_555
+
+#END

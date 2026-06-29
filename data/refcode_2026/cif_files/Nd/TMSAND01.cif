@@ -1,0 +1,113 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_TMSAND01
+_chemical_formula_moiety         'C18 H54 N3 Nd1 Si6'
+_chemical_name_systematic        tris(bis(Trimethylsilyl)amido)-neodymium(iii)
+_symmetry_cell_setting           trigonal
+_symmetry_space_group_name_H-M   'P -3 1 c'
+_symmetry_Int_Tables_number      163
+_space_group_name_Hall           '-P 3 2c'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -y,x-y,z
+3 -y,-x,1/2-z
+4 -x+y,-x,z
+5 x,x-y,1/2-z
+6 -x+y,y,1/2-z
+7 -x,-y,-z
+8 y,-x+y,-z
+9 y,x,1/2+z
+10 x-y,x,-z
+11 -x,-x+y,1/2+z
+12 x-y,-y,1/2+z
+_cell_length_a                   16.487(2)
+_cell_length_b                   16.487(2)
+_cell_length_c                   8.4763(17)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                120
+_cell_volume                     1995.36
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Nd1 Nd 0.3333 0.6667 0.7500
+Si1 Si 0.5462(2) 0.7139(2) 0.6128(3)
+N1 N 0.4905(6) 0.7452(3) 0.7500
+C1 C 0.6374(11) 0.8096(13) 0.4992(14)
+C2 C 0.6003(10) 0.6480(10) 0.6947(14)
+C3 C 0.4530(7) 0.6317(9) 0.4733(10)
+Si1D Si 0.5462(2) 0.8323(3) 0.8872(3)
+C1D C 0.6374(11) 0.8278(17) 1.0008(14)
+C2D C 0.6003(10) 0.9523(14) 0.8053(14)
+C3D C 0.4530(7) 0.8213(11) 1.0267(10)
+N1A N 0.2548(3) 0.7453(7) 0.7500
+Si1A Si 0.2861(2) 0.8323(3) 0.6128(3)
+C1A C 0.1904(13) 0.8278(17) 0.4992(14)
+C2A C 0.3520(10) 0.9523(14) 0.6947(14)
+C3A C 0.3683(9) 0.8213(11) 0.4733(10)
+Si1E Si 0.1677(3) 0.7139(2) 0.8872(3)
+C1E C 0.1722(17) 0.8096(13) 1.0008(14)
+C2E C 0.0477(14) 0.6480(10) 0.8053(14)
+C3E C 0.1787(11) 0.6317(9) 1.0267(10)
+N1B N 0.2548(3) 0.5095(6) 0.7500
+Si1B Si 0.2861(2) 0.4538(2) 0.8872(3)
+C1B C 0.1904(13) 0.3626(11) 1.0008(14)
+C2B C 0.3520(10) 0.3997(10) 0.8053(14)
+C3B C 0.3683(9) 0.5470(7) 1.0267(10)
+Si1C Si 0.1677(3) 0.4538(2) 0.6128(3)
+C1C C 0.1722(17) 0.3626(11) 0.4992(14)
+C2C C 0.0477(14) 0.3997(10) 0.6947(14)
+C3C C 0.1787(11) 0.5470(7) 0.4733(10)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Nd1 N1 1_555 1_555
+Si1 N1 1_555 1_555
+N1 Si1D 1_555 1_555
+C1 Si1 1_555 1_555
+C2 Si1 1_555 1_555
+C3 Si1 1_555 1_555
+Si1D C1D 1_555 1_555
+C2D Si1D 1_555 1_555
+C3D Si1D 1_555 1_555
+N1A Nd1 1_555 1_555
+Si1A N1A 1_555 1_555
+C1A Si1A 1_555 1_555
+C2A Si1A 1_555 1_555
+C3A Si1A 1_555 1_555
+Si1E N1A 1_555 1_555
+C1E Si1E 1_555 1_555
+C2E Si1E 1_555 1_555
+C3E Si1E 1_555 1_555
+N1B Nd1 1_555 1_555
+Si1B N1B 1_555 1_555
+C1B Si1B 1_555 1_555
+C2B Si1B 1_555 1_555
+C3B Si1B 1_555 1_555
+Si1C N1B 1_555 1_555
+C1C Si1C 1_555 1_555
+C2C Si1C 1_555 1_555
+C3C Si1C 1_555 1_555
+
+#END

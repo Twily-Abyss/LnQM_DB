@@ -1,0 +1,108 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_PUWWIO
+_chemical_formula_moiety         '(F3 La1)n'
+_chemical_name_systematic        catena-(tris(\m~4~-Fluoro)-lanthanum)
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P m m n'
+_symmetry_Int_Tables_number      59
+_space_group_name_Hall           '-P 2ab 2a'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2-y,z
+3 1/2+x,-y,-z
+4 -x,1/2+y,-z
+5 -x,-y,-z
+6 1/2+x,1/2+y,-z
+7 1/2-x,y,z
+8 x,1/2-y,z
+_cell_length_a                   5.1223(9)
+_cell_length_b                   4.0305(5)
+_cell_length_c                   4.1925(7)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     86.556
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+F1 F -0.2500 0.7500 0.600(5)
+F2 F -0.0061(27) 0.7500 0.210(6)
+La1 La -0.2500 0.2500 0.2902(2)
+F1_2 F -0.2500 -0.2500 0.600(5)
+F1E F 0.2500 0.2500 0.400(5)
+F1E_2 F -0.7500 0.2500 0.400(5)
+F6 F -0.0061(27) -0.2500 0.210(6)
+F2E F -0.5061(27) 0.2500 -0.210(6)
+F2E_2 F -0.5061(27) 0.2500 0.790(6)
+F2F F -0.4939(27) 0.7500 0.210(6)
+F2F_2 F -0.4939(27) -0.2500 0.210(6)
+F2D F 0.0061(27) 0.2500 -0.210(6)
+F2D_2 F 0.0061(27) 0.2500 0.790(6)
+La1_2 La -0.2500 1.2500 0.2902(2)
+La1E La -0.7500 0.7500 0.7098(2)
+La1E_2 La 0.2500 0.7500 0.7098(2)
+La1E_3 La 0.2500 0.7500 -0.2902(2)
+La1_3 La -0.2500 -0.7500 0.2902(2)
+La1E_4 La 0.2500 -0.2500 -0.2902(2)
+La1E_5 La 0.2500 -0.2500 0.7098(2)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+F1 La1 1_555 1_555
+F2 La1 1_555 1_555
+La1 F1_2 1_555 1_555
+F1_2 La1_3 1_555 1_555
+F1E La1 1_555 1_555
+F1E_2 La1 1_555 1_555
+F6 La1 1_555 1_555
+F2E La1 1_555 1_555
+F2E_2 La1 1_555 1_555
+F2F La1 1_555 1_555
+F2F_2 La1 1_555 1_555
+F2D La1 1_555 1_555
+F2D_2 La1 1_555 1_555
+La1_2 F1 1_555 1_555
+La1E F1 1_555 1_555
+La1E_2 F1 1_555 1_555
+La1E_3 F2 1_555 1_555
+La1_3 F6 1_555 1_555
+La1E_4 F6 1_555 1_555
+La1E_5 F1_2 1_555 1_555
+F2 La1_2 1_555 1_555
+F2 La1E_2 1_555 1_555
+F1E La1E_2 1_555 1_555
+F1E La1E_5 1_555 1_555
+F1E_2 La1E 1_555 1_555
+F6 La1E_5 1_555 1_555
+F2E_2 La1E 1_555 1_555
+F2F La1_2 1_555 1_555
+F2F La1E 1_555 1_555
+F2F_2 La1_3 1_555 1_555
+F2D La1E_3 1_555 1_555
+F2D La1E_4 1_555 1_555
+F2D_2 La1E_2 1_555 1_555
+F2D_2 La1E_5 1_555 1_555
+
+#END

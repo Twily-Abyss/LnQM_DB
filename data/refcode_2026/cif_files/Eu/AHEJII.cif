@@ -1,0 +1,146 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_AHEJII
+_chemical_formula_moiety         '(C7 H9 Cl3 Eu1 N7 S1)n,C3 H3 N1 S1'
+_chemical_name_systematic        
+'catena-[(\m-1H-1,2,4-triazole)-(\m-chloro)-(1H-1,2,4-triazole)-(1,3-thiazole)-dichloro-europium 1,3-thiazole]'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/c'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2ybc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,1/2-z
+3 -x,-y,-z
+4 x,1/2-y,1/2+z
+_cell_length_a                   13.3429(16)
+_cell_length_b                   8.9668(10)
+_cell_length_c                   15.3691(17)
+_cell_angle_alpha                90
+_cell_angle_beta                 97.457(3)
+_cell_angle_gamma                90
+_cell_volume                     1823.26
+_exptl_crystal_colour            'light colorless'
+_exptl_crystal_description       block
+_cell_formula_units_Z            4
+_chemical_properties_physical    'Air-sensitive, Moisture-sensitive'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+N6 N 1.0123(3) 0.5957(4) 0.8119(3)
+C11 C 1.1617(14) 0.533(3) 0.9022(17)
+H11 H 1.2180 0.4740 0.9257
+C9? C 1.1364(13) 0.504(2) 0.9126(19)
+H9? H 1.1931 0.4441 0.9345
+C10? C 1.0027(19) 0.674(3) 0.8777(19)
+H10? H 0.9534 0.7510 0.8760
+C8 C 1.0885(4) 0.4950(5) 0.8339(4)
+H8B H 1.0908 0.4031 0.8034
+H8A? H 1.1054 0.4222 0.7933
+C12 C 1.0330(17) 0.707(2) 0.8593(19)
+H12 H 0.9927 0.7950 0.8523
+S3 S 1.1326(3) 0.6975(4) 0.9346(3)
+S2? S 1.0836(6) 0.6356(9) 0.9709(4)
+Cl2 Cl 0.75288(7) 0.70000(10) 0.31949(7)
+C1 C 0.7953(3) 0.6123(5) 0.6155(3)
+H1 H 0.7413 0.6314 0.6486
+C7 C 0.5230(3) 0.8586(4) 0.2406(3)
+H7 H 0.5646 0.8198 0.2002
+C5 C 0.6680(3) 0.2081(4) 0.4076(3)
+H5A H 0.6134 0.1958 0.4409
+Cl3 Cl 0.60521(7) 0.83400(10) 0.52797(7)
+Cl1 Cl 0.41204(7) 0.57420(10) 0.43059(6)
+N4 N 0.5263(2) 0.8094(3) 0.3219(2)
+N1 N 0.7854(2) 0.5972(4) 0.5292(2)
+N2 N 0.7080(2) 0.3453(3) 0.3938(2)
+C6 C 0.4151(3) 0.9874(4) 0.2933(2)
+H6 H 0.3627 1.0559 0.3010
+N3 N 0.4554(2) 0.9685(3) 0.2199(2)
+Eu1 Eu 0.62010(2) 0.59656(2) 0.42413(2)
+N5 N 0.4590(3) 0.8958(4) 0.3543(3)
+H5 H 0.4455 0.8926 0.4088
+S1 S 0.80585(13) 0.15450(15) 0.31805(12)
+C4 C 0.7119(3) 0.0880(4) 0.3702(3)
+H4 H 0.6924 -0.0135 0.3734
+N7 N 0.9471(3) 0.5701(5) 0.5854(3)
+C2 C 0.8809(4) 0.5717(6) 0.5155(3)
+H2 H 0.8991 0.5558 0.4585
+C3 C 0.7813(4) 0.3295(5) 0.3469(3)
+H3A H 0.8187 0.4121 0.3298
+N8 N 0.8912(3) 0.5970(4) 0.6489(2)
+H8 H 0.9145 0.6037 0.7050
+S4A? S 0.7119(3) 0.0880(4) 0.3702(3)
+C1A? C 0.80585(13) 0.15450(15) 0.31805(12)
+H1A? H 0.8538 0.1104 0.2853
+Cl1_2 Cl 0.58796(7) 0.42580(10) 0.56941(6)
+N3_2 N 0.5446(2) 0.4685(3) 0.2801(2)
+Eu1_2 Eu 0.37990(2) 1.09656(2) 0.07587(2)
+Eu1_3 Eu 0.37990(2) 0.40344(2) 0.57587(2)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+N6 C8 1_555 1_555
+N6 C12 1_555 1_555
+C11 H11 1_555 1_555
+C11 C8 1_555 1_555
+C11 S3 1_555 1_555
+C8 H8B 1_555 1_555
+C12 H12 1_555 1_555
+C12 S3 1_555 1_555
+Cl2 Eu1 1_555 1_555
+C1 H1 1_555 1_555
+C1 N1 1_555 1_555
+C1 N8 1_555 1_555
+C7 H7 1_555 1_555
+C7 N4 1_555 1_555
+C7 N3 1_555 1_555
+C5 H5A 1_555 1_555
+C5 N2 1_555 1_555
+C5 C4 1_555 1_555
+Cl3 Eu1 1_555 1_555
+Cl1 Eu1 1_555 1_555
+Cl1 Eu1_3 1_555 1_555
+N4 Eu1 1_555 1_555
+N4 N5 1_555 1_555
+N1 Eu1 1_555 1_555
+N1 C2 1_555 1_555
+N2 Eu1 1_555 1_555
+N2 C3 1_555 1_555
+C6 H6 1_555 1_555
+C6 N3 1_555 1_555
+C6 N5 1_555 1_555
+N3 Eu1_2 1_555 1_555
+Eu1 Cl1_2 1_555 1_555
+Eu1 N3_2 1_555 1_555
+N5 H5 1_555 1_555
+S1 C4 1_555 1_555
+S1 C3 1_555 1_555
+C4 H4 1_555 1_555
+N7 C2 1_555 1_555
+N7 N8 1_555 1_555
+C2 H2 1_555 1_555
+C3 H3A 1_555 1_555
+N8 H8 1_555 1_555
+Cl1_2 Eu1_3 1_555 1_555
+
+#END

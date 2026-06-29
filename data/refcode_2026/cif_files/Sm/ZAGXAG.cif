@@ -1,0 +1,130 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_ZAGXAG
+_chemical_formula_moiety         'C29 H53 Si2 Sm1'
+_chemical_name_systematic        
+(bis(Trimethylsilyl)methyl)-bis(\h^5^-ethyltetramethyl-cyclopentadienyl)-samarium(iii)
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P b c a'
+_symmetry_Int_Tables_number      61
+_space_group_name_Hall           '-P 2ac 2ab'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,-y,1/2+z
+3 1/2+x,1/2-y,-z
+4 -x,1/2+y,1/2-z
+5 -x,-y,-z
+6 1/2+x,y,1/2-z
+7 1/2-x,1/2+y,z
+8 x,1/2-y,1/2+z
+_cell_length_a                   18.499(6)
+_cell_length_b                   14.181(6)
+_cell_length_c                   23.290(5)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     6109.77
+_exptl_crystal_colour            red
+_chemical_melting_point          '175deg.C (dec)'
+_cell_formula_units_Z            8
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Sm1 Sm 0.0095(1) 0.2231(1) 0.1060(1)
+Si1 Si 0.1920(1) 0.1972(1) 0.2017(1)
+Si2 Si 0.1424(1) 0.0631(1) 0.1013(1)
+C1 C -0.1095(1) 0.1175(2) 0.1341(1)
+C2 C -0.1371(2) 0.0399(2) 0.0958(2)
+C3 C -0.2061(2) -0.0060(3) 0.1184(2)
+C4 C -0.0623(1) 0.1073(2) 0.1813(1)
+C5 C -0.0323(2) 0.0160(3) 0.2038(2)
+C6 C -0.0567(1) 0.1960(2) 0.2092(1)
+C7 C -0.0181(2) 0.2154(4) 0.2645(1)
+C8 C -0.1011(1) 0.2610(2) 0.1790(1)
+C9 C -0.1178(2) 0.3601(2) 0.1988(2)
+C10 C -0.1342(1) 0.2119(2) 0.1333(1)
+C11 C -0.1948(2) 0.2486(3) 0.0963(2)
+C12 C 0.0511(1) 0.2820(2) -0.0012(1)
+C13 C 0.0805(2) 0.2202(2) -0.0483(1)
+C14 C 0.0958(2) 0.2762(3) -0.1028(1)
+C15 C 0.0920(1) 0.3380(2) 0.0377(1)
+C16 C 0.1726(2) 0.3444(2) 0.0402(2)
+C17 C 0.0430(2) 0.3983(2) 0.0670(1)
+C18 C 0.0632(2) 0.4753(2) 0.1080(2)
+C19 C -0.0272(1) 0.3821(2) 0.0450(1)
+C20 C -0.0902(2) 0.4476(2) 0.0547(2)
+C21 C -0.0232(1) 0.3091(2) 0.0036(1)
+C22 C -0.0831(2) 0.2716(2) -0.0333(2)
+C23 C 0.1257(2) 0.1650(3) 0.1480(1)
+C24 C 0.1769(2) 0.3198(3) 0.2293(2)
+C25 C 0.2870(2) 0.1917(4) 0.1743(3)
+C26 C 0.1909(4) 0.1189(4) 0.2656(2)
+C27 C 0.0580(2) 0.0410(2) 0.0565(1)
+C28 C 0.2189(2) 0.0762(2) 0.0489(1)
+C29 C 0.1578(2) -0.0519(3) 0.1386(2)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Sm1 C1 1_555 1_555
+Si1 C23 1_555 1_555
+Si2 C23 1_555 1_555
+C1 C2 1_555 1_555
+C2 C3 1_555 1_555
+C4 Sm1 1_555 1_555
+C5 C4 1_555 1_555
+C6 Sm1 1_555 1_555
+C7 C6 1_555 1_555
+C8 Sm1 1_555 1_555
+C9 C8 1_555 1_555
+C10 Sm1 1_555 1_555
+C11 C10 1_555 1_555
+C12 Sm1 1_555 1_555
+C13 C12 1_555 1_555
+C14 C13 1_555 1_555
+C15 Sm1 1_555 1_555
+C16 C15 1_555 1_555
+C17 Sm1 1_555 1_555
+C18 C17 1_555 1_555
+C19 Sm1 1_555 1_555
+C20 C19 1_555 1_555
+C21 Sm1 1_555 1_555
+C22 C21 1_555 1_555
+C23 Sm1 1_555 1_555
+C24 Si1 1_555 1_555
+C25 Si1 1_555 1_555
+C26 Si1 1_555 1_555
+C27 Si2 1_555 1_555
+C28 Si2 1_555 1_555
+C29 Si2 1_555 1_555
+C1 C4 1_555 1_555
+C1 C10 1_555 1_555
+C4 C6 1_555 1_555
+C6 C8 1_555 1_555
+C8 C10 1_555 1_555
+C12 C15 1_555 1_555
+C12 C21 1_555 1_555
+C15 C17 1_555 1_555
+C17 C19 1_555 1_555
+C19 C21 1_555 1_555
+
+#END

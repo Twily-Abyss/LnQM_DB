@@ -1,0 +1,112 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_TOJJUA
+_chemical_formula_moiety         '3(D4 B1 1-),Pr1 3+'
+_chemical_name_systematic        'praseodymium(iii) tris(tetradeuteroborate)'
+_symmetry_cell_setting           rhombohedral
+_symmetry_space_group_name_H-M   'R -3 c'
+_symmetry_Int_Tables_number      167
+_space_group_name_Hall           '-R 3 2"c'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+3 1/3+x,2/3+y,2/3+z
+4 2/3+x,1/3+y,1/3+z
+5 -y,x-y,z
+6 y,x,1/2-z
+7 -x+y,-x,z
+8 -x,-x+y,1/2-z
+9 x-y,-y,1/2-z
+10 1/3-y,2/3+x-y,2/3+z
+11 1/3+y,2/3+x,1/6-z
+12 1/3-x+y,2/3-x,2/3+z
+13 1/3-x,2/3-x+y,1/6-z
+14 1/3+x-y,2/3-y,1/6-z
+15 2/3-y,1/3+x-y,1/3+z
+16 2/3+y,1/3+x,5/6-z
+17 2/3-x+y,1/3-x,1/3+z
+18 2/3-x,1/3-x+y,5/6-z
+19 2/3+x-y,1/3-y,5/6-z
+20 2/3-x,1/3-y,1/3-z
+21 1/3-x,2/3-y,2/3-z
+22 y,-x+y,-z
+23 -y,-x,1/2+z
+24 x-y,x,-z
+25 x,x-y,1/2+z
+26 -x+y,y,1/2+z
+27 2/3+y,1/3-x+y,1/3-z
+28 2/3-y,1/3-x,5/6+z
+29 2/3+x-y,1/3+x,1/3-z
+30 2/3+x,1/3+x-y,5/6+z
+31 2/3-x+y,1/3+y,5/6+z
+32 1/3+y,2/3-x+y,2/3-z
+33 1/3-y,2/3-x,1/6+z
+34 1/3+x-y,2/3+x,2/3-z
+35 1/3+x,2/3+x-y,1/6+z
+36 1/3-x+y,2/3+y,1/6+z
+_cell_length_a                   7.373(6)
+_cell_length_b                   7.373(6)
+_cell_length_c                   19.89(2)
+_cell_angle_alpha                90.000
+_cell_angle_beta                 90.000
+_cell_angle_gamma                120.000
+_cell_volume                     936.384
+_cell_formula_units_Z            6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_thermal_displace_type
+B12 B 0.6202(2) 0.0000 0.2500 0.3000 Uiso
+D13 D 0.4835(4) -0.1056(10) 0.2881(1) 0.3000 Uiso
+D14 D 0.7699(3) 0.1072(8) 0.2834(1) 0.3000 Uiso
+Pr11 Pr 0.6667 0.3333 0.3333 0.0390 Uiso
+D3 D 0.5891(11) 0.1056(10) 0.2119(1) 0.3000 Uiso
+D4 D 0.6627(9) -0.1072(8) 0.2166(1) 0.3000 Uiso
+B2 B 1.0000 0.6202(2) 0.2500 0.3000 Uiso
+D5 D 1.1056(10) 0.5891(11) 0.2881(1) 0.3000 Uiso
+D6 D 0.8928(8) 0.6627(9) 0.2834(1) 0.3000 Uiso
+D7 D 0.8944(10) 0.4835(4) 0.2119(1) 0.3000 Uiso
+D8 D 1.1072(8) 0.7699(3) 0.2166(1) 0.3000 Uiso
+B3 B 0.3798(2) 0.3798(2) 0.2500 0.3000 Uiso
+D9 D 0.4109(11) 0.5165(4) 0.2881(1) 0.3000 Uiso
+D10 D 0.3373(9) 0.2301(3) 0.2834(1) 0.3000 Uiso
+D11 D 0.5165(4) 0.4109(11) 0.2119(1) 0.3000 Uiso
+D12 D 0.2301(3) 0.3373(9) 0.2166(1) 0.3000 Uiso
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+B12 D13 1_555 1_555
+B12 D14 1_555 1_555
+B12 D3 1_555 1_555
+B12 D4 1_555 1_555
+B2 D5 1_555 1_555
+B2 D6 1_555 1_555
+B2 D7 1_555 1_555
+B2 D8 1_555 1_555
+B3 D9 1_555 1_555
+B3 D10 1_555 1_555
+B3 D11 1_555 1_555
+B3 D12 1_555 1_555
+
+#END

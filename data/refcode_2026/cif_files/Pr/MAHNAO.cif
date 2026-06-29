@@ -1,0 +1,98 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_MAHNAO
+_chemical_formula_moiety         '12(C2 4-),15(Pr1 3+),4(Fe1 1+),H1 1-'
+_chemical_name_systematic        
+'pentadeca-praseodymium(iii) tetra-iron(i) dodecakis(dicarbide) hydride'
+_symmetry_cell_setting           hexagonal
+_symmetry_space_group_name_H-M   'P -6'
+_symmetry_Int_Tables_number      174
+_space_group_name_Hall           'P -6'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -y,x-y,z
+3 -x+y,-x,z
+4 x,y,-z
+5 -y,x-y,-z
+6 -x+y,-x,-z
+_cell_length_a                   8.6500(13)
+_cell_length_b                   8.6500(13)
+_cell_length_c                   10.5536(16)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                120
+_cell_volume                     683.854
+_exptl_crystal_colour            silver
+_exptl_crystal_description       cuboids
+_cell_formula_units_Z            1
+_chemical_properties_physical    Air-sensitive,Moisture-sensitive
+_exptl_crystal_preparation       'Magnetic properties'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_thermal_displace_type
+Pr1 Pr 0.05745(6) 0.38828(7) 0.5 0.0069 Uani
+Pr2 Pr 0.40906(5) 0.35176(5) 0.24888(3) 0.0072 Uani
+Pr5 Pr 0.333333 0.666667 0 0.0097 Uani
+Fe2 Fe 0.333333 0.666667 0.27163(17) 0.0056 Uani
+C3 C 0.1464(9) 0.4392(9) 0.2522(6) 0.0074 Uani
+C4 C -0.0023(11) 0.2810(16) 0.2518(6) 0.0121 Uani
+Pr3 Pr 0 0 0.33819(6) 0.0079 Uani
+Pr4 Pr 0.26733(7) 0.01713(7) 0 0.0072 Uani
+Fe1 Fe 0.666667 0.333333 0 0.0070 Uani
+C1 C 0.4793(12) 0.3760(14) 0 0.0073 Uani
+C2 C 0.3148(13) 0.3503(14) 0 0.0068 Uani
+C5 C 0.4361(13) 0.2941(14) 0.5 0.0089 Uani
+C6 C 0.2574(14) 0.2234(15) 0.5 0.0121 Uani
+Fe3 Fe 0.666667 0.333333 0.5 0.0071 Uani
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_23
+_atom_site_aniso_U_13
+_atom_site_aniso_U_12
+Pr1 0.0081(2) 0.0074(2) 0.0058(2) 0 0 0.00441(18)
+Pr2 0.00992(18) 0.00589(15) 0.00625(15) 0.00008(10) 0.00025(11) 0.00421(12)
+Pr5 0.0096(3) 0.0096(3) 0.0098(4) 0 0 0.00481(13)
+Fe2 0.0049(4) 0.0049(4) 0.0071(6) 0 0 0.0025(2)
+C3 0.008(3) 0.009(3) 0.009(2) -0.0011(19) 0.0005(19) 0.007(3)
+C4 0.016 0.01 0.011 -0.0012 0 0.007
+Pr3 0.00693(16) 0.00693(16) 0.0099(2) 0 0 0.00347(8)
+Pr4 0.0070(2) 0.0060(2) 0.0071(2) 0 0 0.00214(18)
+Fe1 0.0054(6) 0.0054(6) 0.0102(10) 0 0 0.0027(3)
+C1 0.010(4) 0.009(4) 0.006(3) 0 0 0.007(3)
+C2 0.006(4) 0.010(4) 0.007(3) 0 0 0.006(3)
+C5 0.014(4) 0.011(4) 0.004(3) 0 0 0.008(3)
+C6 0.012(4) 0.015(4) 0.011(4) 0 0 0.008(4)
+Fe3 0.0055 0.0055 0.0102 0 0 0.0027
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+C3 C4 1_555 1_555
+C1 C2 1_555 1_555
+C5 C6 1_555 1_555
+
+#END

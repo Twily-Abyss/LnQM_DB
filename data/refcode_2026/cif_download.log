@@ -1,0 +1,434 @@
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No TLS backend is available
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No TLS backend is available
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No TLS backend is available
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No functional TLS backend was found
+qt.network.ssl: No TLS backend is available
+qt.network.ssl: No functional TLS backend was found
+
+===== Starting La =====
+[La] Resume: 0 already downloaded, will skip.
+[La] Total: 2847, Already done: 0.
+[La] 100/2847 | success=100 skip=0 fail=0 | rate=12.9/s elapsed=8s remain≈214s
+[La] 200/2847 | success=200 skip=0 fail=0 | rate=13.3/s elapsed=15s remain≈199s
+[La] 300/2847 | success=300 skip=0 fail=0 | rate=13.2/s elapsed=23s remain≈193s
+[La] 400/2847 | success=400 skip=0 fail=0 | rate=12.6/s elapsed=32s remain≈195s
+[La] 500/2847 | success=500 skip=0 fail=0 | rate=12.5/s elapsed=40s remain≈187s
+[La] 600/2847 | success=600 skip=0 fail=0 | rate=12.7/s elapsed=47s remain≈177s
+[La] 700/2847 | success=700 skip=0 fail=0 | rate=12.8/s elapsed=55s remain≈168s
+[La] 800/2847 | success=800 skip=0 fail=0 | rate=13.0/s elapsed=62s remain≈157s
+[La] 900/2847 | success=900 skip=0 fail=0 | rate=13.2/s elapsed=68s remain≈147s
+[La] 1000/2847 | success=1000 skip=0 fail=0 | rate=13.4/s elapsed=75s remain≈138s
+[La] 1100/2847 | success=1100 skip=0 fail=0 | rate=13.6/s elapsed=81s remain≈129s
+[La] 1200/2847 | success=1200 skip=0 fail=0 | rate=13.8/s elapsed=87s remain≈119s
+[La] 1300/2847 | success=1300 skip=0 fail=0 | rate=13.9/s elapsed=93s remain≈111s
+[La] 1400/2847 | success=1400 skip=0 fail=0 | rate=14.1/s elapsed=99s remain≈102s
+[La] 1500/2847 | success=1500 skip=0 fail=0 | rate=14.2/s elapsed=105s remain≈95s
+[La] 1600/2847 | success=1600 skip=0 fail=0 | rate=14.3/s elapsed=112s remain≈87s
+[La] 1700/2847 | success=1700 skip=0 fail=0 | rate=14.3/s elapsed=119s remain≈80s
+[La] 1800/2847 | success=1800 skip=0 fail=0 | rate=14.4/s elapsed=125s remain≈73s
+[La] 1900/2847 | success=1900 skip=0 fail=0 | rate=14.4/s elapsed=132s remain≈66s
+[La] 2000/2847 | success=2000 skip=0 fail=0 | rate=14.5/s elapsed=138s remain≈58s
+[La] 2100/2847 | success=2100 skip=0 fail=0 | rate=14.6/s elapsed=143s remain≈51s
+[La] 2200/2847 | success=2200 skip=0 fail=0 | rate=14.7/s elapsed=149s remain≈44s
+[La] 2300/2847 | success=2300 skip=0 fail=0 | rate=14.8/s elapsed=156s remain≈37s
+[La] 2400/2847 | success=2400 skip=0 fail=0 | rate=14.7/s elapsed=163s remain≈30s
+[La] 2500/2847 | success=2500 skip=0 fail=0 | rate=14.8/s elapsed=169s remain≈24s
+[La] 2600/2847 | success=2600 skip=0 fail=0 | rate=14.7/s elapsed=177s remain≈17s
+[La] 2700/2847 | success=2700 skip=0 fail=0 | rate=14.7/s elapsed=184s remain≈10s
+[La] 2800/2847 | success=2800 skip=0 fail=0 | rate=14.6/s elapsed=191s remain≈3s
+[La] DONE. total=2847 success=2847 skip=0 fail=0 elapsed=195s
+===== Finished La =====
+
+
+===== Starting Ce =====
+[Ce] Total: 2409, Already done: 0.
+[Ce] 100/2409 | success=100 skip=0 fail=0 | rate=15.1/s elapsed=7s remain≈153s
+[Ce] 200/2409 | success=200 skip=0 fail=0 | rate=13.4/s elapsed=15s remain≈165s
+[Ce] 300/2409 | success=300 skip=0 fail=0 | rate=14.2/s elapsed=21s remain≈148s
+[Ce] 400/2409 | success=400 skip=0 fail=0 | rate=13.7/s elapsed=29s remain≈147s
+[Ce] 500/2409 | success=500 skip=0 fail=0 | rate=13.5/s elapsed=37s remain≈142s
+[Ce] 600/2409 | success=600 skip=0 fail=0 | rate=13.5/s elapsed=44s remain≈134s
+[Ce] 700/2409 | success=700 skip=0 fail=0 | rate=13.7/s elapsed=51s remain≈124s
+[Ce] 800/2409 | success=800 skip=0 fail=0 | rate=13.9/s elapsed=58s remain≈116s
+[Ce] 900/2409 | success=900 skip=0 fail=0 | rate=14.1/s elapsed=64s remain≈107s
+[Ce] 1000/2409 | success=1000 skip=0 fail=0 | rate=14.3/s elapsed=70s remain≈98s
+[Ce] 1100/2409 | success=1100 skip=0 fail=0 | rate=14.6/s elapsed=75s remain≈90s
+[Ce] 1200/2409 | success=1200 skip=0 fail=0 | rate=14.6/s elapsed=82s remain≈83s
+[Ce] 1300/2409 | success=1300 skip=0 fail=0 | rate=14.6/s elapsed=89s remain≈76s
+[Ce] 1400/2409 | success=1400 skip=0 fail=0 | rate=14.7/s elapsed=95s remain≈69s
+[Ce] 1500/2409 | success=1500 skip=0 fail=0 | rate=14.9/s elapsed=101s remain≈61s
+[Ce] 1600/2409 | success=1600 skip=0 fail=0 | rate=15.1/s elapsed=106s remain≈54s
+[Ce] 1700/2409 | success=1700 skip=0 fail=0 | rate=15.2/s elapsed=112s remain≈47s
+[Ce] 1800/2409 | success=1800 skip=0 fail=0 | rate=15.2/s elapsed=119s remain≈40s
+[Ce] 1900/2409 | success=1900 skip=0 fail=0 | rate=15.4/s elapsed=123s remain≈33s
+[Ce] 2000/2409 | success=2000 skip=0 fail=0 | rate=15.5/s elapsed=129s remain≈26s
+[Ce] 2100/2409 | success=2100 skip=0 fail=0 | rate=15.3/s elapsed=137s remain≈20s
+[Ce] 2200/2409 | success=2200 skip=0 fail=0 | rate=15.3/s elapsed=143s remain≈14s
+[Ce] 2300/2409 | success=2300 skip=0 fail=0 | rate=15.2/s elapsed=151s remain≈7s
+[Ce] 2400/2409 | success=2400 skip=0 fail=0 | rate=15.1/s elapsed=159s remain≈1s
+[Ce] DONE. total=2409 success=2409 skip=0 fail=0 elapsed=159s
+===== Finished Ce =====
+
+
+===== Starting Pr =====
+[Pr] Total: 1471, Already done: 0.
+[Pr] 100/1471 | success=100 skip=0 fail=0 | rate=13.1/s elapsed=8s remain≈104s
+[Pr] 200/1471 | success=200 skip=0 fail=0 | rate=15.0/s elapsed=13s remain≈84s
+[Pr] 300/1471 | success=300 skip=0 fail=0 | rate=15.5/s elapsed=19s remain≈75s
+[Pr] 400/1471 | success=400 skip=0 fail=0 | rate=15.8/s elapsed=25s remain≈68s
+[Pr] 500/1471 | success=500 skip=0 fail=0 | rate=16.2/s elapsed=31s remain≈60s
+[Pr] 600/1471 | success=600 skip=0 fail=0 | rate=16.6/s elapsed=36s remain≈52s
+[Pr] 700/1471 | success=700 skip=0 fail=0 | rate=16.9/s elapsed=41s remain≈46s
+[Pr] 800/1471 | success=800 skip=0 fail=0 | rate=17.0/s elapsed=47s remain≈39s
+[Pr] 900/1471 | success=900 skip=0 fail=0 | rate=17.4/s elapsed=52s remain≈33s
+[Pr] 1000/1471 | success=1000 skip=0 fail=0 | rate=17.9/s elapsed=56s remain≈26s
+[Pr] 1100/1471 | success=1100 skip=0 fail=0 | rate=18.1/s elapsed=61s remain≈20s
+[Pr] 1200/1471 | success=1200 skip=0 fail=0 | rate=18.3/s elapsed=66s remain≈15s
+[Pr] 1300/1471 | success=1300 skip=0 fail=0 | rate=18.3/s elapsed=71s remain≈9s
+[Pr] 1400/1471 | success=1400 skip=0 fail=0 | rate=17.9/s elapsed=78s remain≈4s
+[Pr] DONE. total=1471 success=1471 skip=0 fail=0 elapsed=84s
+===== Finished Pr =====
+
+
+===== Starting Nd =====
+[Nd] Total: 2734, Already done: 0.
+[Nd] 100/2734 | success=100 skip=0 fail=0 | rate=18.4/s elapsed=5s remain≈143s
+[Nd] 200/2734 | success=200 skip=0 fail=0 | rate=17.8/s elapsed=11s remain≈142s
+[Nd] 300/2734 | success=300 skip=0 fail=0 | rate=17.2/s elapsed=17s remain≈142s
+[Nd] 400/2734 | success=400 skip=0 fail=0 | rate=17.5/s elapsed=23s remain≈133s
+[Nd] 500/2734 | success=500 skip=0 fail=0 | rate=18.4/s elapsed=27s remain≈122s
+[Nd] 600/2734 | success=600 skip=0 fail=0 | rate=18.8/s elapsed=32s remain≈114s
+[Nd] 700/2734 | success=700 skip=0 fail=0 | rate=18.9/s elapsed=37s remain≈108s
+[Nd] 800/2734 | success=800 skip=0 fail=0 | rate=18.7/s elapsed=43s remain≈103s
+[Nd] 900/2734 | success=900 skip=0 fail=0 | rate=17.8/s elapsed=51s remain≈103s
+[Nd] 1000/2734 | success=1000 skip=0 fail=0 | rate=17.8/s elapsed=56s remain≈97s
+[Nd] 1100/2734 | success=1100 skip=0 fail=0 | rate=17.6/s elapsed=62s remain≈93s
+[Nd] 1200/2734 | success=1200 skip=0 fail=0 | rate=17.2/s elapsed=70s remain≈89s
+[Nd] 1300/2734 | success=1300 skip=0 fail=0 | rate=17.0/s elapsed=77s remain≈85s
+[Nd] 1400/2734 | success=1400 skip=0 fail=0 | rate=16.7/s elapsed=84s remain≈80s
+[Nd] 1500/2734 | success=1500 skip=0 fail=0 | rate=16.3/s elapsed=92s remain≈76s
+[Nd] 1600/2734 | success=1600 skip=0 fail=0 | rate=16.1/s elapsed=99s remain≈70s
+[Nd] 1700/2734 | success=1700 skip=0 fail=0 | rate=16.0/s elapsed=106s remain≈65s
+[Nd] 1800/2734 | success=1800 skip=0 fail=0 | rate=15.7/s elapsed=115s remain≈60s
+[Nd] 1900/2734 | success=1900 skip=0 fail=0 | rate=15.6/s elapsed=122s remain≈54s
+[Nd] 2000/2734 | success=2000 skip=0 fail=0 | rate=15.6/s elapsed=128s remain≈47s
+[Nd] 2100/2734 | success=2100 skip=0 fail=0 | rate=15.6/s elapsed=135s remain≈41s
+[Nd] 2200/2734 | success=2200 skip=0 fail=0 | rate=15.5/s elapsed=142s remain≈35s
+[Nd] 2300/2734 | success=2300 skip=0 fail=0 | rate=15.5/s elapsed=149s remain≈28s
+[Nd] 2400/2734 | success=2400 skip=0 fail=0 | rate=15.4/s elapsed=156s remain≈22s
+[Nd] 2500/2734 | success=2500 skip=0 fail=0 | rate=15.4/s elapsed=162s remain≈15s
+[Nd] 2600/2734 | success=2600 skip=0 fail=0 | rate=15.3/s elapsed=170s remain≈9s
+[Nd] 2700/2734 | success=2700 skip=0 fail=0 | rate=15.3/s elapsed=177s remain≈2s
+[Nd] DONE. total=2734 success=2734 skip=0 fail=0 elapsed=179s
+===== Finished Nd =====
+
+
+===== Starting Sm =====
+[Sm] Total: 2857, Already done: 0.
+[Sm] 100/2857 | success=100 skip=0 fail=0 | rate=12.3/s elapsed=8s remain≈225s
+[Sm] 200/2857 | success=200 skip=0 fail=0 | rate=12.5/s elapsed=16s remain≈213s
+[Sm] 300/2857 | success=300 skip=0 fail=0 | rate=13.1/s elapsed=23s remain≈195s
+[Sm] 400/2857 | success=400 skip=0 fail=0 | rate=12.8/s elapsed=31s remain≈193s
+[Sm] 500/2857 | success=500 skip=0 fail=0 | rate=13.2/s elapsed=38s remain≈178s
+[Sm] 600/2857 | success=600 skip=0 fail=0 | rate=13.6/s elapsed=44s remain≈166s
+[Sm] 700/2857 | success=700 skip=0 fail=0 | rate=13.3/s elapsed=53s remain≈162s
+[Sm] 800/2857 | success=800 skip=0 fail=0 | rate=12.8/s elapsed=62s remain≈161s
+[Sm] 900/2857 | success=900 skip=0 fail=0 | rate=12.1/s elapsed=74s remain≈162s
+[Sm] 1000/2857 | success=1000 skip=0 fail=0 | rate=12.1/s elapsed=83s remain≈153s
+[Sm] 1100/2857 | success=1100 skip=0 fail=0 | rate=12.4/s elapsed=88s remain≈141s
+[Sm] 1200/2857 | success=1200 skip=0 fail=0 | rate=12.6/s elapsed=95s remain≈132s
+[Sm] 1300/2857 | success=1300 skip=0 fail=0 | rate=12.2/s elapsed=106s remain≈127s
+[Sm] 1400/2857 | success=1400 skip=0 fail=0 | rate=12.2/s elapsed=114s remain≈119s
+[Sm] 1500/2857 | success=1500 skip=0 fail=0 | rate=12.2/s elapsed=123s remain≈111s
+[Sm] 1600/2857 | success=1600 skip=0 fail=0 | rate=12.2/s elapsed=131s remain≈103s
+[Sm] 1700/2857 | success=1700 skip=0 fail=0 | rate=12.2/s elapsed=139s remain≈95s
+[Sm] 1800/2857 | success=1800 skip=0 fail=0 | rate=12.3/s elapsed=146s remain≈86s
+[Sm] 1900/2857 | success=1900 skip=0 fail=0 | rate=12.1/s elapsed=156s remain≈79s
+[Sm] 2000/2857 | success=2000 skip=0 fail=0 | rate=12.0/s elapsed=166s remain≈71s
+[Sm] 2100/2857 | success=2100 skip=0 fail=0 | rate=12.0/s elapsed=174s remain≈63s
+[Sm] 2200/2857 | success=2200 skip=0 fail=0 | rate=12.0/s elapsed=183s remain≈55s
+[Sm] 2300/2857 | success=2300 skip=0 fail=0 | rate=12.1/s elapsed=189s remain≈46s
+[Sm] 2400/2857 | success=2400 skip=0 fail=0 | rate=12.2/s elapsed=197s remain≈37s
+[Sm] 2500/2857 | success=2500 skip=0 fail=0 | rate=12.2/s elapsed=205s remain≈29s
+[Sm] 2600/2857 | success=2600 skip=0 fail=0 | rate=12.2/s elapsed=213s remain≈21s
+[Sm] 2700/2857 | success=2700 skip=0 fail=0 | rate=12.2/s elapsed=221s remain≈13s
+[Sm] 2800/2857 | success=2800 skip=0 fail=0 | rate=12.2/s elapsed=230s remain≈5s
+[Sm] DONE. total=2857 success=2857 skip=0 fail=0 elapsed=235s
+===== Finished Sm =====
+
+
+===== Starting Eu =====
+[Eu] Total: 4100, Already done: 0.
+[Eu] 100/4100 | success=100 skip=0 fail=0 | rate=13.6/s elapsed=7s remain≈294s
+[Eu] 200/4100 | success=200 skip=0 fail=0 | rate=12.3/s elapsed=16s remain≈316s
+[Eu] 300/4100 | success=300 skip=0 fail=0 | rate=11.9/s elapsed=25s remain≈320s
+[Eu] 400/4100 | success=400 skip=0 fail=0 | rate=12.9/s elapsed=31s remain≈288s
+[Eu] 500/4100 | success=500 skip=0 fail=0 | rate=12.8/s elapsed=39s remain≈281s
+[Eu] 600/4100 | success=600 skip=0 fail=0 | rate=13.1/s elapsed=46s remain≈268s
+[Eu] 700/4100 | success=700 skip=0 fail=0 | rate=12.7/s elapsed=55s remain≈267s
+[Eu] 800/4100 | success=800 skip=0 fail=0 | rate=13.0/s elapsed=61s remain≈253s
+[Eu] 900/4100 | success=900 skip=0 fail=0 | rate=13.0/s elapsed=69s remain≈246s
+[Eu] 1000/4100 | success=1000 skip=0 fail=0 | rate=12.8/s elapsed=78s remain≈243s
+[Eu] 1100/4100 | success=1100 skip=0 fail=0 | rate=12.7/s elapsed=87s remain≈237s
+[Eu] 1200/4100 | success=1200 skip=0 fail=0 | rate=13.0/s elapsed=92s remain≈222s
+[Eu] 1300/4100 | success=1300 skip=0 fail=0 | rate=13.3/s elapsed=98s remain≈211s
+[Eu] 1400/4100 | success=1400 skip=0 fail=0 | rate=13.4/s elapsed=104s remain≈201s
+[Eu] 1500/4100 | success=1500 skip=0 fail=0 | rate=13.4/s elapsed=112s remain≈194s
+[Eu] 1600/4100 | success=1600 skip=0 fail=0 | rate=13.7/s elapsed=117s remain≈183s
+[Eu] 1700/4100 | success=1700 skip=0 fail=0 | rate=13.8/s elapsed=123s remain≈174s
+[Eu] 1800/4100 | success=1800 skip=0 fail=0 | rate=14.0/s elapsed=129s remain≈165s
+[Eu] 1900/4100 | success=1900 skip=0 fail=0 | rate=13.7/s elapsed=139s remain≈160s
+[Eu] 2000/4100 | success=2000 skip=0 fail=0 | rate=13.7/s elapsed=147s remain≈154s
+[Eu] 2100/4100 | success=2100 skip=0 fail=0 | rate=13.6/s elapsed=155s remain≈147s
+[Eu] 2200/4100 | success=2200 skip=0 fail=0 | rate=13.6/s elapsed=162s remain≈139s
+[Eu] 2300/4100 | success=2300 skip=0 fail=0 | rate=13.4/s elapsed=172s remain≈134s
+[Eu] 2400/4100 | success=2400 skip=0 fail=0 | rate=13.1/s elapsed=183s remain≈130s
+[Eu] 2500/4100 | success=2500 skip=0 fail=0 | rate=13.0/s elapsed=192s remain≈123s
+[Eu] 2600/4100 | success=2600 skip=0 fail=0 | rate=13.0/s elapsed=200s remain≈115s
+[Eu] 2700/4100 | success=2700 skip=0 fail=0 | rate=12.9/s elapsed=209s remain≈108s
+[Eu] 2800/4100 | success=2800 skip=0 fail=0 | rate=12.9/s elapsed=217s remain≈101s
+[Eu] 2900/4100 | success=2900 skip=0 fail=0 | rate=12.8/s elapsed=226s remain≈94s
+[Eu] 3000/4100 | success=3000 skip=0 fail=0 | rate=12.7/s elapsed=236s remain≈86s
+[Eu] 3100/4100 | success=3100 skip=0 fail=0 | rate=12.6/s elapsed=247s remain≈80s
+[Eu] 3200/4100 | success=3200 skip=0 fail=0 | rate=12.6/s elapsed=254s remain≈72s
+[Eu] 3300/4100 | success=3300 skip=0 fail=0 | rate=12.3/s elapsed=267s remain≈65s
+[Eu] 3400/4100 | success=3400 skip=0 fail=0 | rate=12.3/s elapsed=276s remain≈57s
+[Eu] 3500/4100 | success=3500 skip=0 fail=0 | rate=12.2/s elapsed=286s remain≈49s
+[Eu] 3600/4100 | success=3600 skip=0 fail=0 | rate=12.2/s elapsed=294s remain≈41s
+[Eu] 3700/4100 | success=3700 skip=0 fail=0 | rate=12.3/s elapsed=302s remain≈33s
+[Eu] 3800/4100 | success=3800 skip=0 fail=0 | rate=12.2/s elapsed=311s remain≈25s
+[Eu] 3900/4100 | success=3900 skip=0 fail=0 | rate=12.2/s elapsed=319s remain≈16s
+[Eu] 4000/4100 | success=4000 skip=0 fail=0 | rate=12.2/s elapsed=328s remain≈8s
+[Eu] 4100/4100 | success=4100 skip=0 fail=0 | rate=12.1/s elapsed=340s remain≈0s
+[Eu] DONE. total=4100 success=4100 skip=0 fail=0 elapsed=340s
+===== Finished Eu =====
+
+
+===== Starting Gd =====
+[Gd] Total: 2778, Already done: 0.
+[Gd] 100/2778 | success=100 skip=0 fail=0 | rate=8.4/s elapsed=12s remain≈319s
+[Gd] 200/2778 | success=200 skip=0 fail=0 | rate=8.4/s elapsed=24s remain≈307s
+[Gd] 300/2778 | success=300 skip=0 fail=0 | rate=9.7/s elapsed=31s remain≈255s
+[Gd] 400/2778 | success=400 skip=0 fail=0 | rate=10.0/s elapsed=40s remain≈237s
+[Gd] 500/2778 | success=500 skip=0 fail=0 | rate=10.3/s elapsed=49s remain≈221s
+[Gd] 600/2778 | success=600 skip=0 fail=0 | rate=10.6/s elapsed=57s remain≈205s
+[Gd] 700/2778 | success=700 skip=0 fail=0 | rate=10.7/s elapsed=66s remain≈195s
+[Gd] 800/2778 | success=800 skip=0 fail=0 | rate=10.3/s elapsed=78s remain≈192s
+[Gd] 900/2778 | success=900 skip=0 fail=0 | rate=10.4/s elapsed=86s remain≈180s
+[Gd] 1000/2778 | success=1000 skip=0 fail=0 | rate=10.5/s elapsed=95s remain≈170s
+[Gd] 1100/2778 | success=1100 skip=0 fail=0 | rate=10.5/s elapsed=104s remain≈159s
+[Gd] 1200/2778 | success=1200 skip=0 fail=0 | rate=10.5/s elapsed=114s remain≈150s
+[Gd] 1300/2778 | success=1300 skip=0 fail=0 | rate=10.6/s elapsed=122s remain≈139s
+[Gd] 1400/2778 | success=1400 skip=0 fail=0 | rate=10.6/s elapsed=132s remain≈130s
+[Gd] 1500/2778 | success=1500 skip=0 fail=0 | rate=10.6/s elapsed=141s remain≈120s
+[Gd] 1600/2778 | success=1600 skip=0 fail=0 | rate=10.6/s elapsed=151s remain≈112s
+[Gd] 1700/2778 | success=1700 skip=0 fail=0 | rate=10.8/s elapsed=157s remain≈100s
+[Gd] 1800/2778 | success=1800 skip=0 fail=0 | rate=11.0/s elapsed=163s remain≈89s
+[Gd] 1900/2778 | success=1900 skip=0 fail=0 | rate=11.2/s elapsed=170s remain≈79s
+[Gd] 2000/2778 | success=2000 skip=0 fail=0 | rate=11.4/s elapsed=175s remain≈68s
+[Gd] 2100/2778 | success=2100 skip=0 fail=0 | rate=11.5/s elapsed=183s remain≈59s
+[Gd] 2200/2778 | success=2200 skip=0 fail=0 | rate=11.5/s elapsed=191s remain≈50s
+[Gd] 2300/2778 | success=2300 skip=0 fail=0 | rate=11.6/s elapsed=198s remain≈41s
+[Gd] 2400/2778 | success=2400 skip=0 fail=0 | rate=11.8/s elapsed=203s remain≈32s
+[Gd] 2500/2778 | success=2500 skip=0 fail=0 | rate=11.9/s elapsed=210s remain≈23s
+[Gd] 2600/2778 | success=2600 skip=0 fail=0 | rate=12.0/s elapsed=217s remain≈15s
+[Gd] 2700/2778 | success=2700 skip=0 fail=0 | rate=12.1/s elapsed=223s remain≈6s
+[Gd] DONE. total=2778 success=2778 skip=0 fail=0 elapsed=229s
+===== Finished Gd =====
+
+
+===== Starting Tb =====
+[Tb] Total: 2818, Already done: 0.
+[Tb] 100/2818 | success=100 skip=0 fail=0 | rate=15.4/s elapsed=7s remain≈177s
+[Tb] 200/2818 | success=200 skip=0 fail=0 | rate=14.2/s elapsed=14s remain≈184s
+[Tb] 300/2818 | success=300 skip=0 fail=0 | rate=13.7/s elapsed=22s remain≈184s
+[Tb] 400/2818 | success=400 skip=0 fail=0 | rate=13.9/s elapsed=29s remain≈174s
+[Tb] 500/2818 | success=500 skip=0 fail=0 | rate=13.8/s elapsed=36s remain≈168s
+[Tb] 600/2818 | success=600 skip=0 fail=0 | rate=13.5/s elapsed=45s remain≈165s
+[Tb] 700/2818 | success=700 skip=0 fail=0 | rate=13.6/s elapsed=52s remain≈156s
+[Tb] 800/2818 | success=800 skip=0 fail=0 | rate=13.5/s elapsed=59s remain≈150s
+[Tb] 900/2818 | success=900 skip=0 fail=0 | rate=13.0/s elapsed=69s remain≈147s
+[Tb] 1000/2818 | success=1000 skip=0 fail=0 | rate=13.0/s elapsed=77s remain≈140s
+[Tb] 1100/2818 | success=1100 skip=0 fail=0 | rate=12.9/s elapsed=86s remain≈134s
+[Tb] 1200/2818 | success=1200 skip=0 fail=0 | rate=12.8/s elapsed=94s remain≈127s
+[Tb] 1300/2818 | success=1300 skip=0 fail=0 | rate=12.8/s elapsed=101s remain≈118s
+[Tb] 1400/2818 | success=1400 skip=0 fail=0 | rate=12.8/s elapsed=109s remain≈110s
+[Tb] 1500/2818 | success=1500 skip=0 fail=0 | rate=12.9/s elapsed=116s remain≈102s
+[Tb] 1600/2818 | success=1600 skip=0 fail=0 | rate=13.0/s elapsed=123s remain≈94s
+[Tb] 1700/2818 | success=1700 skip=0 fail=0 | rate=12.9/s elapsed=131s remain≈86s
+[Tb] 1800/2818 | success=1800 skip=0 fail=0 | rate=13.0/s elapsed=139s remain≈78s
+[Tb] 1900/2818 | success=1900 skip=0 fail=0 | rate=12.7/s elapsed=149s remain≈72s
+[Tb] 2000/2818 | success=2000 skip=0 fail=0 | rate=12.8/s elapsed=156s remain≈64s
+[Tb] 2100/2818 | success=2100 skip=0 fail=0 | rate=12.9/s elapsed=162s remain≈55s
+[Tb] 2200/2818 | success=2200 skip=0 fail=0 | rate=13.1/s elapsed=168s remain≈47s
+[Tb] 2300/2818 | success=2300 skip=0 fail=0 | rate=13.2/s elapsed=174s remain≈39s
+[Tb] 2400/2818 | success=2400 skip=0 fail=0 | rate=13.2/s elapsed=181s remain≈32s
+[Tb] 2500/2818 | success=2500 skip=0 fail=0 | rate=13.2/s elapsed=190s remain≈24s
+[Tb] 2600/2818 | success=2600 skip=0 fail=0 | rate=13.3/s elapsed=196s remain≈16s
+[Tb] 2700/2818 | success=2700 skip=0 fail=0 | rate=13.3/s elapsed=204s remain≈9s
+[Tb] 2800/2818 | success=2800 skip=0 fail=0 | rate=13.3/s elapsed=210s remain≈1s
+[Tb] DONE. total=2818 success=2818 skip=0 fail=0 elapsed=212s
+===== Finished Tb =====
+
+
+===== Starting Dy =====
+[Dy] Total: 3530, Already done: 0.
+[Dy] 100/3530 | success=100 skip=0 fail=0 | rate=11.7/s elapsed=9s remain≈293s
+[Dy] 200/3530 | success=200 skip=0 fail=0 | rate=11.2/s elapsed=18s remain≈296s
+[Dy] 300/3530 | success=300 skip=0 fail=0 | rate=10.8/s elapsed=28s remain≈299s
+[Dy] 400/3530 | success=400 skip=0 fail=0 | rate=11.2/s elapsed=36s remain≈280s
+[Dy] 500/3530 | success=500 skip=0 fail=0 | rate=11.2/s elapsed=45s remain≈271s
+[Dy] 600/3530 | success=600 skip=0 fail=0 | rate=11.5/s elapsed=52s remain≈255s
+[Dy] 700/3530 | success=700 skip=0 fail=0 | rate=11.6/s elapsed=61s remain≈245s
+[Dy] 800/3530 | success=800 skip=0 fail=0 | rate=11.9/s elapsed=67s remain≈229s
+[Dy] 900/3530 | success=900 skip=0 fail=0 | rate=12.2/s elapsed=74s remain≈216s
+[Dy] 1000/3530 | success=1000 skip=0 fail=0 | rate=12.4/s elapsed=81s remain≈205s
+[Dy] 1100/3530 | success=1100 skip=0 fail=0 | rate=12.3/s elapsed=89s remain≈197s
+[Dy] 1200/3530 | success=1200 skip=0 fail=0 | rate=12.1/s elapsed=99s remain≈192s
+[Dy] 1300/3530 | success=1300 skip=0 fail=0 | rate=12.0/s elapsed=108s remain≈186s
+[Dy] 1400/3530 | success=1400 skip=0 fail=0 | rate=12.2/s elapsed=115s remain≈175s
+[Dy] 1500/3530 | success=1500 skip=0 fail=0 | rate=12.1/s elapsed=124s remain≈168s
+[Dy] 1600/3530 | success=1600 skip=0 fail=0 | rate=12.2/s elapsed=131s remain≈159s
+[Dy] 1700/3530 | success=1700 skip=0 fail=0 | rate=12.1/s elapsed=141s remain≈151s
+[Dy] 1800/3530 | success=1800 skip=0 fail=0 | rate=12.2/s elapsed=147s remain≈142s
+[Dy] 1900/3530 | success=1900 skip=0 fail=0 | rate=12.5/s elapsed=153s remain≈131s
+[Dy] 2000/3530 | success=2000 skip=0 fail=0 | rate=12.7/s elapsed=158s remain≈121s
+[Dy] 2100/3530 | success=2100 skip=0 fail=0 | rate=12.8/s elapsed=164s remain≈112s
+[Dy] 2200/3530 | success=2200 skip=0 fail=0 | rate=12.7/s elapsed=173s remain≈104s
+[Dy] 2300/3530 | success=2300 skip=0 fail=0 | rate=12.7/s elapsed=180s remain≈97s
+[Dy] 2400/3530 | success=2400 skip=0 fail=0 | rate=12.8/s elapsed=187s remain≈88s
+[Dy] 2500/3530 | success=2500 skip=0 fail=0 | rate=12.7/s elapsed=196s remain≈81s
+[Dy] 2600/3530 | success=2600 skip=0 fail=0 | rate=12.7/s elapsed=205s remain≈73s
+[Dy] 2700/3530 | success=2700 skip=0 fail=0 | rate=12.7/s elapsed=213s remain≈65s
+[Dy] 2800/3530 | success=2800 skip=0 fail=0 | rate=12.8/s elapsed=219s remain≈57s
+[Dy] 2900/3530 | success=2900 skip=0 fail=0 | rate=12.7/s elapsed=228s remain≈50s
+[Dy] 3000/3530 | success=3000 skip=0 fail=0 | rate=12.7/s elapsed=236s remain≈42s
+[Dy] 3100/3530 | success=3100 skip=0 fail=0 | rate=12.7/s elapsed=243s remain≈34s
+[Dy] 3200/3530 | success=3200 skip=0 fail=0 | rate=12.8/s elapsed=250s remain≈26s
+[Dy] 3300/3530 | success=3300 skip=0 fail=0 | rate=12.8/s elapsed=259s remain≈18s
+[Dy] 3400/3530 | success=3400 skip=0 fail=0 | rate=12.7/s elapsed=267s remain≈10s
+[Dy] 3500/3530 | success=3500 skip=0 fail=0 | rate=12.7/s elapsed=275s remain≈2s
+[Dy] DONE. total=3530 success=3530 skip=0 fail=0 elapsed=277s
+===== Finished Dy =====
+
+
+===== Starting Ho =====
+[Ho] Total: 1019, Already done: 0.
+[Ho] 100/1019 | success=100 skip=0 fail=0 | rate=12.2/s elapsed=8s remain≈76s
+[Ho] 200/1019 | success=200 skip=0 fail=0 | rate=12.3/s elapsed=16s remain≈67s
+[Ho] 300/1019 | success=300 skip=0 fail=0 | rate=12.9/s elapsed=23s remain≈56s
+[Ho] 400/1019 | success=400 skip=0 fail=0 | rate=13.6/s elapsed=29s remain≈45s
+[Ho] 500/1019 | success=500 skip=0 fail=0 | rate=13.4/s elapsed=37s remain≈39s
+[Ho] 600/1019 | success=600 skip=0 fail=0 | rate=13.5/s elapsed=44s remain≈31s
+[Ho] 700/1019 | success=700 skip=0 fail=0 | rate=13.5/s elapsed=52s remain≈24s
+[Ho] 800/1019 | success=800 skip=0 fail=0 | rate=13.5/s elapsed=59s remain≈16s
+[Ho] 900/1019 | success=900 skip=0 fail=0 | rate=13.4/s elapsed=67s remain≈9s
+[Ho] 1000/1019 | success=1000 skip=0 fail=0 | rate=13.7/s elapsed=73s remain≈1s
+[Ho] DONE. total=1019 success=1019 skip=0 fail=0 elapsed=75s
+===== Finished Ho =====
+
+
+===== Starting Er =====
+[Er] Total: 2015, Already done: 0.
+[Er] 100/2015 | success=100 skip=0 fail=0 | rate=15.9/s elapsed=6s remain≈120s
+[Er] 200/2015 | success=200 skip=0 fail=0 | rate=14.4/s elapsed=14s remain≈126s
+[Er] 300/2015 | success=300 skip=0 fail=0 | rate=15.2/s elapsed=20s remain≈113s
+[Er] 400/2015 | success=400 skip=0 fail=0 | rate=15.6/s elapsed=26s remain≈103s
+[Er] 500/2015 | success=500 skip=0 fail=0 | rate=14.6/s elapsed=34s remain≈104s
+[Er] 600/2015 | success=600 skip=0 fail=0 | rate=14.1/s elapsed=42s remain≈100s
+[Er] 700/2015 | success=700 skip=0 fail=0 | rate=14.1/s elapsed=49s remain≈93s
+[Er] 800/2015 | success=800 skip=0 fail=0 | rate=14.3/s elapsed=56s remain≈85s
+[Er] 900/2015 | success=900 skip=0 fail=0 | rate=14.2/s elapsed=63s remain≈79s
+[Er] 1000/2015 | success=1000 skip=0 fail=0 | rate=13.8/s elapsed=72s remain≈73s
+[Er] 1100/2015 | success=1100 skip=0 fail=0 | rate=14.0/s elapsed=79s remain≈65s
+[Er] 1200/2015 | success=1200 skip=0 fail=0 | rate=13.9/s elapsed=86s remain≈59s
+[Er] 1300/2015 | success=1300 skip=0 fail=0 | rate=13.9/s elapsed=94s remain≈52s
+[Er] 1400/2015 | success=1400 skip=0 fail=0 | rate=13.8/s elapsed=101s remain≈44s
+[Er] 1500/2015 | success=1500 skip=0 fail=0 | rate=13.9/s elapsed=108s remain≈37s
+[Er] 1600/2015 | success=1600 skip=0 fail=0 | rate=13.9/s elapsed=115s remain≈30s
+[Er] 1700/2015 | success=1700 skip=0 fail=0 | rate=14.1/s elapsed=120s remain≈22s
+[Er] 1800/2015 | success=1800 skip=0 fail=0 | rate=14.2/s elapsed=126s remain≈15s
+[Er] 1900/2015 | success=1900 skip=0 fail=0 | rate=14.4/s elapsed=132s remain≈8s
+[Er] 2000/2015 | success=2000 skip=0 fail=0 | rate=14.4/s elapsed=139s remain≈1s
+[Er] DONE. total=2015 success=2015 skip=0 fail=0 elapsed=140s
+===== Finished Er =====
+
+
+===== Starting Tm =====
+[Tm] Total: 555, Already done: 0.
+[Tm] 100/555 | success=100 skip=0 fail=0 | rate=13.7/s elapsed=7s remain≈33s
+[Tm] 200/555 | success=200 skip=0 fail=0 | rate=13.6/s elapsed=15s remain≈26s
+[Tm] 300/555 | success=300 skip=0 fail=0 | rate=13.5/s elapsed=22s remain≈19s
+[Tm] 400/555 | success=400 skip=0 fail=0 | rate=14.1/s elapsed=28s remain≈11s
+[Tm] 500/555 | success=500 skip=0 fail=0 | rate=14.5/s elapsed=34s remain≈4s
+[Tm] DONE. total=555 success=555 skip=0 fail=0 elapsed=39s
+===== Finished Tm =====
+
+
+===== Starting Yb =====
+[Yb] Total: 2988, Already done: 0.
+[Yb] 100/2988 | success=100 skip=0 fail=0 | rate=11.9/s elapsed=8s remain≈242s
+[Yb] 200/2988 | success=200 skip=0 fail=0 | rate=11.6/s elapsed=17s remain≈239s
+[Yb] 300/2988 | success=300 skip=0 fail=0 | rate=11.4/s elapsed=26s remain≈236s
+[Yb] 400/2988 | success=400 skip=0 fail=0 | rate=11.1/s elapsed=36s remain≈232s
+[Yb] 500/2988 | success=500 skip=0 fail=0 | rate=11.3/s elapsed=44s remain≈220s
+[Yb] 600/2988 | success=600 skip=0 fail=0 | rate=11.9/s elapsed=50s remain≈201s
+[Yb] 700/2988 | success=700 skip=0 fail=0 | rate=12.2/s elapsed=57s remain≈187s
+[Yb] 800/2988 | success=800 skip=0 fail=0 | rate=12.0/s elapsed=67s remain≈182s
+[Yb] 900/2988 | success=900 skip=0 fail=0 | rate=12.1/s elapsed=74s remain≈172s
+[Yb] 1000/2988 | success=1000 skip=0 fail=0 | rate=12.2/s elapsed=82s remain≈164s
+[Yb] 1100/2988 | success=1100 skip=0 fail=0 | rate=12.3/s elapsed=89s remain≈153s
+[Yb] 1200/2988 | success=1200 skip=0 fail=0 | rate=12.4/s elapsed=97s remain≈144s
+[Yb] 1300/2988 | success=1300 skip=0 fail=0 | rate=12.2/s elapsed=106s remain≈138s
+[Yb] 1400/2988 | success=1400 skip=0 fail=0 | rate=11.9/s elapsed=118s remain≈134s
+[Yb] 1500/2988 | success=1500 skip=0 fail=0 | rate=11.8/s elapsed=127s remain≈126s
+[Yb] 1600/2988 | success=1600 skip=0 fail=0 | rate=12.0/s elapsed=133s remain≈115s
+[Yb] 1700/2988 | success=1700 skip=0 fail=0 | rate=12.2/s elapsed=139s remain≈105s
+[Yb] 1800/2988 | success=1800 skip=0 fail=0 | rate=12.3/s elapsed=146s remain≈97s
+[Yb] 1900/2988 | success=1900 skip=0 fail=0 | rate=12.2/s elapsed=156s remain≈89s
+[Yb] 2000/2988 | success=2000 skip=0 fail=0 | rate=12.3/s elapsed=162s remain≈80s
+[Yb] 2100/2988 | success=2100 skip=0 fail=0 | rate=12.3/s elapsed=171s remain≈72s
+[Yb] 2200/2988 | success=2200 skip=0 fail=0 | rate=12.3/s elapsed=178s remain≈64s
+[Yb] 2300/2988 | success=2300 skip=0 fail=0 | rate=12.4/s elapsed=186s remain≈56s
+[Yb] 2400/2988 | success=2400 skip=0 fail=0 | rate=12.4/s elapsed=194s remain≈47s
+[Yb] 2500/2988 | success=2500 skip=0 fail=0 | rate=12.3/s elapsed=203s remain≈40s
+[Yb] 2600/2988 | success=2600 skip=0 fail=0 | rate=12.2/s elapsed=214s remain≈32s
+[Yb] 2700/2988 | success=2700 skip=0 fail=0 | rate=12.1/s elapsed=224s remain≈24s
+[Yb] 2800/2988 | success=2800 skip=0 fail=0 | rate=12.1/s elapsed=232s remain≈16s
+[Yb] 2900/2988 | success=2900 skip=0 fail=0 | rate=12.1/s elapsed=239s remain≈7s
+[Yb] DONE. total=2988 success=2988 skip=0 fail=0 elapsed=244s
+===== Finished Yb =====
+
+
+===== Starting Lu =====
+[Lu] Total: 1394, Already done: 0.
+[Lu] 100/1394 | success=100 skip=0 fail=0 | rate=11.9/s elapsed=8s remain≈109s
+[Lu] 200/1394 | success=200 skip=0 fail=0 | rate=12.0/s elapsed=17s remain≈100s
+[Lu] 300/1394 | success=300 skip=0 fail=0 | rate=12.3/s elapsed=24s remain≈89s
+[Lu] 400/1394 | success=400 skip=0 fail=0 | rate=12.7/s elapsed=31s remain≈78s
+[Lu] 500/1394 | success=500 skip=0 fail=0 | rate=13.2/s elapsed=38s remain≈67s
+[Lu] 600/1394 | success=600 skip=0 fail=0 | rate=13.6/s elapsed=44s remain≈58s
+[Lu] 700/1394 | success=700 skip=0 fail=0 | rate=13.5/s elapsed=52s remain≈51s
+[Lu] 800/1394 | success=800 skip=0 fail=0 | rate=13.3/s elapsed=60s remain≈45s
+[Lu] 900/1394 | success=900 skip=0 fail=0 | rate=13.4/s elapsed=67s remain≈37s
+[Lu] 1000/1394 | success=1000 skip=0 fail=0 | rate=13.7/s elapsed=73s remain≈29s
+[Lu] 1100/1394 | success=1100 skip=0 fail=0 | rate=13.9/s elapsed=79s remain≈21s
+[Lu] 1200/1394 | success=1200 skip=0 fail=0 | rate=14.0/s elapsed=86s remain≈14s
+[Lu] 1300/1394 | success=1300 skip=0 fail=0 | rate=13.7/s elapsed=95s remain≈7s
+[Lu] DONE. total=1394 success=1394 skip=0 fail=0 elapsed=101s
+===== Finished Lu =====
+

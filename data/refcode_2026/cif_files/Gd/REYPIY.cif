@@ -1,0 +1,150 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_REYPIY
+_chemical_name_common            
+'catena-[bis(mu-hydrogen 2,3-dihydroxybutanedioato)-hydroxido-diaqua-gadolinium(iii)]'
+_chemical_formula_moiety         '(C8 H15 Gd1 O15)n'
+_chemical_name_systematic        
+'catena-[bis(\m-hydrogen D-tartarato)-hydroxido-diaqua-gadolinium(iii)]'
+_symmetry_cell_setting           tetragonal
+_symmetry_space_group_name_H-M   'P 43 21 2'
+_symmetry_Int_Tables_number      96
+_space_group_name_Hall           'P 4nw 2abw'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,1/2+z
+3 1/2-y,1/2+x,3/4+z
+4 1/2+y,1/2-x,1/4+z
+5 1/2-x,1/2+y,3/4-z
+6 1/2+x,1/2-y,1/4-z
+7 y,x,-z
+8 -y,-x,1/2-z
+_cell_length_a                   6.05110(10)
+_cell_length_b                   6.05110(10)
+_cell_length_c                   36.4168(7)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     1333.43
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       cubic
+_cell_formula_units_Z            4
+_exptl_crystal_preparation       Luminescent
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Gd1 Gd 1.18299(5) 0.18299(5) 0.500000
+C1A C 0.6740(11) 0.2691(10) 0.46447(17)
+C2A C 0.5433(11) 0.3272(12) 0.43036(18)
+H2A H 0.561089 0.207425 0.412494
+C3A C 0.6297(11) 0.5412(12) 0.4131(2)
+H3A H 0.787481 0.520602 0.408100
+C4A C 0.5137(11) 0.5834(12) 0.3760(2)
+O11A O 0.8803(7) 0.2825(8) 0.46295(14)
+O12A O 0.5676(7) 0.2028(8) 0.49218(10)
+O21A O 0.3157(8) 0.3417(8) 0.44004(11)
+O31A O 0.6093(8) 0.7185(8) 0.43757(16)
+O41A O 0.5500(10) 0.4275(10) 0.35270(13)
+O42A O 0.3986(8) 0.7476(8) 0.37164(14)
+O1W O 0.8840(8) 0.1992(10) 0.54417(14)
+O2 O 0.8686(15) -0.1314(15) 0.500000
+H21A H 0.236252 0.304452 0.421647
+H31A H 0.693735 0.824387 0.428792
+H41A H 0.448863 0.412042 0.336370
+H11W H 0.774597 0.174421 0.529602
+H12W H 0.848104 0.328218 0.553198
+C5 C 1.2691(10) -0.3260(11) 0.53553(17)
+C6 C 1.3272(12) -0.4567(11) 0.56964(18)
+H8 H 1.207425 -0.438911 0.587506
+C7 C 1.5412(12) -0.3703(11) 0.5869(2)
+H9 H 1.520602 -0.212519 0.591900
+C8 C 1.5834(12) -0.4863(11) 0.6240(2)
+O9 O 1.2825(8) -0.1197(7) 0.53705(14)
+O10 O 1.2028(8) -0.4324(7) 0.50782(10)
+O11 O 1.3417(8) -0.6843(8) 0.55996(11)
+O12 O 1.7185(8) -0.3907(8) 0.56243(16)
+O13 O 1.4275(10) -0.4500(10) 0.64730(13)
+O14 O 1.7476(8) -0.6014(8) 0.62836(14)
+O15 O 1.1992(10) -0.1160(8) 0.45583(14)
+H10 H 1.304452 -0.763748 0.578353
+H11 H 1.824387 -0.306265 0.571208
+H12 H 1.412042 -0.551137 0.663630
+H13 H 1.174421 -0.225403 0.470398
+H14 H 1.328218 -0.151896 0.446802
+Gd1_2 Gd 0.18299(5) 0.18299(5) 0.500000
+Gd1_3 Gd 1.18299(5) -0.81701(5) 0.500000
+O12A_2 O 1.5676(7) 0.2028(8) 0.49218(10)
+O10_2 O 1.2028(8) 0.5676(7) 0.50782(10)
+O21A_2 O 1.3157(8) 0.3417(8) 0.44004(11)
+O11_2 O 1.3417(8) 0.3157(8) 0.55996(11)
+H2? H 0.805221 -0.189816 0.481222
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Gd1 O11A 1_555 1_555
+Gd1 O1W 1_555 1_555
+Gd1 O2 1_555 1_555
+Gd1 O9 1_555 1_555
+Gd1 O15 1_555 1_555
+Gd1 O12A_2 1_555 1_555
+Gd1 O10_2 1_555 1_555
+Gd1 O21A_2 1_555 1_555
+Gd1 O11_2 1_555 1_555
+C1A C2A 1_555 1_555
+C1A O11A 1_555 1_555
+C1A O12A 1_555 1_555
+C2A H2A 1_555 1_555
+C2A C3A 1_555 1_555
+C2A O21A 1_555 1_555
+C3A H3A 1_555 1_555
+C3A C4A 1_555 1_555
+C3A O31A 1_555 1_555
+C4A O41A 1_555 1_555
+C4A O42A 1_555 1_555
+O12A Gd1_2 1_555 1_555
+O21A H21A 1_555 1_555
+O21A Gd1_2 1_555 1_555
+O31A H31A 1_555 1_555
+O41A H41A 1_555 1_555
+O1W H11W 1_555 1_555
+O1W H12W 1_555 1_555
+C5 C6 1_555 1_555
+C5 O9 1_555 1_555
+C5 O10 1_555 1_555
+C6 H8 1_555 1_555
+C6 C7 1_555 1_555
+C6 O11 1_555 1_555
+C7 H9 1_555 1_555
+C7 C8 1_555 1_555
+C7 O12 1_555 1_555
+C8 O13 1_555 1_555
+C8 O14 1_555 1_555
+O10 Gd1_3 1_555 1_555
+O11 H10 1_555 1_555
+O11 Gd1_3 1_555 1_555
+O12 H11 1_555 1_555
+O13 H12 1_555 1_555
+O15 H13 1_555 1_555
+O15 H14 1_555 1_555
+
+#END

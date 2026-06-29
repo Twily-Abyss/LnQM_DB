@@ -1,0 +1,132 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_EDEQAF01
+_chemical_formula_moiety         '(C24 H38 Cl2 K1 O1 Tm1)n'
+_chemical_name_systematic        
+catena-(bis(\m~3~-Chloro)-bis(\h^5^-pentamethyl-cyclopentadienyl)-(tetrahydrofuran)-potassium-thulium)
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'C c'
+_symmetry_Int_Tables_number      9
+_space_group_name_Hall           'C -2yc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 x,-y,1/2+z
+3 1/2+x,1/2+y,z
+4 1/2+x,1/2-y,1/2+z
+_cell_length_a                   11.1491(13)
+_cell_length_b                   28.107(2)
+_cell_length_c                   8.5921(8)
+_cell_angle_alpha                90
+_cell_angle_beta                 102.485(8)
+_cell_angle_gamma                90
+_cell_volume                     2628.82
+_exptl_crystal_colour            yellow
+_cell_formula_units_Z            4
+_exptl_crystal_recrystallization_method tetrahydrofuran/hexanes
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Tm1 Tm 0.50000 0.37115(1) 0.50000
+K1 K 0.37092(13) 0.51919(4) 0.45389(12)
+Cl1 Cl 0.47988(14) 0.43740(4) 0.28239(13)
+Cl2 Cl 0.36524(13) 0.42448(4) 0.64503(13)
+C1 C 0.28182(66) 0.33190(22) 0.38731(88)
+C2 C 0.34234(57) 0.33083(22) 0.26023(69)
+C3 C 0.44235(52) 0.30006(19) 0.30152(69)
+C4 C 0.44406(54) 0.28116(17) 0.45424(71)
+C5 C 0.34590(57) 0.30223(20) 0.50907(63)
+C6 C 0.16289(60) 0.35865(30) 0.3827(10)
+C7 C 0.29910(77) 0.35330(30) 0.09877(74)
+C8 C 0.52657(66) 0.28710(28) 0.19049(98)
+C9 C 0.51724(97) 0.23874(21) 0.5281(14)
+C10 C 0.30512(85) 0.29110(33) 0.66148(89)
+C11 C 0.69324(45) 0.41954(16) 0.63996(56)
+C12 C 0.73680(44) 0.38938(18) 0.53153(59)
+C13 C 0.73296(58) 0.34216(19) 0.58913(71)
+C14 C 0.68719(57) 0.34283(23) 0.72749(74)
+C15 C 0.66324(45) 0.39115(19) 0.76220(56)
+C16 C 0.69186(52) 0.47311(17) 0.63154(78)
+C17 C 0.79013(56) 0.40428(25) 0.39305(71)
+C18 C 0.79465(59) 0.30055(21) 0.52409(82)
+C19 C 0.68492(63) 0.30240(24) 0.84255(83)
+C20 C 0.62755(56) 0.40839(27) 0.91144(63)
+O1 O 0.13111(45) 0.53838(18) 0.39615(60)
+C21 C 0.05892(64) 0.57600(26) 0.31234(84)
+C22 C -0.01602(63) 0.59468(29) 0.42541(96)
+C23 C -0.03138(95) 0.55165(40) 0.5221(13)
+C24 C 0.0614(10) 0.51776(46) 0.4948(18)
+Cl1A Cl 0.47988(14) 0.56260(4) 0.78239(13)
+Cl2A Cl 0.36524(13) 0.57552(4) 0.14503(13)
+K1A K 0.37092(13) 0.48081(4) -0.04611(12)
+K1A_2 K 0.37092(13) 0.48081(4) 0.95389(12)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Tm1 Cl1 1_555 1_555
+K1 Cl1 1_555 1_555
+Cl1 K1A 1_555 1_555
+Cl2 Tm1 1_555 1_555
+C1 Tm1 1_555 1_555
+C2 Tm1 1_555 1_555
+C3 Tm1 1_555 1_555
+C4 Tm1 1_555 1_555
+C5 Tm1 1_555 1_555
+C6 C1 1_555 1_555
+C7 C2 1_555 1_555
+C8 C3 1_555 1_555
+C9 C4 1_555 1_555
+C10 C5 1_555 1_555
+C11 Tm1 1_555 1_555
+C12 Tm1 1_555 1_555
+C13 Tm1 1_555 1_555
+C14 Tm1 1_555 1_555
+C15 Tm1 1_555 1_555
+C16 C11 1_555 1_555
+C17 C12 1_555 1_555
+C18 C13 1_555 1_555
+C19 C14 1_555 1_555
+C20 C15 1_555 1_555
+O1 K1 1_555 1_555
+C21 O1 1_555 1_555
+C22 C21 1_555 1_555
+C23 C22 1_555 1_555
+C24 O1 1_555 1_555
+Cl1A K1 1_555 1_555
+Cl2A K1 1_555 1_555
+K1A Cl2A 1_555 1_555
+K1A_2 Cl2 1_555 1_555
+K1 Cl2 1_555 1_555
+C1 C2 1_555 1_555
+C1 C5 1_555 1_555
+C2 C3 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C11 C12 1_555 1_555
+C11 C15 1_555 1_555
+C12 C13 1_555 1_555
+C13 C14 1_555 1_555
+C14 C15 1_555 1_555
+C23 C24 1_555 1_555
+Cl1A K1A_2 1_555 1_555
+
+#END

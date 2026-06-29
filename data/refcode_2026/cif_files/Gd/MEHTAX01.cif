@@ -1,0 +1,129 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_MEHTAX01
+_chemical_formula_moiety         '(C14 H7 Gd1 N2 O8)n'
+_chemical_name_systematic        
+'catena-[(\m-hydrogen pyridine-2,6-dicarboxylato)-(\m-pyridine-2,6-dicarboxylato)-gadolinium(iii)]'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/c'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2ybc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,1/2-z
+3 -x,-y,-z
+4 x,1/2-y,1/2+z
+_cell_length_a                   12.2790(4)
+_cell_length_b                   8.3880(3)
+_cell_length_c                   13.5380(3)
+_cell_angle_alpha                90.00
+_cell_angle_beta                 102.41(2)
+_cell_angle_gamma                90.00
+_cell_volume                     1361.78
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_thermal_displace_type
+O(4) O 0.1108(2) 0.0041(2) 0.2227(1) 0.0017 Uiso
+Gd(1) Gd 0.1978(1) 0.2331(1) 0.3180(1) 0.0010 Uiso
+O(2) O 0.3538(2) 0.0287(2) 0.3471(2) 0.0022 Uiso
+N(1) N 0.1362(2) 0.0161(2) 0.4206(2) 0.0013 Uiso
+C(8) C 0.0602(2) -0.0997(3) 0.2611(2) 0.0014 Uiso
+O(3) O 0.2313(2) 0.2760(2) 0.4972(2) 0.0022 Uiso
+C(9) C 0.0882(2) -0.1146(3) 0.3747(2) 0.0013 Uiso
+C(14) C 0.2074(2) 0.1825(4) 0.5619 0.0015 Uiso
+C(2) C 0.4847(3) 0.2385(4) 0.3737(2) 0.0019 Uiso
+C(6) C 0.4113(2) 0.4918(3) 0.3572(2) 0.0018 Uiso
+C(12) C 0.1377(2) -0.1040(3) 0.5802(2) 0.0018 Uiso
+C(13) C 0.1585(2) 0.0241(3) 0.5220(2) 0.0014 Uiso
+N(2) N 0.3955(2) 0.3344(3) 0.3558(2) 0.0016 Uiso
+O(7) O -0.0145(2) -0.1906(2) 0.2128(1) 0.0019 Uiso
+C(1) C 0.4640(2) 0.0635(3) 0.3719(2) 0.0021 Uiso
+C(10) C 0.0656(3) -0.2485(3) 0.4268(2) 0.0017 Uiso
+O(8) O 0.2197(2) 0.2117(2) 0.6544(2) 0.0021 Uiso
+O(1) O 0.2155(2) 0.5128(2) 0.3273(1) 0.0020 Uiso
+O(5) O 0.5356(2) -0.0352(3) 0.3896(2) 0.0037 Uiso
+C(7) C 0.3042(2) 0.5897(3) 0.3378(2) 0.0021 Uiso
+C(11) C 0.0954(3) -0.2429(3) 0.5323(2) 0.0020 Uiso
+O(6) O 0.3116(3) 0.7364(3) 0.3308(3) 0.0047 Uiso
+C(5) C 0.5169(3) 0.5590(4) 0.3746(2) 0.0026 Uiso
+C(3) C 0.5931(2) 0.2959(3) 0.3921(3) 0.0028 Uiso
+C(4) C 0.6062(2) 0.4599(4) 0.3922(2) 0.0029 Uiso
+H(12) H 0.1526 -0.0964 0.6503 0.0021 Uiso
+H(10) H 0.0326 -0.3385 0.3929 0.0021 Uiso
+H(11) H 0.0848 -0.3323 0.5701 0.0024 Uiso
+H(3) H 0.6535 0.2236 0.4040 0.0033 Uiso
+H(5) H 0.5256 0.6691 0.3744 0.0031 Uiso
+H(4) H 0.6807 0.5024 0.4039 0.0035 Uiso
+Gd(1)_2 Gd -0.1978(1) -0.2669(1) 0.1820(1) 0.0010 Uiso
+Gd(1)_3 Gd 0.1978(1) 0.2669(1) 0.8180(1) 0.0010 Uiso
+O(7)_2 O 0.0145(2) 0.3094(2) 0.2872(1) 0.0019 Uiso
+O(8)_2 O 0.2197(2) 0.2883(2) 0.1544(2) 0.0021 Uiso
+H1(2)? H 0.1530 -0.4069 0.6527 . .
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+O(4) Gd(1) 1_555 1_555
+O(4) C(8) 1_555 1_555
+Gd(1) O(2) 1_555 1_555
+Gd(1) N(1) 1_555 1_555
+Gd(1) O(3) 1_555 1_555
+Gd(1) N(2) 1_555 1_555
+Gd(1) O(1) 1_555 1_555
+Gd(1) O(7)_2 1_555 1_555
+Gd(1) O(8)_2 1_555 1_555
+O(2) C(1) 1_555 1_555
+N(1) C(9) 1_555 1_555
+N(1) C(13) 1_555 1_555
+C(8) C(9) 1_555 1_555
+C(8) O(7) 1_555 1_555
+O(3) C(14) 1_555 1_555
+C(9) C(10) 1_555 1_555
+C(14) C(13) 1_555 1_555
+C(14) O(8) 1_555 1_555
+C(2) N(2) 1_555 1_555
+C(2) C(1) 1_555 1_555
+C(2) C(3) 1_555 1_555
+C(6) N(2) 1_555 1_555
+C(6) C(7) 1_555 1_555
+C(6) C(5) 1_555 1_555
+C(12) C(13) 1_555 1_555
+C(12) C(11) 1_555 1_555
+C(12) H(12) 1_555 1_555
+O(7) Gd(1)_2 1_555 1_555
+C(1) O(5) 1_555 1_555
+C(10) C(11) 1_555 1_555
+C(10) H(10) 1_555 1_555
+O(8) Gd(1)_3 1_555 1_555
+O(1) C(7) 1_555 1_555
+C(7) O(6) 1_555 1_555
+C(11) H(11) 1_555 1_555
+C(5) C(4) 1_555 1_555
+C(5) H(5) 1_555 1_555
+C(3) C(4) 1_555 1_555
+C(3) H(3) 1_555 1_555
+C(4) H(4) 1_555 1_555
+
+#END

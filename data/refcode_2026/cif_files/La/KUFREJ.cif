@@ -1,0 +1,92 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_KUFREJ
+_chemical_formula_moiety         '3.67(La1 3+),Fe1 1+,3(C2 4-)'
+_chemical_name_systematic        'Tetra-lanthanum iron(i) tris(dicarbide)'
+_symmetry_cell_setting           hexagonal
+_symmetry_space_group_name_H-M   'P 63/m'
+_symmetry_Int_Tables_number      176
+_space_group_name_Hall           '-P 6c'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 x-y,x,1/2+z
+3 -y,x-y,z
+4 -x,-y,1/2+z
+5 -x+y,-x,z
+6 y,-x+y,1/2+z
+7 -x,-y,-z
+8 -x+y,-x,1/2-z
+9 y,-x+y,-z
+10 x,y,1/2-z
+11 x-y,x,-z
+12 -y,x-y,1/2-z
+_cell_length_a                   8.793(2)
+_cell_length_b                   8.793(2)
+_cell_length_c                   16.050(7)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                120
+_cell_volume                     1074.68
+_exptl_crystal_colour            gray
+_exptl_crystal_description       block
+_cell_formula_units_Z            6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_thermal_displace_type
+La1 La 0.39347(5) 0.33437(5) 0.08448(3) 0.0088 Uani
+La2 La 0.06318(8) 0.39877(8) 0.2500 0.0088 Uani
+Fe1 Fe 0.3333 0.6667 0.08260(12) 0.0075 Uani
+Fe2 Fe 0.6667 0.3333 0.2500 0.0087 Uani
+C1 C 0.0240(13) 0.2771(13) 0.0849(5) 0.0289 Uani
+C2 C 0.1475(10) 0.4426(10) 0.0831(5) 0.0118 Uani
+C3 C 0.2861(14) 0.2778(15) 0.2500 0.0107 Uani
+C4 C 0.4426(14) 0.2987(14) 0.2500 0.0074 Uani
+La3? La 0.0000 0.0000 0.02233(9) 0.0102 Uani
+La4? La 0.0000 0.0000 0.18995(9) 0.0105 Uani
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_23
+_atom_site_aniso_U_13
+_atom_site_aniso_U_12
+La1 0.0108(2) 0.00776(19) 0.00813(19) -0.00008(15) 0.00032(15) 0.00479(15)
+La2 0.0089(3) 0.0108(3) 0.0083(3) 0.000 0.000 0.0062(2)
+Fe1 0.0067(4) 0.0067(4) 0.0091(7) 0.000 0.000 0.0034(2)
+Fe2 0.0065(7) 0.0065(7) 0.0130(12) 0.000 0.000 0.0032(3)
+C1 0.023(4) 0.027(5) 0.004(3) 0.001(3) 0.001(3) -0.012(4)
+C2 0.008(3) 0.012(3) 0.014(3) -0.007(3) -0.009(3) 0.004(3)
+C3 0.007(4) 0.009(4) 0.012(5) 0.000 0.000 0.001(4)
+C4 0.006(4) 0.007(4) 0.005(4) 0.000 0.000 0.000(4)
+La3? 0.0073(3) 0.0073(3) 0.0161(7) 0.000 0.000 0.00366(17)
+La4? 0.0094(4) 0.0094(4) 0.0127(6) 0.000 0.000 0.00472(19)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+C1 C2 1_555 1_555
+C3 C4 1_555 1_555
+
+#END

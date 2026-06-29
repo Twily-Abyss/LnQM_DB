@@ -1,0 +1,52 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_IKIQIC
+_chemical_formula_moiety         'C70 6-,3(Eu1 2+)'
+_chemical_name_systematic        'Tri-europium C70fulleride'
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P 1'
+_symmetry_Int_Tables_number      1
+_space_group_name_Hall           'P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+_cell_length_a                   14.926(2)
+_cell_length_b                   10.130(1)
+_cell_length_c                   10.950(1)
+_cell_angle_alpha                90.00
+_cell_angle_beta                 96.111(2)
+_cell_angle_gamma                90.00
+_cell_volume                     1646.24
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+C2 C 0.50000 0.50000 0.50000
+Eu1 Eu 0.22(1) 0.00000 0.51(1)
+Eu2 Eu 0.76 0.00000 0.47(1)
+Eu3 Eu 0.26(1) 0.47(1) 0.04(1)
+Eu4 Eu 0.73(1) 0.50(1) 0.02(1)
+Eu5 Eu 0.97(1) 0.51(1) 0.63(1)
+Eu8 Eu 0.43(1) 0.91(1) 0.01(1)
+C1 C 0.00000 0.00000 0.00000
+Eu6? Eu 0.10(1) 0.53(1) 0.71(1)
+Eu7? Eu 0.40(1) 0.14(1) 0.02(1)
+
+#END

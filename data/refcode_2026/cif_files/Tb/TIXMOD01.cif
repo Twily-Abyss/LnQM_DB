@@ -1,0 +1,130 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_TIXMOD01
+_chemical_formula_moiety         '(C6 H14 O8 Tb1 1+)n,n(Cl1 O4 1-)'
+_chemical_name_systematic        
+"catena-[bis(\m~2~-(L)-Lactato-O,O',O'')-diaqua-terbium(iii) perchlorate]"
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'C 2'
+_symmetry_Int_Tables_number      5
+_space_group_name_Hall           'C 2y'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,y,-z
+3 1/2+x,1/2+y,z
+4 1/2-x,1/2+y,-z
+_cell_length_a                   8.635(2)
+_cell_length_b                   8.3357(19)
+_cell_length_c                   10.187(2)
+_cell_angle_alpha                90
+_cell_angle_beta                 92.002(4)
+_cell_angle_gamma                90
+_cell_volume                     732.8
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       block
+_cell_formula_units_Z            2
+_exptl_crystal_preparation       'magnetic properties; ferroelectric'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+C1 C 1.0082(17) 1.4559(17) 0.7093(17)
+H1 H 0.9516 1.4353 0.6283
+H2 H 1.0840 1.5380 0.6958
+H3 H 0.9380 1.4908 0.7745
+C2 C 1.0918(14) 1.2984(16) 0.7573(12)
+H4 H 1.1545 1.2570 0.6865
+C3 C 1.1938(17) 1.3384(15) 0.8702(14)
+H5 H 0.8442 0.7777 1.0923
+H6 H 0.9681 0.8219 1.2017
+O1 O 0.9892(11) 1.1893(13) 0.7879(8)
+H7 H 0.9308 1.1678 0.7217
+O2 O 1.2815(11) 1.4558(12) 0.8706(8)
+O3 O 1.1775(11) 1.2522(12) 0.9675(10)
+O4 O 0.8904(13) 0.8634(14) 1.1433(9)
+Tb1 Tb 1.0000 1.0523 1.0000
+C1A C 0.9918(17) 1.4559(17) 1.2907(17)
+H1A H 1.0484 1.4353 1.3717
+H2A H 0.9160 1.5380 1.3042
+H3A H 1.0620 1.4908 1.2255
+C2A C 0.9082(14) 1.2984(16) 1.2427(12)
+H4A H 0.8455 1.2570 1.3135
+C3A C 0.8062(17) 1.3384(15) 1.1298(14)
+H5A H 1.1558 0.7777 0.9077
+H6A H 1.0319 0.8219 0.7983
+O1A O 1.0108(11) 1.1893(13) 1.2121(8)
+H7A H 1.0692 1.1678 1.2783
+O2A O 0.7185(11) 1.4558(12) 1.1294(8)
+O2B O 0.7815(11) 0.9558(12) 0.8706(8)
+O2C O 1.2185(11) 0.9558(12) 1.1294(8)
+O3A O 0.8225(11) 1.2522(12) 1.0325(10)
+O4A O 1.1096(13) 0.8634(14) 0.8567(9)
+Tb1B Tb 1.5000 1.5523 1.0000
+Tb1B_2 Tb 0.5000 1.5523 1.0000
+Cl1 Cl 1.0000 0.9254(7) 0.5000
+O5 O 0.9063(16) 1.022(2) 0.5589(12)
+O6 O 0.9322(15) 0.8393(15) 0.4046(10)
+O5A O 1.0937(16) 1.022(2) 0.4411(12)
+O6A O 1.0678(15) 0.8393(15) 0.5954(10)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+C1 H1 1_555 1_555
+H2 C1 1_555 1_555
+H3 C1 1_555 1_555
+C2 C1 1_555 1_555
+H4 C2 1_555 1_555
+C3 C2 1_555 1_555
+Cl1 O5 1_555 1_555
+H5 O4 1_555 1_555
+H6 O4 1_555 1_555
+O1 C2 1_555 1_555
+H7 O1 1_555 1_555
+O2 C3 1_555 1_555
+O3 C3 1_555 1_555
+O4 Tb1 1_555 1_555
+O6 Cl1 1_555 1_555
+Tb1 O1 1_555 1_555
+C1A H1A 1_555 1_555
+H2A C1A 1_555 1_555
+H3A C1A 1_555 1_555
+C2A C1A 1_555 1_555
+H4A C2A 1_555 1_555
+C3A C2A 1_555 1_555
+H5A O4A 1_555 1_555
+H6A O4A 1_555 1_555
+O1A Tb1 1_555 1_555
+H7A O1A 1_555 1_555
+O2A C3A 1_555 1_555
+O2B Tb1 1_555 1_555
+O2C Tb1 1_555 1_555
+O3A Tb1 1_555 1_555
+O4A Tb1 1_555 1_555
+O5A Cl1 1_555 1_555
+O6A Cl1 1_555 1_555
+Tb1B O2 1_555 1_555
+Tb1B_2 O2A 1_555 1_555
+O3 Tb1 1_555 1_555
+C2A O1A 1_555 1_555
+C3A O3A 1_555 1_555
+
+#END

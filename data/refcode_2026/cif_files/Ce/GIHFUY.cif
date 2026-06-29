@@ -1,0 +1,135 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_GIHFUY
+_chemical_formula_moiety         'C20 H40 Ce1 Cl2 O5 1+,C4 H8 Ce1 Cl5 O1 1-'
+_chemical_name_systematic        
+'Dichloro-pentakis(tetrahydrofuran-O)-cerium(iii) pentachloro-(tetrahydrofuran-O)-cerium(iv)'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 2/c'
+_symmetry_Int_Tables_number      13
+_space_group_name_Hall           '-P 2yc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,y,1/2-z
+3 -x,-y,-z
+4 x,-y,1/2+z
+_cell_length_a                   12.363(6)
+_cell_length_b                   11.241(4)
+_cell_length_c                   13.956(8)
+_cell_angle_alpha                90
+_cell_angle_beta                 104.41(4)
+_cell_angle_gamma                90
+_cell_volume                     1878.48
+_exptl_crystal_colour            orange
+_cell_formula_units_Z            2
+_chemical_properties_physical    Air-sensitive
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Ce1 Ce 0.0000 0.6814(1) 0.7500
+Cl1 Cl -0.1118(4) 0.6890(4) 0.8923(3)
+O1 O -0.0992(9) 0.8601(9) 0.6629(8)
+O2 O -0.1776(8) 0.6122(9) 0.6363(7)
+O3 O 0.0000 0.4617(11) 0.7500
+C1 C -0.2087(19) 0.8960(23) 0.6728(16)
+C2 C -0.2521(21) 0.9873(22) 0.5947(16)
+C3 C -0.1684(18) 1.0012(19) 0.5361(14)
+C4 C -0.0662(18) 0.9394(17) 0.5926(17)
+C5 C -0.2021(15) 0.6269(19) 0.5276(11)
+C6 C -0.2869(17) 0.5282(16) 0.4902(13)
+C7 C -0.3505(18) 0.5161(23) 0.5718(14)
+C8 C -0.2660(15) 0.5380(15) 0.6655(12)
+C9 C 0.0141(16) 0.3857(16) 0.6661(13)
+C10 C -0.0179(28) 0.2656(17) 0.6925(21)
+Cl1A Cl 0.1118(4) 0.6890(4) 0.6077(3)
+O1A O 0.0992(9) 0.8601(9) 0.8371(8)
+C1A C 0.2087(19) 0.8960(23) 0.8272(16)
+C2A C 0.2521(21) 0.9873(22) 0.9053(16)
+C3A C 0.1684(18) 1.0012(19) 0.9639(14)
+C4A C 0.0662(18) 0.9394(17) 0.9074(17)
+O2A O 0.1776(8) 0.6122(9) 0.8637(7)
+C5A C 0.2021(15) 0.6269(19) 0.9724(11)
+C6A C 0.2869(17) 0.5282(16) 1.0098(13)
+C7A C 0.3505(18) 0.5161(23) 0.9282(14)
+C8A C 0.2660(15) 0.5380(15) 0.8345(12)
+C10A C 0.0179(28) 0.2656(17) 0.8075(21)
+C9A C -0.0141(16) 0.3857(16) 0.8339(13)
+Ce2 Ce 0.5000 0.7933(1) 0.7500
+Cl2 Cl 0.5023(4) 0.8079(3) 0.5664(3)
+Cl3 Cl 0.5000 0.5664(5) 0.7500
+Cl4 Cl 0.2840(4) 0.8081(4) 0.6993(3)
+O4 O 0.5000 1.0104(10) 0.7500
+C11 C 0.5640(15) 1.0825(13) 0.8340(11)
+C12 C 0.5164(14) 1.2120(10) 0.8014(11)
+Cl2A Cl 0.4977(4) 0.8079(3) 0.9336(3)
+Cl4A Cl 0.7160(4) 0.8081(4) 0.8007(3)
+C12A C 0.4836(14) 1.2120(10) 0.6986(11)
+C11A C 0.4360(15) 1.0825(13) 0.6660(11)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Ce1 Cl1 1_555 1_555
+Ce2 Cl2 1_555 1_555
+Cl3 Ce2 1_555 1_555
+Cl4 Ce2 1_555 1_555
+O1 Ce1 1_555 1_555
+O2 Ce1 1_555 1_555
+O3 Ce1 1_555 1_555
+O4 Ce2 1_555 1_555
+C1 O1 1_555 1_555
+C2 C1 1_555 1_555
+C3 C2 1_555 1_555
+C4 O1 1_555 1_555
+C5 O2 1_555 1_555
+C6 C5 1_555 1_555
+C7 C6 1_555 1_555
+C8 O2 1_555 1_555
+C9 O3 1_555 1_555
+C10 C9 1_555 1_555
+C11 O4 1_555 1_555
+C12 C11 1_555 1_555
+Cl1A Ce1 1_555 1_555
+O1A Ce1 1_555 1_555
+C1A O1A 1_555 1_555
+C2A C1A 1_555 1_555
+C3A C2A 1_555 1_555
+C4A O1A 1_555 1_555
+O2A Ce1 1_555 1_555
+C5A O2A 1_555 1_555
+C6A C5A 1_555 1_555
+C7A C6A 1_555 1_555
+C8A O2A 1_555 1_555
+C10A C10 1_555 1_555
+C9A O3 1_555 1_555
+Cl2A Ce2 1_555 1_555
+Cl4A Ce2 1_555 1_555
+C12A C12 1_555 1_555
+C11A O4 1_555 1_555
+C3 C4 1_555 1_555
+C7 C8 1_555 1_555
+C3A C4A 1_555 1_555
+C7A C8A 1_555 1_555
+C10A C9A 1_555 1_555
+C12A C11A 1_555 1_555
+
+#END

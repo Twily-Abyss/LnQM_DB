@@ -1,0 +1,127 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_JEYNUW
+_chemical_formula_moiety         'C26 H40 I1 N4 Sm1'
+_chemical_name_systematic        
+bis(\h^5^-Pentamethyl-cyclopentadienyl)-iodo-(1,5-pentamethylenetetrazolato-N,N')-samarium
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/a'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2yab'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,-z
+3 -x,-y,-z
+4 1/2+x,1/2-y,z
+_cell_length_a                   15.969(10)
+_cell_length_b                   10.741(10)
+_cell_length_c                   17.768(7)
+_cell_angle_alpha                90
+_cell_angle_beta                 108.81(4)
+_cell_angle_gamma                90
+_cell_volume                     2884.86
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Sm1 Sm 0.35185(5) -0.04402(7) 0.22531(4)
+I1 I 0.42741(9) -0.23523(13) 0.36100(8)
+N1 N 0.2243(10) -0.0418(18) 0.2814(11)
+N2 N 0.1918(11) 0.0558(18) 0.2326(10)
+N3 N 0.1269(10) 0.1078(17) 0.2490(10)
+N4 N 0.1173(8) 0.0411(13) 0.3104(8)
+C1 C 0.3767(14) 0.2073(17) 0.2337(16)
+C2 C 0.3990(13) 0.1717(19) 0.3118(14)
+C3 C 0.4805(14) 0.1009(19) 0.3272(13)
+C4 C 0.5029(12) 0.0979(19) 0.2591(15)
+C5 C 0.4368(14) 0.1647(20) 0.1985(11)
+C6 C 0.3001(20) 0.3021(24) 0.1919(30)
+C7 C 0.3545(22) 0.2088(32) 0.3692(23)
+C8 C 0.5389(25) 0.0564(30) 0.4143(17)
+C9 C 0.5880(15) 0.0346(28) 0.2510(27)
+C10 C 0.4492(25) 0.1978(37) 0.1219(15)
+C11 C 0.2705(12) -0.2486(19) 0.1434(10)
+C12 C 0.3536(11) -0.2443(18) 0.1314(10)
+C13 C 0.3621(10) -0.1456(20) 0.0878(10)
+C14 C 0.2793(13) -0.0769(22) 0.0660(10)
+C15 C 0.2221(11) -0.1405(21) 0.0991(11)
+C16 C 0.2315(15) -0.3454(24) 0.1817(13)
+C17 C 0.4263(13) -0.3493(22) 0.1631(13)
+C18 C 0.4348(15) -0.1122(28) 0.0506(14)
+C19 C 0.2520(19) 0.0337(27) 0.0077(15)
+C20 C 0.1247(13) -0.1210(28) 0.0860(15)
+C21 C 0.1778(10) -0.0463(18) 0.3285(11)
+C22 C 0.1919(14) -0.1390(23) 0.3963(15)
+C23 C 0.2101(15) -0.0760(26) 0.4728(13)
+C24 C 0.1254(16) -0.0079(24) 0.4864(13)
+C25 C 0.0936(15) 0.1015(21) 0.4356(13)
+C26 C 0.0508(11) 0.0751(19) 0.3461(12)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Sm1 I1 1_555 1_555
+N1 Sm1 1_555 1_555
+N2 Sm1 1_555 1_555
+N3 N2 1_555 1_555
+N4 N3 1_555 1_555
+C1 Sm1 1_555 1_555
+C2 Sm1 1_555 1_555
+C3 Sm1 1_555 1_555
+C4 Sm1 1_555 1_555
+C5 Sm1 1_555 1_555
+C6 C1 1_555 1_555
+C7 C2 1_555 1_555
+C8 C3 1_555 1_555
+C9 C4 1_555 1_555
+C10 C5 1_555 1_555
+C11 Sm1 1_555 1_555
+C12 Sm1 1_555 1_555
+C13 Sm1 1_555 1_555
+C14 Sm1 1_555 1_555
+C15 Sm1 1_555 1_555
+C16 C11 1_555 1_555
+C17 C12 1_555 1_555
+C18 C13 1_555 1_555
+C19 C14 1_555 1_555
+C20 C15 1_555 1_555
+C21 N1 1_555 1_555
+C22 C21 1_555 1_555
+C23 C22 1_555 1_555
+C24 C23 1_555 1_555
+C25 C24 1_555 1_555
+C26 N4 1_555 1_555
+N1 N2 1_555 1_555
+N4 C21 1_555 1_555
+C1 C2 1_555 1_555
+C1 C5 1_555 1_555
+C2 C3 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C11 C12 1_555 1_555
+C11 C15 1_555 1_555
+C12 C13 1_555 1_555
+C13 C14 1_555 1_555
+C14 C15 1_555 1_555
+C25 C26 1_555 1_555
+
+#END

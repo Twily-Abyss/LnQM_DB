@@ -1,0 +1,128 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_ELUZIX
+_chemical_formula_moiety         '(C7 H14 Dy1 O10 S1 1+)n,Cl1 1-'
+_chemical_name_systematic        
+'catena-[(\m-4-sulfonatobenzoato)-pentaaqua-dysprosium chloride]'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/c'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2ybc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,1/2-z
+3 -x,-y,-z
+4 x,1/2-y,1/2+z
+_cell_length_a                   16.1897(4)
+_cell_length_b                   5.8076(2)
+_cell_length_c                   15.3622(4)
+_cell_angle_alpha                90.00
+_cell_angle_beta                 93.422(2)
+_cell_angle_gamma                90.00
+_cell_volume                     1441.83
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       needle-like
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Dy1 Dy 0.789964(16) -0.94529(5) 0.353183(17)
+O1W O 0.9110(3) -0.7845(8) 0.4290(3)
+H1WA H 0.9173 -0.8426 0.4776
+H1WB H 0.936(4) -0.670(8) 0.414(5)
+O2W O 0.8567(3) -0.6550(7) 0.2593(3)
+H2WA H 0.8209 -0.5815 0.2315
+H2WB H 0.871(4) -0.711(11) 0.214(2)
+O3W O 0.7425(3) -0.8815(8) 0.4985(3)
+H3WA H 0.7398 -0.7428 0.5078
+H3WB H 0.731(5) -0.979(10) 0.534(4)
+O4W O 0.8507(2) -1.2450(8) 0.4515(3)
+H4WA H 0.8144 -1.3007 0.4800
+H4WB H 0.8969(19) -1.300(12) 0.461(5)
+O5W O 0.8958(3) -1.1491(8) 0.2782(3)
+H5WA H 0.8964 -1.2847 0.2930
+H5WB H 0.913(4) -1.095(12) 0.233(3)
+S1 S 0.29943(8) -0.6292(2) 0.36530(8)
+O1 O 0.7122(2) -0.6080(6) 0.3533(3)
+O2 O 0.6890(2) -0.2315(6) 0.3549(2)
+O3 O 0.2626(2) -0.4821(7) 0.2966(2)
+O4 O 0.2730(2) -0.5627(7) 0.4505(2)
+O5 O 0.2879(2) -0.8727(7) 0.3488(3)
+C1 C 0.6658(3) -0.4362(9) 0.3576(3)
+C2 C 0.5745(3) -0.4822(9) 0.3640(3)
+C3 C 0.5172(3) -0.3164(9) 0.3357(4)
+H3A H 0.5354 -0.1745 0.3163
+C4 C 0.4331(3) -0.3608(10) 0.3361(4)
+H4A H 0.3949 -0.2506 0.3160
+C5 C 0.4067(3) -0.5696(9) 0.3667(3)
+C6 C 0.4632(3) -0.7330(10) 0.3989(4)
+H6A H 0.4448 -0.8707 0.4218
+C7 C 0.5465(3) -0.6893(10) 0.3966(4)
+H7A H 0.5845 -0.7996 0.4172
+Dy1_2 Dy 0.789964(16) 0.05471(5) 0.353183(17)
+Dy1_3 Dy 0.210036(16) -0.44529(5) 0.146817(17)
+O2_2 O 0.6890(2) -1.2315(6) 0.3549(2)
+O3_2 O 0.7374(2) -0.9821(7) 0.2034(2)
+Cl1 Cl 0.95889(9) -0.5989(3) 0.61456(10)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Dy1 O1W 1_555 1_555
+Dy1 O2W 1_555 1_555
+Dy1 O3W 1_555 1_555
+Dy1 O4W 1_555 1_555
+Dy1 O5W 1_555 1_555
+Dy1 O1 1_555 1_555
+Dy1 O2_2 1_555 1_555
+Dy1 O3_2 1_555 1_555
+O1W H1WA 1_555 1_555
+O1W H1WB 1_555 1_555
+O2W H2WA 1_555 1_555
+O2W H2WB 1_555 1_555
+O3W H3WA 1_555 1_555
+O3W H3WB 1_555 1_555
+O4W H4WA 1_555 1_555
+O4W H4WB 1_555 1_555
+O5W H5WA 1_555 1_555
+O5W H5WB 1_555 1_555
+S1 O3 1_555 1_555
+S1 O4 1_555 1_555
+S1 O5 1_555 1_555
+S1 C5 1_555 1_555
+O1 C1 1_555 1_555
+O2 C1 1_555 1_555
+O2 Dy1_2 1_555 1_555
+O3 Dy1_3 1_555 1_555
+C1 C2 1_555 1_555
+C2 C3 1_555 1_555
+C2 C7 1_555 1_555
+C3 H3A 1_555 1_555
+C3 C4 1_555 1_555
+C4 H4A 1_555 1_555
+C4 C5 1_555 1_555
+C5 C6 1_555 1_555
+C6 H6A 1_555 1_555
+C6 C7 1_555 1_555
+C7 H7A 1_555 1_555
+
+#END

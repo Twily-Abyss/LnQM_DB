@@ -1,0 +1,116 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_SEFKIB
+_chemical_formula_moiety         '(C6 H18 As3 O6 Sm1)n,8(H2 O1)'
+_chemical_name_systematic        
+'catena-[tris(\m-dimethylarsinato)-samarium(iii) octahydrate]'
+_symmetry_cell_setting           hexagonal
+_symmetry_space_group_name_H-M   'P 63/m'
+_symmetry_Int_Tables_number      176
+_space_group_name_Hall           '-P 6c'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -y,x-y,z
+3 -x+y,-x,z
+4 -x,-y,1/2+z
+5 y,-x+y,1/2+z
+6 x-y,x,1/2+z
+7 -x,-y,-z
+8 y,-x+y,-z
+9 x-y,x,-z
+10 x,y,1/2-z
+11 -y,x-y,1/2-z
+12 -x+y,-x,1/2-z
+_cell_length_a                   10.8047(2)
+_cell_length_b                   10.8047(2)
+_cell_length_c                   10.8112(2)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                120
+_cell_volume                     1093.02
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       block
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Sm1 Sm 1.000000 1.000000 0.500000
+As1 As 0.863570 1.141170 0.250000
+O1 O 0.852050 1.046930 0.378270
+C1 C 0.703260 1.170020 0.250000
+C2 C 1.036810 1.320540 0.250000
+O4 O 0.852050 1.046930 0.121730
+As2 As 0.858830 0.722400 0.250000
+O5 O 0.953070 0.805120 0.378270
+C3 C 0.829980 0.533240 0.250000
+C4 C 0.679460 0.716270 0.250000
+O6 O 0.953070 0.805120 0.121730
+As3 As 1.277600 1.136430 0.250000
+O7 O 1.194880 1.147950 0.378270
+C5 C 1.466760 1.296740 0.250000
+C6 C 1.283730 0.963190 0.250000
+O8 O 1.194880 1.147950 0.121730
+Sm1_2 Sm 1.000000 1.000000 0.000000
+O1_2 O 1.147950 0.953070 0.621730
+O1_3 O 1.046930 1.194880 0.621730
+O1_4 O 0.805120 0.852050 0.621730
+O2 O 0.910080 1.354300 0.525010
+H2D H 0.947190 1.300150 0.553040
+H2E H 0.917120 1.383610 0.449030
+O3 O 0.666667 1.333333 0.622420
+H2C? H 1.057423 1.359467 0.334145
+H2B? H 1.115319 1.307310 0.220872
+H1A? H 0.712850 1.234350 0.182120
+H1C? H 0.615332 1.078030 0.238973
+H1B? H 0.699222 1.212505 0.328908
+H2A? H 1.026772 1.387079 0.194982
+H3B? H 0.688060 1.395530 0.681440
+H3A? H 0.744830 1.344920 0.588600
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Sm1 O1 1_555 1_555
+Sm1 O5 1_555 1_555
+Sm1 O7 1_555 1_555
+Sm1 O1_2 1_555 1_555
+Sm1 O1_3 1_555 1_555
+Sm1 O1_4 1_555 1_555
+As1 O1 1_555 1_555
+As1 C1 1_555 1_555
+As1 C2 1_555 1_555
+As1 O4 1_555 1_555
+O4 Sm1_2 1_555 1_555
+As2 O5 1_555 1_555
+As2 C3 1_555 1_555
+As2 C4 1_555 1_555
+As2 O6 1_555 1_555
+O6 Sm1_2 1_555 1_555
+As3 O7 1_555 1_555
+As3 C5 1_555 1_555
+As3 C6 1_555 1_555
+As3 O8 1_555 1_555
+O8 Sm1_2 1_555 1_555
+O2 H2D 1_555 1_555
+O2 H2E 1_555 1_555
+
+#END

@@ -1,0 +1,128 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_XOQDUC
+_chemical_formula_moiety         'C27 H39 Lu1 O1 Si1'
+_chemical_name_systematic        
+(2-Methoxyphenylsilane-O,Si)-bis(\h^5^-pentamethylcyclopentadienyl)-lutetium
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/c'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2ybc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,1/2-z
+3 -x,-y,-z
+4 x,1/2-y,1/2+z
+_cell_length_a                   10.0247(4)
+_cell_length_b                   12.8302(5)
+_cell_length_c                   20.0541(7)
+_cell_angle_alpha                90
+_cell_angle_beta                 92.144(2)
+_cell_angle_gamma                90
+_cell_volume                     2577.53
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       rod
+_chemical_melting_point          '189-192 deg.C(dec.)'
+_cell_formula_units_Z            4
+_exptl_crystal_recrystallization_method pentane
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Lu1 Lu 0.8018 0.2456(1) 0.38612(2)
+Si1 Si 0.989(1) 0.081 0.3907(2)
+O1 O 0.948(1) 0.271(1) 0.296
+C1 C 0.562(1) 0.168(1) 0.393(1)
+C2 C 0.551(1) 0.257(1) 0.352(1)
+C3 C 0.615(1) 0.236(1) 0.292(1)
+C4 C 0.668(1) 0.135(1) 0.297(1)
+C5 C 0.633(1) 0.092(1) 0.358(1)
+C6 C 0.491(2) 0.148(1) 0.457(1)
+C7 C 0.457(2) 0.347(1) 0.361(1)
+C8 C 0.605(2) 0.305(2) 0.230(1)
+C9 C 0.740(2) 0.076(1) 0.241(1)
+C10 C 0.652(2) -0.017(1) 0.383(1)
+C11 C 1.099(1) 0.134(1) 0.323(1)
+C12 C 1.230(2) 0.088(1) 0.311(1)
+C13 C 1.305(2) 0.123(2) 0.259(1)
+C14 C 1.261(2) 0.205(2) 0.218(1)
+C15 C 1.143(1) 0.252(1) 0.230(1)
+C16 C 1.069(1) 0.217(1) 0.283(1)
+C17 C 0.916(2) 0.362(1) 0.257(1)
+C18 C 0.861(2) 0.292(1) 0.509(1)
+C19 C 0.761(1) 0.361(1) 0.488(1)
+C20 C 0.816(2) 0.424(1) 0.441(1)
+C21 C 0.941(3) 0.409(2) 0.431(1)
+C22 C 0.976(2) 0.319(2) 0.473(1)
+C23 C 0.86 0.215(2) 0.564(1)
+C24 C 0.630(2) 0.374(2) 0.525(1)
+C25 C 0.73 0.518(1) 0.411(1)
+C26 C 0.997(3) 0.506(2) 0.383(1)
+C29 C 1.096(2) 0.235(2) 0.507(1)
+C27? C 1.09 0.423(2) 0.404(1)
+C28? C 1.133(3) 0.323(2) 0.459(1)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Lu1 Si1 1_555 1_555
+Si1 C11 1_555 1_555
+O1 Lu1 1_555 1_555
+C1 Lu1 1_555 1_555
+C2 Lu1 1_555 1_555
+C3 Lu1 1_555 1_555
+C4 Lu1 1_555 1_555
+C5 Lu1 1_555 1_555
+C6 C1 1_555 1_555
+C7 C2 1_555 1_555
+C8 C3 1_555 1_555
+C9 C4 1_555 1_555
+C10 C5 1_555 1_555
+C11 C12 1_555 1_555
+C12 C13 1_555 1_555
+C13 C14 1_555 1_555
+C14 C15 1_555 1_555
+C15 C16 1_555 1_555
+C16 O1 1_555 1_555
+C17 O1 1_555 1_555
+C18 Lu1 1_555 1_555
+C19 Lu1 1_555 1_555
+C20 Lu1 1_555 1_555
+C21 Lu1 1_555 1_555
+C22 Lu1 1_555 1_555
+C23 C18 1_555 1_555
+C24 C19 1_555 1_555
+C25 C20 1_555 1_555
+C26 C21 1_555 1_555
+C29 C22 1_555 1_555
+C1 C2 1_555 1_555
+C1 C5 1_555 1_555
+C2 C3 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C11 C16 1_555 1_555
+C18 C19 1_555 1_555
+C18 C22 1_555 1_555
+C19 C20 1_555 1_555
+C20 C21 1_555 1_555
+C21 C22 1_555 1_555
+
+#END

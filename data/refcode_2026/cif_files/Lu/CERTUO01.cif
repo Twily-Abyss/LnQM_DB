@@ -1,0 +1,116 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CERTUO01
+_chemical_formula_moiety         'C18 H48 Li3 Lu1 O6'
+_chemical_name_systematic        
+hexakis(\m~2~-Methylene)-tris(1,2-dimethoxyethane-O,O')-tri-lithium-lutetium
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'C 2/c'
+_symmetry_Int_Tables_number      15
+_space_group_name_Hall           '-C 2yc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,y,1/2-z
+3 1/2+x,1/2+y,z
+4 1/2-x,1/2+y,1/2-z
+5 -x,-y,-z
+6 x,-y,1/2+z
+7 1/2-x,1/2-y,-z
+8 1/2+x,1/2-y,1/2+z
+_cell_length_a                   13.9000
+_cell_length_b                   10.8300
+_cell_length_c                   18.3900
+_cell_angle_alpha                90.0
+_cell_angle_beta                 94.08
+_cell_angle_gamma                90.0
+_cell_volume                     2761.36
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Lu1 Lu 0.00000 0.66903 0.25000
+Li1 Li 0.00000 0.40390 0.25000
+Li2 Li -0.05050 0.77100 0.10595
+C1 C -0.08055 0.50380 0.32000
+C2 C 0.06690 0.83705 0.17300
+C3 C -0.14865 0.65560 0.16045
+C4 C 0.17920 0.27660 0.31580
+O1 O 0.07705 0.26040 0.29745
+C5 C 0.05370 0.15150 0.25780
+C6 C -0.20905 0.95870 0.06250
+O2 O -0.12215 0.90415 0.04505
+C7 C -0.11940 0.87270 -0.02990
+C8 C -0.02345 0.82055 -0.04025
+O3 O -0.01025 0.72020 0.00625
+C9 C 0.07100 0.64900 -0.00515
+Li2A Li 0.05050 0.77100 0.39405
+C2A C -0.06690 0.83705 0.32700
+C1A C 0.08055 0.50380 0.18000
+C5A C -0.05370 0.15150 0.24220
+O1A O -0.07705 0.26040 0.20255
+C4A C -0.17920 0.27660 0.18420
+C3A C 0.14865 0.65560 0.33955
+O2A O 0.12215 0.90415 0.45495
+C6A C 0.20905 0.95870 0.43750
+C7A C 0.11940 0.87270 0.52990
+C8A C 0.02345 0.82055 0.54025
+O3A O 0.01025 0.72020 0.49375
+C9A C -0.07100 0.64900 0.50515
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Lu1 C1 1_555 1_555
+Li1 C1 1_555 1_555
+Li2 C2 1_555 1_555
+C2 Lu1 1_555 1_555
+C3 Lu1 1_555 1_555
+C4 O1 1_555 1_555
+O1 Li1 1_555 1_555
+C5 O1 1_555 1_555
+C6 O2 1_555 1_555
+O2 Li2 1_555 1_555
+C7 O2 1_555 1_555
+C8 C7 1_555 1_555
+O3 Li2 1_555 1_555
+C9 O3 1_555 1_555
+Li2A C2A 1_555 1_555
+C2A Lu1 1_555 1_555
+C1A Lu1 1_555 1_555
+C5A C5 1_555 1_555
+O1A Li1 1_555 1_555
+C4A O1A 1_555 1_555
+C3A Lu1 1_555 1_555
+O2A Li2A 1_555 1_555
+C6A O2A 1_555 1_555
+C7A O2A 1_555 1_555
+C8A C7A 1_555 1_555
+O3A Li2A 1_555 1_555
+C9A O3A 1_555 1_555
+Li1 C1A 1_555 1_555
+Li2 C3 1_555 1_555
+C8 O3 1_555 1_555
+Li2A C3A 1_555 1_555
+C5A O1A 1_555 1_555
+C8A O3A 1_555 1_555
+
+#END

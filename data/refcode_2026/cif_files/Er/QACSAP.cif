@@ -1,0 +1,127 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_QACSAP
+_chemical_formula_moiety         '3(K1 1+),C12 H14 Er1 N2 O13 3-,5(H2 O1)'
+_chemical_name_systematic        
+'Tripotassium aqua-bis(nitrilotriacetato)-erbium(iii) pentahydrate'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'C 2/c'
+_symmetry_Int_Tables_number      15
+_space_group_name_Hall           '-C 2yc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,y,1/2-z
+3 1/2+x,1/2+y,z
+4 1/2-x,1/2+y,1/2-z
+5 -x,-y,-z
+6 x,-y,1/2+z
+7 1/2-x,1/2-y,-z
+8 1/2+x,1/2-y,1/2+z
+_cell_length_a                   15.343(5)
+_cell_length_b                   12.880(4)
+_cell_length_c                   26.154(8)
+_cell_angle_alpha                90
+_cell_angle_beta                 96.033(5)
+_cell_angle_gamma                90
+_cell_volume                     5139.87
+_exptl_crystal_colour            Yellow
+_cell_formula_units_Z            8
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Er1 Er 0.1775(1) 0.5416(1) 0.3543(1)
+O1 O 0.2412(2) 0.4982(3) 0.4368(1)
+O2 O 0.2358(3) 0.4163(4) 0.5100(2)
+O3 O 0.1688(3) 0.3601(3) 0.3563(2)
+O4 O 0.1218(3) 0.2094(3) 0.3826(2)
+O5 O 0.0285(2) 0.5492(3) 0.3209(1)
+O6 O -0.1143(2) 0.5656(3) 0.3281(1)
+O7 O 0.1736(2) 0.6770(3) 0.2952(1)
+O8 O 0.2228(3) 0.8210(4) 0.2622(2)
+O9 O 0.3219(2) 0.4944(3) 0.3389(1)
+O10 O 0.4649(2) 0.4943(3) 0.3647(2)
+O11 O 0.1273(2) 0.6838(3) 0.3995(1)
+O12 O 0.1436(3) 0.8252(3) 0.4480(2)
+O13 O 0.1658(2) 0.4719(3) 0.2667(1)
+N1 N 0.0623(3) 0.4711(3) 0.4151(2)
+N2 N 0.2986(3) 0.6836(3) 0.3803(2)
+C1 C 0.1029(3) 0.4841(5) 0.4684(2)
+C2 C 0.2008(3) 0.4637(5) 0.4726(2)
+C3 C 0.0454(3) 0.3615(4) 0.4021(2)
+C4 C 0.1185(3) 0.3062(4) 0.3798(2)
+C5 C -0.0201(3) 0.5299(4) 0.4040(2)
+C6 C -0.0374(3) 0.5493(4) 0.3464(2)
+C7 C 0.3073(4) 0.7472(5) 0.3339(2)
+C8 C 0.2285(4) 0.7493(4) 0.2944(2)
+C9 C 0.3809(3) 0.6275(4) 0.3951(2)
+C10 C 0.3901(3) 0.5326(4) 0.3638(2)
+C11 C 0.2719(3) 0.7468(5) 0.4225(2)
+C12 C 0.1733(4) 0.7535(4) 0.4231(2)
+K1 K 0.1029(1) 0.0345(1) 0.4402(1)
+K2 K 0.0000 0.7010(1) 0.2500
+K3 K 0.3147(1) 0.2627(1) 0.3382(1)
+K4 K 0.0879(2) 0.9765(3) 0.2599(2)
+O14 O 0.3315(3) 0.2559(4) 0.4449(2)
+O15 O 0.0091(4) 0.7964(4) 0.0590(2)
+O16 O 0.0000 0.3476(6) 0.2500
+O17 O -0.0113(3) -0.1565(6) 0.4906(2)
+O18 O 0.2073(5) 0.0246(7) 0.3489(3)
+O19 O 0.0003(9) 1.1549(11) 0.2782(5)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Er1 O1 1_555 1_555
+O1 C2 1_555 1_555
+O2 C2 1_555 1_555
+O3 Er1 1_555 1_555
+O4 C4 1_555 1_555
+O5 Er1 1_555 1_555
+O6 C6 1_555 1_555
+O7 Er1 1_555 1_555
+O8 C8 1_555 1_555
+O9 Er1 1_555 1_555
+O10 C10 1_555 1_555
+O11 Er1 1_555 1_555
+O12 C12 1_555 1_555
+O13 Er1 1_555 1_555
+N1 Er1 1_555 1_555
+N2 Er1 1_555 1_555
+C1 N1 1_555 1_555
+C2 C1 1_555 1_555
+C3 N1 1_555 1_555
+C4 O3 1_555 1_555
+C5 N1 1_555 1_555
+C6 O5 1_555 1_555
+C7 N2 1_555 1_555
+C8 O7 1_555 1_555
+C9 N2 1_555 1_555
+C10 O9 1_555 1_555
+C11 N2 1_555 1_555
+C12 O11 1_555 1_555
+C3 C4 1_555 1_555
+C5 C6 1_555 1_555
+C7 C8 1_555 1_555
+C9 C10 1_555 1_555
+C11 C12 1_555 1_555
+
+#END

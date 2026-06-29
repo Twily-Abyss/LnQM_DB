@@ -1,0 +1,139 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_KOTCUT
+_chemical_formula_moiety         '(C11 H15 Lu1 O6)n'
+_chemical_name_systematic        
+catena-[(\m-D-camphorato)-(\m-formato)-lutetium]
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P 21 21 21'
+_symmetry_Int_Tables_number      19
+_space_group_name_Hall           'P 2ac 2ab'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,-y,1/2+z
+3 -x,1/2+y,1/2-z
+4 1/2+x,1/2-y,-z
+_cell_length_a                   8.0349(3)
+_cell_length_b                   10.9499(4)
+_cell_length_c                   14.6841(5)
+_cell_angle_alpha                90.00
+_cell_angle_beta                 90.00
+_cell_angle_gamma                90.00
+_cell_volume                     1291.93
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       prism
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Lu1 Lu 0.92746(3) 0.79357(3) 1.00180(3)
+O4 O 1.1482(8) 0.6843(7) 1.0570(5)
+O7 O 1.0516(9) 0.7929(8) 0.8684(5)
+Lu1_2 Lu 1.42746(3) 0.70643(3) 0.99820(3)
+C1 C 1.1790(10) 0.7605(9) 0.8264(7)
+O5 O 1.3043(8) 0.5206(8) 1.0522(6)
+O2 O 1.3564(8) 0.8969(7) 1.0300(5)
+O4_2 O 1.6482(8) 0.8157(7) 0.9430(5)
+O1 O 1.5916(7) 0.5622(8) 0.9453(6)
+O7_2 O 1.5516(9) 0.7071(8) 1.1316(5)
+O6 O 1.3063(9) 0.7174(8) 0.8643(5)
+C2 C 1.1765(11) 0.7762(10) 0.7238(7)
+C10 C 1.6681(13) 0.9292(10) 0.9299(8)
+Lu1_3 Lu 1.92746(3) 0.79357(3) 1.00180(3)
+C13 C 1.012(3) 0.770(3) 0.6837(11)
+C4 C 1.282(2) 0.8827(16) 0.6931(10)
+H2A H 1.2341 0.7039 0.7003
+O5_2 O 1.8043(8) 0.9794(8) 0.9478(6)
+H10A H 1.5809 0.9756 0.9068
+H13B H 0.9984 0.6995 0.6448
+C7 C 1.020(2) 0.9006(18) 0.6238(12)
+H13A H 0.9248 0.7718 0.7294
+C11 C 1.453(4) 0.820(4) 0.6835(14)
+C6 C 1.2118(11) 0.9086(9) 0.5946(6)
+C9 C 1.261(2) 0.9888(14) 0.7529(8)
+H7B H 0.9877 0.9701 0.6610
+H7A H 0.9477 0.8968 0.5708
+H11B H 1.4457 0.7549 0.6399
+H11C H 1.4868 0.7874 0.7414
+H11A H 1.5342 0.8786 0.6633
+C12 C 1.288(4) 0.8134(16) 0.539(2)
+C3 C 1.2553(11) 1.0358(11) 0.5587(7)
+H9C H 1.1457 1.0127 0.7534
+H9A H 1.3274 1.0553 0.7310
+H9B H 1.2947 0.9680 0.8136
+H12A H 1.4042 0.8308 0.5309
+H12B H 1.2346 0.8112 0.4802
+H12C H 1.2752 0.7357 0.5682
+O1_2 O 1.4084(7) 1.0622(8) 0.5547(6)
+O2_2 O 1.1436(8) 1.1031(7) 0.5300(5)
+Lu1_4 Lu 1.57254(3) 1.20643(3) 0.50180(3)
+Lu1_5 Lu 1.07254(3) 1.29357(3) 0.49820(3)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Lu1 O4 1_555 1_555
+Lu1 O7 1_555 1_555
+O4 Lu1_2 1_555 1_555
+O5 Lu1_2 1_555 1_555
+O5_2 C10 1_555 1_555
+C10 H10A 1_555 1_555
+Lu1_2 O2 1_555 1_555
+Lu1_2 O4_2 1_555 1_555
+O4_2 Lu1_3 1_555 1_555
+O4_2 C10 1_555 1_555
+O5_2 Lu1_3 1_555 1_555
+Lu1_2 O1 1_555 1_555
+Lu1_2 O7_2 1_555 1_555
+Lu1_2 O6 1_555 1_555
+C13 H13B 1_555 1_555
+C12 H12A 1_555 1_555
+C12 H12B 1_555 1_555
+C11 H11B 1_555 1_555
+C11 H11C 1_555 1_555
+C6 C4 1_555 1_555
+C3 O1_2 1_555 1_555
+C6 C12 1_555 1_555
+Lu1_5 O2_2 1_555 1_555
+C9 H9C 1_555 1_555
+C4 C11 1_555 1_555
+C7 C13 1_555 1_555
+C2 C13 1_555 1_555
+C9 H9A 1_555 1_555
+C9 H9B 1_555 1_555
+C1 O6 1_555 1_555
+C6 C7 1_555 1_555
+O2_2 C3 1_555 1_555
+C7 H7B 1_555 1_555
+C2 C4 1_555 1_555
+C11 H11A 1_555 1_555
+C6 C3 1_555 1_555
+C13 H13A 1_555 1_555
+C2 H2A 1_555 1_555
+C2 C1 1_555 1_555
+C4 C9 1_555 1_555
+O7 C1 1_555 1_555
+C7 H7A 1_555 1_555
+O1_2 Lu1_4 1_555 1_555
+C12 H12C 1_555 1_555
+
+#END

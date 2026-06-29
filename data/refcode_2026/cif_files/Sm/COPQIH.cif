@@ -1,0 +1,142 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_COPQIH
+_chemical_formula_moiety         'C27 H48 Cl5 Mg2 O5 Sm1'
+_chemical_name_systematic        
+(\m~3~-Chloro)-(\m~3~-hydroxo)-tris(\m~2~-chloro)-chloro-(\h^5^-(2-methylpent-4-en-2-yl)-cyclopentadienyl)-tetrakis(tetrahydrofuran)-di-magnesium-samarium
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   10.773(2)
+_cell_length_b                   12.836(3)
+_cell_length_c                   15.478(3)
+_cell_angle_alpha                111.46(3)
+_cell_angle_beta                 107.71(3)
+_cell_angle_gamma                92.54(3)
+_cell_volume                     1868.09
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Sm1 Sm 0.0004(1) 0.2883(1) 0.1994(1)
+Mg1 Mg -0.2278(3) 0.1695(2) 0.2711(2)
+Mg2 Mg 0.0590(3) 0.1363(2) 0.3509(2)
+Cl1 Cl 0.0505(3) 0.5028(2) 0.3271(2)
+Cl2 Cl -0.2715(2) 0.2790(2) 0.1655(2)
+Cl3 Cl 0.2231(2) 0.2201(2) 0.3003(2)
+Cl4 Cl -0.0945(2) 0.0575(2) 0.1627(2)
+Cl5 Cl -0.1381(2) 0.0630(2) 0.3771(2)
+O1 O -0.0415(4) 0.2636(4) 0.3381(3)
+O2 O -0.3147(5) 0.2669(5) 0.3664(4)
+C1 C -0.3788(8) 0.2257(8) 0.4219(7)
+C2 C -0.4010(8) 0.3291(8) 0.4949(6)
+C3 C -0.3766(7) 0.4264(7) 0.4670(6)
+C4 C -0.2853(7) 0.3899(6) 0.4072(6)
+O3 O -0.3967(5) 0.0490(5) 0.1895(4)
+C5 C -0.5272(7) 0.0757(5) 0.1469(7)
+C6 C -0.6181(8) -0.0334(7) 0.0962(7)
+C7 C -0.5419(8) -0.1237(7) 0.1135(7)
+C8 C -0.4006(8) -0.0727(7) 0.1514(7)
+O4 O 0.1708(5) 0.2127(5) 0.4989(4)
+C9 C 0.2023(10) 0.1713(9) 0.5660(8)
+C10 C 0.2850(9) 0.2539(8) 0.6604(7)
+C11 C 0.2910(9) 0.3516(8) 0.6548(7)
+C12 C 0.1914(9) 0.3283(8) 0.5555(8)
+O5 O 0.1345(5) -0.0117(5) 0.3320(4)
+C13 C 0.2460(9) -0.0369(8) 0.3123(9)
+C14 C 0.2558(8) -0.1529(8) 0.3054(8)
+C15 C 0.1352(9) -0.2053(8) 0.2905(8)
+C16 C 0.0608(9) -0.1187(7) 0.3020(9)
+C17 C 0.1362(6) 0.3425(6) 0.0901(5)
+C18 C 0.0126(7) 0.3797(6) 0.0670(5)
+C19 C -0.0872(7) 0.2729(7) 0.0136(5)
+C20 C -0.0225(7) 0.1808(7) 0.0090(5)
+C21 C 0.1134(7) 0.2201(6) 0.0562(5)
+C22 C 0.2707(6) 0.4180(6) 0.1305(5)
+C23 C 0.3661(7) 0.3977(8) 0.2165(7)
+C24 C 0.2586(8) 0.5435(7) 0.1649(7)
+C25 C 0.3322(7) 0.3857(7) 0.0467(7)
+C26 C 0.2441(8) 0.3958(8) -0.0461(7)
+C27 C 0.2794(9) 0.4697(8) -0.0808(7)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Sm1 Cl1 1_555 1_555
+Mg1 Cl2 1_555 1_555
+Mg2 Cl3 1_555 1_555
+Cl2 Sm1 1_555 1_555
+Cl3 Sm1 1_555 1_555
+Cl4 Sm1 1_555 1_555
+Cl5 Mg1 1_555 1_555
+O1 Sm1 1_555 1_555
+O2 Mg1 1_555 1_555
+C1 O2 1_555 1_555
+C2 C1 1_555 1_555
+C3 C2 1_555 1_555
+C4 O2 1_555 1_555
+O3 Mg1 1_555 1_555
+C5 O3 1_555 1_555
+C6 C5 1_555 1_555
+C7 C6 1_555 1_555
+C8 O3 1_555 1_555
+O4 Mg2 1_555 1_555
+C9 O4 1_555 1_555
+C10 C9 1_555 1_555
+C11 C10 1_555 1_555
+C12 O4 1_555 1_555
+O5 Mg2 1_555 1_555
+C13 O5 1_555 1_555
+C14 C13 1_555 1_555
+C15 C14 1_555 1_555
+C16 O5 1_555 1_555
+C17 Sm1 1_555 1_555
+C18 Sm1 1_555 1_555
+C19 Sm1 1_555 1_555
+C20 Sm1 1_555 1_555
+C21 Sm1 1_555 1_555
+C22 C17 1_555 1_555
+C23 C22 1_555 1_555
+C24 C22 1_555 1_555
+C25 C22 1_555 1_555
+C26 C25 1_555 1_555
+C27 C26 1_555 1_555
+Mg1 Cl4 1_555 1_555
+Mg1 O1 1_555 1_555
+Mg2 Cl5 1_555 1_555
+Mg2 Cl4 1_555 1_555
+Mg2 O1 1_555 1_555
+C3 C4 1_555 1_555
+C7 C8 1_555 1_555
+C11 C12 1_555 1_555
+C15 C16 1_555 1_555
+C17 C18 1_555 1_555
+C17 C21 1_555 1_555
+C18 C19 1_555 1_555
+C19 C20 1_555 1_555
+C20 C21 1_555 1_555
+
+#END

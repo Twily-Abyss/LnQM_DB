@@ -1,0 +1,136 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_QOXCIQ
+_chemical_formula_moiety         '(H4 N1 1+)n,n(C2 H2 Gd1 O7 1-)'
+_chemical_name_systematic        
+'catena-(ammonium (\m~4~-carbonato)-carbonato-aqua-gadolinium(iii))'
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P b c a'
+_symmetry_Int_Tables_number      61
+_space_group_name_Hall           '-P 2ac 2ab'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,-y,1/2+z
+3 -x,1/2+y,1/2-z
+4 1/2+x,1/2-y,-z
+5 -x,-y,-z
+6 1/2+x,y,1/2-z
+7 x,1/2-y,1/2+z
+8 1/2-x,1/2+y,z
+_cell_length_a                   6.051(3)
+_cell_length_b                   9.205(5)
+_cell_length_c                   24.743(13)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     1378.17
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       plates
+_cell_formula_units_Z            8
+_exptl_crystal_preparation       'paramagnetic; luminescent'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_thermal_displace_type
+Gd1 Gd 0.23292(4) 0.08866(3) 0.307860(10) 0.0053 Uani
+O1 O 0.1643(6) 0.0973(5) 0.40287(16) 0.0101 Uani
+O2 O -0.0826(7) 0.2014(4) 0.35058(16) 0.0103 Uani
+O3 O -0.1140(8) 0.2204(6) 0.44043(18) 0.0243 Uani
+O4 O 0.1329(6) -0.1635(4) 0.32362(16) 0.0069 Uani
+O5 O -0.0867(6) -0.0452(4) 0.26774(16) 0.0070 Uani
+O6 O -0.0577(6) -0.2894(4) 0.26424(15) 0.0070 Uani
+C1 C -0.0166(10) 0.1747(7) 0.3996(2) 0.0103 Uani
+C2 C -0.0109(9) -0.1664(6) 0.2846(2) 0.0077 Uani
+O7 O 0.5584(7) 0.0018(5) 0.3517(2) 0.0120 Uani
+H1 H 0.665(12) 0.040(8) 0.347(3) 0.0140 Uiso
+H2 H 0.591(12) -0.065(8) 0.348(3) 0.0140 Uiso
+Gd1G Gd 0.26708(4) -0.41134(3) 0.307860(10) 0.0053 Uani
+Gd1E Gd -0.26708(4) 0.08866(3) 0.192140(10) 0.0053 Uani
+Gd1B Gd -0.23292(4) -0.41134(3) 0.192140(10) 0.0053 Uani
+O4G O 0.3671(6) 0.3365(4) 0.32362(16) 0.0069 Uani
+O5E O 0.4133(6) -0.0452(4) 0.23226(16) 0.0070 Uani
+O6B O 0.0577(6) 0.2106(4) 0.23576(15) 0.0070 Uani
+O6G O 0.5577(6) 0.2106(4) 0.26424(15) 0.0070 Uani
+N1 N 0.4529(10) 0.3142(7) 0.4495(2) 0.0170 Uani
+H3 H 0.364(12) 0.235(8) 0.437(3) 0.0210 Uiso
+H4 H 0.575(13) 0.297(8) 0.443(3) 0.0210 Uiso
+H5 H 0.403(11) 0.404(8) 0.435(3) 0.0210 Uiso
+H6 H 0.426(12) 0.315(8) 0.485(3) 0.0210 Uiso
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_23
+_atom_site_aniso_U_13
+_atom_site_aniso_U_12
+Gd1 0.00586(12) 0.00422(12) 0.00583(12) 0.00009(12) -0.00005(12) -0.00026(11)
+O1 0.0115(18) 0.012(2) 0.0069(19) -0.0009(18) 0.0017(15) 0.0033(18)
+O2 0.011(2) 0.013(2) 0.007(2) -0.0007(17) -0.0002(17) -0.0003(17)
+O3 0.023(2) 0.042(3) 0.008(2) -0.001(2) 0.002(2) 0.016(2)
+O4 0.0062(19) 0.0069(19) 0.0075(19) -0.0007(16) -0.0019(15) -0.0020(15)
+O5 0.0069(19) 0.0031(18) 0.011(2) 0.0030(16) -0.0001(16) -0.0020(15)
+O6 0.0080(19) 0.0050(19) 0.008(2) -0.0017(16) -0.0005(15) -0.0002(15)
+C1 0.008(3) 0.012(3) 0.011(3) -0.001(3) 0.002(2) 0.000(2)
+C2 0.006(3) 0.009(3) 0.008(3) 0.003(3) 0.003(2) 0.003(2)
+O7 0.008(2) 0.009(2) 0.019(2) 0.001(2) 0.0003(18) 0.0024(17)
+Gd1G 0.00586 0.00422 0.00583 9e-05 5e-05 0.00026
+Gd1E 0.00586 0.00422 0.00583 -9e-05 5e-05 -0.00026
+Gd1B 0.00586 0.00422 0.00583 -9e-05 -5e-05 0.00026
+O4G 0.0062 0.0069 0.0075 -0.0007 0.0019 0.002
+O5E 0.0069 0.0031 0.011 -0.003 0.0001 -0.002
+O6B 0.008 0.005 0.008 0.0017 -0.0005 0.0002
+O6G 0.008 0.005 0.008 -0.0017 0.0005 0.0002
+N1 0.017(3) 0.022(3) 0.012(3) 0.000(3) 0.000(2) -0.003(3)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Gd1 O1 1_555 1_555
+O1 C1 1_555 1_555
+O2 Gd1 1_555 1_555
+O3 C1 1_555 1_555
+O4 Gd1 1_555 1_555
+O5 Gd1 1_555 1_555
+O6 C2 1_555 1_555
+C1 O2 1_555 1_555
+C2 O4 1_555 1_555
+O7 Gd1 1_555 1_555
+H1 O7 1_555 1_555
+H2 O7 1_555 1_555
+N1 H3 1_555 1_555
+H4 N1 1_555 1_555
+H5 N1 1_555 1_555
+H6 N1 1_555 1_555
+Gd1G O4 1_555 1_555
+Gd1E O5 1_555 1_555
+Gd1B O6 1_555 1_555
+O4G Gd1 1_555 1_555
+O5E Gd1 1_555 1_555
+O6B Gd1 1_555 1_555
+O6G Gd1 1_555 1_555
+O5 C2 1_555 1_555
+O6 Gd1G 1_555 1_555
+Gd1E O6B 1_555 1_555
+
+#END

@@ -1,0 +1,116 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_SEYJOZ
+_chemical_formula_moiety         '(C12 H8 Br2 Eu1 N2)n'
+_chemical_name_systematic        
+catena-[bis(\m-bromo)-(1,10-phenanthroline)-europium(ii)]
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   8.0882(19)
+_cell_length_b                   9.756(2)
+_cell_length_c                   9.753(2)
+_cell_angle_alpha                68.623(17)
+_cell_angle_beta                 77.082(18)
+_cell_angle_gamma                77.109(18)
+_cell_volume                     689.956
+_exptl_crystal_colour            'dark red'
+_exptl_crystal_description       needle
+_cell_formula_units_Z            2
+_chemical_properties_physical    Air-sensitive
+_exptl_crystal_recrystallization_method acetonitrile
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Eu01 Eu 0.24998(6) 0.57536(6) 0.42468(6)
+Br01 Br 0.48202(13) 0.69645(11) 0.54075(13)
+Br02 Br -0.01799(13) 0.54094(13) 0.69661(12)
+N01 N 0.1140(10) 0.8508(9) 0.2957(9)
+N02 N 0.3858(10) 0.7049(9) 0.1502(9)
+C01 C -0.0173(13) 0.9209(13) 0.3674(15)
+H01 H -0.065930 0.868070 0.465820
+C02 C -0.0857(18) 1.0708(15) 0.301(2)
+H02 H -0.175800 1.119946 0.355819
+C03 C -0.022(2) 1.1446(15) 0.158(2)
+H03 H -0.070056 1.245076 0.111955
+C04 C 0.1136(18) 1.0753(12) 0.0787(16)
+C05 C 0.187(2) 1.1449(17) -0.073(2)
+H05 H 0.142311 1.245377 -0.123941
+C06 C 0.313(2) 1.074(2) -0.1440(18)
+H06 H 0.357150 1.124492 -0.244479
+C07 C 0.3854(18) 0.9242(16) -0.0762(12)
+C08 C 0.524(2) 0.841(2) -0.1438(15)
+H08 H 0.573347 0.885499 -0.244263
+C09 C 0.5859(18) 0.700(2) -0.0696(16)
+H09 H 0.676668 0.644942 -0.118336
+C10 C 0.5171(13) 0.6326(15) 0.0802(12)
+H10 H 0.564890 0.533872 0.132717
+C11 C 0.3192(13) 0.8488(12) 0.0760(10)
+C12 C 0.1795(12) 0.9237(10) 0.1532(11)
+Eu01_2 Eu -0.24998(6) 0.42464(6) 0.57532(6)
+Eu01_3 Eu 0.75002(6) 0.42464(6) 0.57532(6)
+Br01_2 Br 0.51798(13) 0.30355(11) 0.45925(13)
+Br02_2 Br 0.01799(13) 0.45906(13) 0.30339(12)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Eu01 Br01 1_555 1_555
+Eu01 Br02 1_555 1_555
+Eu01 N01 1_555 1_555
+Eu01 N02 1_555 1_555
+Eu01 Br01_2 1_555 1_555
+Eu01 Br02_2 1_555 1_555
+Br01 Eu01_3 1_555 1_555
+Br02 Eu01_2 1_555 1_555
+N01 C01 1_555 1_555
+N01 C12 1_555 1_555
+N02 C10 1_555 1_555
+N02 C11 1_555 1_555
+C01 H01 1_555 1_555
+C01 C02 1_555 1_555
+C02 H02 1_555 1_555
+C02 C03 1_555 1_555
+C03 H03 1_555 1_555
+C03 C04 1_555 1_555
+C04 C05 1_555 1_555
+C04 C12 1_555 1_555
+C05 H05 1_555 1_555
+C05 C06 1_555 1_555
+C06 H06 1_555 1_555
+C06 C07 1_555 1_555
+C07 C08 1_555 1_555
+C07 C11 1_555 1_555
+C08 H08 1_555 1_555
+C08 C09 1_555 1_555
+C09 H09 1_555 1_555
+C09 C10 1_555 1_555
+C10 H10 1_555 1_555
+C11 C12 1_555 1_555
+Eu01_2 Br02_2 1_555 1_555
+Eu01_3 Br01_2 1_555 1_555
+
+#END

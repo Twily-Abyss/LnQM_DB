@@ -1,0 +1,161 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_HIKLES
+_chemical_formula_moiety         '(C9 H12 Al2 Cl8 Sm1)n'
+_chemical_name_systematic        
+catena-(hexakis(\m~2~-Chloro)-(\h^6^-mesitylene)-dichloro-di-aluminium-samarium(ii))
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/n'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2yn'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2-z
+3 -x,-y,-z
+4 1/2+x,1/2-y,1/2+z
+_cell_length_a                   21.424(4)
+_cell_length_b                   9.376(1)
+_cell_length_c                   21.496(4)
+_cell_angle_alpha                90
+_cell_angle_beta                 91.10(2)
+_cell_angle_gamma                90
+_cell_volume                     4317.14
+_exptl_crystal_colour            red
+_cell_formula_units_Z            8
+_exptl_crystal_recrystallization_method benzene
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Sm1 Sm 0.1254(1) 0.7641(3) 0.6879(1)
+Cl1 Cl 0.1958(6) 0.8452(15) 0.8153(7)
+Cl2 Cl 0.2621(5) 0.7098(14) 0.6615(5)
+Cl3 Cl 0.1777(6) 1.0709(15) 0.6962(7)
+Cl4 Cl 0.1686(6) 0.4967(15) 0.7476(6)
+Cl5 Cl 0.1190(7) 0.9132(14) 0.5665(7)
+Cl6 Cl 0.1175(7) 0.5596(14) 0.5806(6)
+Cl7 Cl 0.1641(7) 0.7117(20) 0.4394(7)
+Cl8 Cl 0.0074(7) 0.7237(22) 0.4820(7)
+Al1 Al 0.2367(6) 1.0341(16) 0.7768(7)
+Al2 Al 0.1010(7) 0.7258(18) 0.5124(7)
+C1 C -0.009(2) 0.653(5) 0.693(2)
+C2 C 0.014(2) 0.648(5) 0.755(2)
+C3 C 0.027(2) 0.767(6) 0.786(2)
+C4 C 0.017(2) 0.899(7) 0.754(3)
+C5 C 0.002(2) 0.912(5) 0.698(2)
+C6 C -0.012(2) 0.777(7) 0.662(2)
+C7 C -0.026(3) 0.514(7) 0.660(3)
+C8 C 0.042(3) 0.763(7) 0.852(3)
+C9 C -0.008(3) 1.060(6) 0.658(3)
+Cl2A Cl 0.2379(5) 1.2098(14) 0.8385(5)
+Cl4A Cl 0.3314(6) 0.9967(15) 0.7524(6)
+Al1A Al 0.2633(6) 0.5341(16) 0.7232(7)
+Sm2 Sm 0.3123(1) 1.2036(2) 0.3744(1)
+Cl9 Cl 0.3385(5) 1.2572(13) 0.2372(5)
+Cl10 Cl 0.3041(6) 0.8984(14) 0.3229(7)
+Cl11 Cl 0.2529(6) 1.4719(15) 0.3288(6)
+Cl12 Cl 0.1849(6) 1.1236(15) 0.3053(6)
+Cl13 Cl 0.4358(6) 1.0580(14) 0.3874(7)
+Cl14 Cl 0.4204(5) 1.4117(13) 0.3754(6)
+Cl15 Cl 0.5619(6) 1.2525(19) 0.3357(8)
+Cl16 Cl 0.5178(6) 1.2732(21) 0.4913(7)
+Al3 Al 0.2760(7) 1.4377(16) 0.2331(7)
+Al4 Al 0.4889(6) 1.2504(17) 0.3989(7)
+C10 C 0.217(2) 1.217(6) 0.475(2)
+C11 C 0.253(3) 1.337(6) 0.483(2)
+C12 C 0.312(2) 1.335(6) 0.502(2)
+C13 C 0.339(2) 1.214(6) 0.512(3)
+C14 C 0.309(2) 1.097(6) 0.508(2)
+C15 C 0.244(2) 1.094(5) 0.487(2)
+C16 C 0.149(2) 1.250(7) 0.455(3)
+C17 C 0.342(3) 1.482(6) 0.518(3)
+C18 C 0.333(4) 0.943(9) 0.519(4)
+Cl10A Cl 0.1959(6) 1.3984(14) 0.1771(7)
+Cl12A Cl 0.3151(6) 1.6236(15) 0.1947(6)
+Al3A Al 0.2240(7) 0.9377(16) 0.2669(7)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Sm1 Cl1 1_555 1_555
+Sm2 Cl9 1_555 1_555
+Cl1 Al1 1_555 1_555
+Cl2 Sm1 1_555 1_555
+Cl3 Sm1 1_555 1_555
+Cl4 Sm1 1_555 1_555
+Cl5 Sm1 1_555 1_555
+Cl6 Sm1 1_555 1_555
+Cl7 Al2 1_555 1_555
+Cl8 Al2 1_555 1_555
+Cl9 Al3 1_555 1_555
+Cl10 Sm2 1_555 1_555
+Cl11 Sm2 1_555 1_555
+Cl12 Sm2 1_555 1_555
+Cl13 Sm2 1_555 1_555
+Cl14 Sm2 1_555 1_555
+Cl15 Al4 1_555 1_555
+Cl16 Al4 1_555 1_555
+Al1 Cl3 1_555 1_555
+Al2 Cl5 1_555 1_555
+Al3 Cl11 1_555 1_555
+Al4 Cl13 1_555 1_555
+C1 Sm1 1_555 1_555
+C2 Sm1 1_555 1_555
+C3 Sm1 1_555 1_555
+C4 Sm1 1_555 1_555
+C5 Sm1 1_555 1_555
+C6 Sm1 1_555 1_555
+C7 C1 1_555 1_555
+C8 C3 1_555 1_555
+C9 C5 1_555 1_555
+C10 Sm2 1_555 1_555
+C11 Sm2 1_555 1_555
+C12 Sm2 1_555 1_555
+C13 Sm2 1_555 1_555
+C14 Sm2 1_555 1_555
+C15 Sm2 1_555 1_555
+C16 C10 1_555 1_555
+C17 C12 1_555 1_555
+C18 C14 1_555 1_555
+Cl2A Al1 1_555 1_555
+Cl4A Al1 1_555 1_555
+Cl10A Al3 1_555 1_555
+Cl12A Al3 1_555 1_555
+Al1A Cl2 1_555 1_555
+Al3A Cl10 1_555 1_555
+Cl4 Al1A 1_555 1_555
+Cl6 Al2 1_555 1_555
+Cl12 Al3A 1_555 1_555
+Cl14 Al4 1_555 1_555
+C1 C2 1_555 1_555
+C1 C6 1_555 1_555
+C2 C3 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C5 C6 1_555 1_555
+C10 C11 1_555 1_555
+C10 C15 1_555 1_555
+C11 C12 1_555 1_555
+C12 C13 1_555 1_555
+C13 C14 1_555 1_555
+C14 C15 1_555 1_555
+
+#END

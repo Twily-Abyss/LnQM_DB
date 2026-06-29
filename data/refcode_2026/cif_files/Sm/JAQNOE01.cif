@@ -1,0 +1,165 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_JAQNOE01
+_chemical_formula_moiety         'C24 H28 B3 N16 Sm1,C4 H8 O1'
+_chemical_name_systematic        
+'bis(Hydrogen tris(pyrazolyl)borato)-(\mH-hydrogen bis(pyrazolyl)borato)-samarium(iii) tetrahydrofuran solvate'
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'C m c 21'
+_symmetry_Int_Tables_number      36
+_space_group_name_Hall           'C 2c -2'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,1/2+z
+3 -x,y,z
+4 x,-y,1/2+z
+5 1/2+x,1/2+y,z
+6 1/2-x,1/2-y,1/2+z
+7 1/2-x,1/2+y,z
+8 1/2+x,1/2-y,1/2+z
+_cell_length_a                   13.685(4)
+_cell_length_b                   17.131(4)
+_cell_length_c                   15.021(2)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     3521.49
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+C16 C 0.05625 0.22925 0.4415
+C17 C 0.00000 0.1215 0.343
+O1 O 0.091 0.1625 0.3805
+C16B C -0.05625 0.22925 0.4415
+O1B O -0.091 0.1625 0.3805
+Sm1 Sm 0.50000 0.22272 0.37670
+N1 N 0.38665 0.1667 0.2603
+N2 N 0.40635 0.105 0.2063
+N3 N 0.50000 0.0708 0.3835
+N4 N 0.50000 0.02445 0.3153
+N5 N 0.38043 0.17932 0.49895
+N6 N 0.40583 0.17607 0.58530
+N7 N 0.50000 0.3224 0.5105
+N8 N 0.50000 0.30045 0.5977
+N9 N 0.62188 0.33193 0.34955
+N10 N 0.59148 0.38487 0.2881
+C1 C 0.29995 0.1938 0.2272
+C2 C 0.26745 0.15085 0.15530
+C3 C 0.3389 0.094 0.14505
+C4 C 0.50000 0.0215 0.4589
+C5 C 0.50000 -0.05200 0.4337
+C6 C 0.50000 -0.05360 0.34170
+C7 C 0.30048 0.14138 0.4896
+C8 C 0.27052 0.11437 0.57060
+C9 C 0.33675 0.13775 0.62845
+C10 C 0.50000 0.40065 0.5074
+C11 C 0.50000 0.42885 0.5988
+C12 C 0.50000 0.3651 0.6511
+C13 C 0.70187 0.36067 0.3885
+C14 C 0.72382 0.43348 0.35030
+C15 C 0.65465 0.44525 0.29025
+B1 B 0.50000 0.0561 0.2201
+B2 B 0.50000 0.2139 0.6236
+B3 B 0.50000 0.3678 0.232
+N1B N 0.61335 0.1667 0.2603
+N2B N 0.59365 0.105 0.2063
+N5B N 0.61957 0.17932 0.49895
+N6B N 0.59417 0.17607 0.58530
+N9B N 0.37812 0.33193 0.34955
+N10B N 0.40852 0.38487 0.2881
+C1B C 0.70005 0.1938 0.2272
+C2B C 0.73255 0.15085 0.15530
+C3B C 0.6611 0.094 0.14505
+C7B C 0.69952 0.14138 0.4896
+C8B C 0.72948 0.11437 0.57060
+C9B C 0.66325 0.13775 0.62845
+C13B C 0.29813 0.36067 0.3885
+C14B C 0.27618 0.43348 0.35030
+C15B C 0.34535 0.44525 0.29025
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Sm1 N1 1_555 1_555
+N1 N2 1_555 1_555
+N2 C3 1_555 1_555
+N3 Sm1 1_555 1_555
+N4 N3 1_555 1_555
+N5 Sm1 1_555 1_555
+N6 N5 1_555 1_555
+N7 Sm1 1_555 1_555
+N8 N7 1_555 1_555
+N9 Sm1 1_555 1_555
+N10 N9 1_555 1_555
+C1 N1 1_555 1_555
+C2 C1 1_555 1_555
+C3 C2 1_555 1_555
+C4 N3 1_555 1_555
+C5 C4 1_555 1_555
+C6 N4 1_555 1_555
+C7 N5 1_555 1_555
+C8 C7 1_555 1_555
+C9 N6 1_555 1_555
+C10 N7 1_555 1_555
+C11 C10 1_555 1_555
+C12 N8 1_555 1_555
+C13 N9 1_555 1_555
+C14 C13 1_555 1_555
+C15 N10 1_555 1_555
+B1 N2 1_555 1_555
+B2 N6 1_555 1_555
+B3 N10 1_555 1_555
+C16 O1 1_555 1_555
+C17 O1 1_555 1_555
+N1B Sm1 1_555 1_555
+N2B B1 1_555 1_555
+N5B Sm1 1_555 1_555
+N6B B2 1_555 1_555
+N9B Sm1 1_555 1_555
+N10B B3 1_555 1_555
+C1B N1B 1_555 1_555
+C2B C1B 1_555 1_555
+C3B N2B 1_555 1_555
+C7B N5B 1_555 1_555
+C8B C7B 1_555 1_555
+C9B N6B 1_555 1_555
+C13B N9B 1_555 1_555
+C14B C13B 1_555 1_555
+C15B N10B 1_555 1_555
+C16B C16 1_555 1_555
+O1B C17 1_555 1_555
+N4 B1 1_555 1_555
+N8 B2 1_555 1_555
+C5 C6 1_555 1_555
+C8 C9 1_555 1_555
+C11 C12 1_555 1_555
+C14 C15 1_555 1_555
+N1B N2B 1_555 1_555
+N5B N6B 1_555 1_555
+N9B N10B 1_555 1_555
+C2B C3B 1_555 1_555
+C8B C9B 1_555 1_555
+C14B C15B 1_555 1_555
+C16B O1B 1_555 1_555
+
+#END

@@ -1,0 +1,109 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_DEYYOV
+_chemical_formula_moiety         'C19 H23 Lu1 O1'
+_chemical_name_systematic        
+tris(\h^5^-Cyclopentadienyl)-tetrahydrofuran-lutetium
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/n'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2yn'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2-z
+3 -x,-y,-z
+4 1/2+x,1/2-y,1/2+z
+_cell_length_a                   8.107(1)
+_cell_length_b                   24.545(4)
+_cell_length_c                   8.187(2)
+_cell_angle_alpha                90
+_cell_angle_beta                 101.10(1)
+_cell_angle_gamma                90
+_cell_volume                     1598.62
+_exptl_crystal_colour            colorless
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Lu1 Lu 0.5734(1) 0.3563 0.4433(1)
+C1 C 0.5191(48) 0.2771(11) 0.2013(33)
+C2 C 0.5871(39) 0.2528(13) 0.3557(36)
+C3 C 0.4733(28) 0.2543(11) 0.4597(36)
+C4 C 0.3287(43) 0.2821(13) 0.3807(55)
+C5 C 0.3641(48) 0.2970(13) 0.2221(46)
+C6 C 0.8665(34) 0.3367(12) 0.3643(42)
+C7 C 0.7839(29) 0.3842(17) 0.2445(36)
+C8 C 0.7929(31) 0.4298(13) 0.3491(40)
+C9 C 0.8653(35) 0.4194(12) 0.4964(41)
+C10 C 0.9052(32) 0.3661(17) 0.5088(45)
+C11 C 0.6488(35) 0.3942(17) 0.7558(27)
+C12 C 0.5681(67) 0.3431(17) 0.7586(42)
+C13 C 0.4174(53) 0.3509(12) 0.7074(44)
+C14 C 0.3917(38) 0.4011(14) 0.6512(36)
+C15 C 0.5352(39) 0.4329(14) 0.6790(31)
+C16 C 0.4150(29) 0.4302(16) 0.0958(34)
+C17 C 0.2455(45) 0.4520(19) 0.0093(40)
+C18 C 0.1147(36) 0.4344(20) 0.0908(38)
+C19 C 0.2137(27) 0.4290(12) 0.2744(28)
+O1 O 0.3927(16) 0.4167(6) 0.2629(17)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Lu1 C1 1_555 1_555
+C1 C2 1_555 1_555
+C2 Lu1 1_555 1_555
+C3 Lu1 1_555 1_555
+C4 Lu1 1_555 1_555
+C5 Lu1 1_555 1_555
+C6 Lu1 1_555 1_555
+C7 Lu1 1_555 1_555
+C8 Lu1 1_555 1_555
+C9 Lu1 1_555 1_555
+C10 Lu1 1_555 1_555
+C11 Lu1 1_555 1_555
+C12 Lu1 1_555 1_555
+C13 Lu1 1_555 1_555
+C14 Lu1 1_555 1_555
+C15 Lu1 1_555 1_555
+C16 C17 1_555 1_555
+C17 C18 1_555 1_555
+C18 C19 1_555 1_555
+C19 O1 1_555 1_555
+O1 Lu1 1_555 1_555
+C1 C5 1_555 1_555
+C2 C3 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C6 C7 1_555 1_555
+C6 C10 1_555 1_555
+C7 C8 1_555 1_555
+C8 C9 1_555 1_555
+C9 C10 1_555 1_555
+C11 C12 1_555 1_555
+C11 C15 1_555 1_555
+C12 C13 1_555 1_555
+C13 C14 1_555 1_555
+C14 C15 1_555 1_555
+C16 O1 1_555 1_555
+
+#END

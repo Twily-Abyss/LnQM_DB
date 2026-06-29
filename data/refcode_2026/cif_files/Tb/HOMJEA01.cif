@@ -1,0 +1,135 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_HOMJEA01
+_chemical_formula_moiety         '(C13 H9 N2 O7 Tb1)n'
+_chemical_name_systematic        
+catena-[(\m-nicotinato)-(\m-pyridine-2,5-dicarboxylato)-terbium]
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/c'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2ybc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,1/2-z
+3 -x,-y,-z
+4 x,1/2-y,1/2+z
+_cell_length_a                   9.2251(7)
+_cell_length_b                   14.1475(13)
+_cell_length_c                   10.5131(10)
+_cell_angle_alpha                90.00
+_cell_angle_beta                 95.760(2)
+_cell_angle_gamma                90.00
+_cell_volume                     1365.16
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       rod
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Tb1 Tb 0.124590(14) 0.133818(10) 0.471251(12)
+C1 C 0.1096(3) 0.0038(2) 0.7330(3)
+C2 C 0.1709(4) -0.0132(2) 0.8684(3)
+C3 C 0.2842(4) 0.0402(2) 0.9259(3)
+H3A H 0.3262 0.0873 0.8801
+C4 C 0.3342(4) 0.0233(3) 1.0506(3)
+H4A H 0.4121 0.0574 1.0903
+C5 C 0.2666(5) -0.0453(3) 1.1159(3)
+H5A H 0.2988 -0.0551 1.2016
+C6 C 0.1121(4) -0.0821(3) 0.9412(3)
+H6A H 0.0365 -0.1190 0.9029
+C7 C 0.4029(3) 0.2446(2) 0.6541(3)
+C8 C 0.2623(3) 0.2837(2) 0.6945(3)
+C9 C 0.5382(3) 0.2755(2) 0.7064(3)
+H9A H 0.5458 0.3239 0.7666
+C10 C 0.6626(3) 0.2332(2) 0.6680(3)
+H10A H 0.7548 0.2549 0.6983
+C11 C 0.6463(3) 0.1581(2) 0.5837(3)
+C12 C 0.5068(3) 0.1330(2) 0.5340(3)
+H12A H 0.4963 0.0833 0.4758
+C13 C 0.7758(3) 0.1003(2) 0.5521(3)
+H1WA H 0.032(5) 0.275(3) 0.283(2)
+H1WB H -0.043(4) 0.305(2) 0.374(4)
+N1 N 0.1582(4) -0.0982(2) 1.0636(3)
+N2 N 0.3866(3) 0.17637(18) 0.5654(2)
+O1 O 0.1583(3) 0.07391(17) 0.6796(2)
+O2 O 0.0173(3) -0.05273(17) 0.6828(2)
+O3 O 0.1486(2) 0.26357(15) 0.62393(19)
+O4 O 0.2689(2) 0.33080(16) 0.79588(19)
+O5 O 0.7535(2) 0.01337(15) 0.5385(2)
+O6 O 0.8931(2) 0.14335(16) 0.5463(2)
+O1W O 0.0113(3) 0.26233(18) 0.3535(2)
+Tb1_2 Tb 1.124590(14) 0.133818(10) 0.471251(12)
+Tb1_3 Tb -0.124590(14) -0.133818(10) 0.528749(12)
+Tb1_4 Tb 0.875410(14) -0.133818(10) 0.528749(12)
+Tb1_5 Tb 0.124590(14) 0.366182(10) 0.971251(12)
+O2_2 O -0.0173(3) 0.05273(17) 0.3172(2)
+O4_2 O 0.2689(2) 0.16920(16) 0.29588(19)
+O5_2 O 0.2465(2) -0.01337(15) 0.4615(2)
+O6_2 O -0.1069(2) 0.14335(16) 0.5463(2)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Tb1 N2 1_555 1_555
+Tb1 O1 1_555 1_555
+Tb1 O3 1_555 1_555
+Tb1 O1W 1_555 1_555
+Tb1 O2_2 1_555 1_555
+Tb1 O4_2 1_555 1_555
+Tb1 O5_2 1_555 1_555
+Tb1 O6_2 1_555 1_555
+C1 C2 1_555 1_555
+C1 O1 1_555 1_555
+C1 O2 1_555 1_555
+C2 C3 1_555 1_555
+C2 C6 1_555 1_555
+C3 H3A 1_555 1_555
+C3 C4 1_555 1_555
+C4 H4A 1_555 1_555
+C4 C5 1_555 1_555
+C5 H5A 1_555 1_555
+C5 N1 1_555 1_555
+C6 H6A 1_555 1_555
+C6 N1 1_555 1_555
+C7 C8 1_555 1_555
+C7 C9 1_555 1_555
+C7 N2 1_555 1_555
+C8 O3 1_555 1_555
+C8 O4 1_555 1_555
+C9 H9A 1_555 1_555
+C9 C10 1_555 1_555
+C10 H10A 1_555 1_555
+C10 C11 1_555 1_555
+C11 C12 1_555 1_555
+C11 C13 1_555 1_555
+C12 H12A 1_555 1_555
+C12 N2 1_555 1_555
+C13 O5 1_555 1_555
+C13 O6 1_555 1_555
+H1WA O1W 1_555 1_555
+H1WB O1W 1_555 1_555
+O2 Tb1_3 1_555 1_555
+O4 Tb1_5 1_555 1_555
+O5 Tb1_4 1_555 1_555
+O6 Tb1_2 1_555 1_555
+
+#END

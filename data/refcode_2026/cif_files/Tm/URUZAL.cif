@@ -1,0 +1,150 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_URUZAL
+_chemical_formula_moiety         '(H4 B4 O16 Tm1 1-)n,3(H2 O1),K1 1+'
+_chemical_name_systematic        
+'catena-[potassium tetrakis(\m-hydroxytrioxoborato)-thulium(iii) trihydrate]'
+_symmetry_cell_setting           trigonal
+_symmetry_space_group_name_H-M   'P -3 1 m'
+_symmetry_Int_Tables_number      162
+_space_group_name_Hall           '-P 3 2'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -y,x-y,z
+3 -x+y,-x,z
+4 y,x,z
+5 x-y,-y,z
+6 -x,-x+y,z
+7 -x,-y,-z
+8 y,-x+y,-z
+9 x-y,x,-z
+10 -y,-x,-z
+11 -x+y,y,-z
+12 x,x-y,-z
+_cell_length_a                   4.5472(7)
+_cell_length_b                   4.5472(7)
+_cell_length_c                   12.151(3)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                120
+_cell_volume                     217.586
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       plate
+_cell_formula_units_Z            1
+_exptl_crystal_preparation       Luminescent
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+B1 B 0.666667 0.333333 0.8401(16)
+O1 O 0.605(2) 0.000000 0.8803(9)
+O2 O 0.666667 0.333333 0.7171(12)
+Tm1 Tm 0.000000 0.000000 1.000000
+O3 O 1.000000 0.6050(20) 0.8803(9)
+O4 O 0.3950(20) 0.395(2) 0.8803(9)
+B2 B -0.333333 -0.666667 0.8401(16)
+O5 O 0.000000 -0.3950(20) 0.8803(9)
+O6 O -0.333333 -0.666667 0.7171(12)
+O7 O -0.6050(20) -0.605(2) 0.8803(9)
+O8 O -0.395(2) -1.000000 0.8803(9)
+B3 B -0.333333 0.333333 0.8401(16)
+O9 O 0.000000 0.6050(20) 0.8803(9)
+O10 O -0.333333 0.333333 0.7171(12)
+O11 O -0.6050(20) 0.395(2) 0.8803(9)
+O12 O -0.395(2) 0.000000 0.8803(9)
+B4 B -0.666667 -0.333333 1.1599(16)
+O13 O -0.605(2) 0.000000 1.1197(9)
+O14 O -0.666667 -0.333333 1.2829(12)
+O15 O -1.000000 -0.6050(20) 1.1197(9)
+O16 O -0.3950(20) -0.395(2) 1.1197(9)
+B B -0.666667 -1.333333 0.8401(16)
+B_2 B -0.666667 -0.333333 0.8401(16)
+B_3 B -0.666667 0.666667 0.8401(16)
+B_4 B 0.333333 -0.333333 0.8401(16)
+B_5 B 0.333333 0.666667 0.8401(16)
+B_6 B 1.333333 0.666667 0.8401(16)
+B_7 B -1.333333 -0.666667 1.1599(16)
+B_8 B -0.333333 -0.666667 1.1599(16)
+B_9 B -0.333333 0.333333 1.1599(16)
+O13_2 O 0.395(2) 0.000000 1.1197(9)
+O15_2 O 0.000000 0.3950(20) 1.1197(9)
+Tm1_2 Tm -1.000000 -1.000000 1.000000
+Tm1_3 Tm -1.000000 0.000000 1.000000
+Tm1_4 Tm 0.000000 -1.000000 1.000000
+Tm1_5 Tm 0.000000 1.000000 1.000000
+Tm1_6 Tm 1.000000 0.000000 1.000000
+Tm1_7 Tm 1.000000 1.000000 1.000000
+K1 K 0.000000 0.000000 0.633(2)
+O3W O 0.491(12) 0.000000 0.550(3)
+O4W? O 0.510(14) 0.000000 0.655(4)
+Tm3? Tm 0.000000 0.000000 0.883(6)
+Tm4? Tm 0.000000 0.000000 0.810(7)
+Tm2? Tm 0.000000 0.000000 0.926(3)
+Tm1? Tm 0.000000 0.000000 0.984(4)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+B1 O1 1_555 1_555
+B1 O2 1_555 1_555
+B1 O3 1_555 1_555
+B1 O4 1_555 1_555
+O1 B_4 1_555 1_555
+O1 Tm1_6 1_555 1_555
+Tm1 O4 1_555 1_555
+Tm1 O5 1_555 1_555
+Tm1 O12 1_555 1_555
+Tm1 O16 1_555 1_555
+Tm1 O13_2 1_555 1_555
+Tm1 O15_2 1_555 1_555
+O3 B_6 1_555 1_555
+O3 Tm1_7 1_555 1_555
+O4 B_5 1_555 1_555
+B2 O5 1_555 1_555
+B2 O6 1_555 1_555
+B2 O7 1_555 1_555
+B2 O8 1_555 1_555
+O5 B_4 1_555 1_555
+O7 B_2 1_555 1_555
+O7 Tm1_2 1_555 1_555
+O8 B 1_555 1_555
+O8 Tm1_4 1_555 1_555
+B3 O9 1_555 1_555
+B3 O10 1_555 1_555
+B3 O11 1_555 1_555
+B3 O12 1_555 1_555
+O9 B_5 1_555 1_555
+O9 Tm1_5 1_555 1_555
+O11 B_3 1_555 1_555
+O11 Tm1_3 1_555 1_555
+O12 B_2 1_555 1_555
+B4 O13 1_555 1_555
+B4 O14 1_555 1_555
+B4 O15 1_555 1_555
+B4 O16 1_555 1_555
+O13 B_9 1_555 1_555
+O13 Tm1_3 1_555 1_555
+O15 B_7 1_555 1_555
+O15 Tm1_2 1_555 1_555
+O16 B_8 1_555 1_555
+B_9 O15_2 1_555 1_555
+
+#END

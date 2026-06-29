@@ -1,0 +1,149 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_AZUMUG
+_chemical_formula_moiety         '(C18 H12 Au3 Gd1 N8 O2)n'
+_chemical_name_systematic        
+catena-(tetrakis(\m-cyano)-diaqua-cyano-(1,10-phenanthroline)-gadolinium-tri-gold)
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/n'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2yn'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2-z
+3 -x,-y,-z
+4 1/2+x,1/2-y,1/2+z
+_cell_length_a                   10.7792(3)
+_cell_length_b                   13.8913(3)
+_cell_length_c                   15.5504(5)
+_cell_angle_alpha                90.00
+_cell_angle_beta                 98.167(3)
+_cell_angle_gamma                90.00
+_cell_volume                     2304.86
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       needle
+_cell_formula_units_Z            4
+_exptl_crystal_preparation       Luminescent
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Au1 Au -0.00463(3) 0.617473(19) 1.015712(19)
+Au2 Au 0.57596(2) 0.690588(19) 0.620897(19)
+Au3 Au -0.12912(3) 0.97112(2) 0.92475(2)
+Gd1 Gd 0.08863(3) 0.75265(2) 0.69088(2)
+O1 O 0.2563(4) 0.8227(3) 0.7871(3)
+H1A H 0.3176 0.8359 0.7591
+H1B H 0.2635 0.8532 0.8378
+N2 N -0.0564(6) 0.5609(4) 1.2027(4)
+N1 N 0.0454(6) 0.6847(4) 0.8303(4)
+N7 N 0.1194(5) 0.9108(4) 0.6133(4)
+N8 N 0.0739(5) 0.7425(4) 0.5260(4)
+N6 N -0.2581(6) 1.0434(5) 1.0814(4)
+N3 N 0.2959(5) 0.7049(4) 0.6492(4)
+N5 N -0.0209(6) 0.8750(4) 0.7683(4)
+C3 C 0.3968(7) 0.6919(5) 0.6360(5)
+C2 C -0.0364(7) 0.5789(5) 1.1342(5)
+C1 C 0.0248(7) 0.6600(5) 0.8976(5)
+C4 C 0.7615(7) 0.7067(5) 0.6267(5)
+C6 C -0.2078(7) 1.0181(5) 1.0243(6)
+C5 C -0.0612(7) 0.9135(5) 0.8247(5)
+C11 C 0.1389(6) 0.9073(5) 0.5289(5)
+C15 C 0.1200(6) 0.8168(5) 0.4834(5)
+C10 C 0.1748(6) 0.9890(5) 0.4835(5)
+C8 C 0.1629(6) 1.0803(5) 0.6129(5)
+H8 H 0.1696 1.1382 0.6433
+C7 C 0.1313(6) 0.9964(5) 0.6529(5)
+H7 H 0.1177 0.9998 0.7106
+C9 C 0.1839(6) 1.0771(5) 0.5287(5)
+H9 H 0.2041 1.1331 0.5010
+C12 C 0.2003(7) 0.9776(6) 0.3957(5)
+H12 H 0.2261 1.0306 0.3663
+C16 C 0.1214(7) 0.7205(6) 0.3554(5)
+H16 H 0.1399 0.7118 0.2993
+C14 C 0.1438(6) 0.8097(5) 0.3976(5)
+C13 C 0.1878(7) 0.8925(6) 0.3555(5)
+H13 H 0.2078 0.8867 0.2995
+O2 O 0.0971(5) 0.5813(3) 0.6798(3)
+H2A H 0.1270 0.5661 0.6337
+H2B H 0.0236 0.5583 0.6774
+N4 N 0.8666(5) 0.7205(4) 0.6385(4)
+C18 C 0.0493(6) 0.6598(5) 0.4830(5)
+H18 H 0.0157 0.6089 0.5109
+C17 C 0.0723(7) 0.6472(6) 0.3977(5)
+H17 H 0.0540 0.5887 0.3698
+Gd1_2 Gd 1.08863(3) 0.75265(2) 0.69088(2)
+N4_2 N -0.1334(5) 0.7205(4) 0.6385(4)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Au1 C2 1_555 1_555
+Au1 C1 1_555 1_555
+Au2 C3 1_555 1_555
+Au2 C4 1_555 1_555
+Au3 C6 1_555 1_555
+Au3 C5 1_555 1_555
+Gd1 O1 1_555 1_555
+Gd1 N1 1_555 1_555
+Gd1 N7 1_555 1_555
+Gd1 N8 1_555 1_555
+Gd1 N3 1_555 1_555
+Gd1 N5 1_555 1_555
+Gd1 O2 1_555 1_555
+Gd1 N4_2 1_555 1_555
+O1 H1A 1_555 1_555
+O1 H1B 1_555 1_555
+N2 C2 1_555 1_555
+N1 C1 1_555 1_555
+N7 C11 1_555 1_555
+N7 C7 1_555 1_555
+N8 C15 1_555 1_555
+N8 C18 1_555 1_555
+N6 C6 1_555 1_555
+N3 C3 1_555 1_555
+N5 C5 1_555 1_555
+C4 N4 1_555 1_555
+C11 C15 1_555 1_555
+C11 C10 1_555 1_555
+C15 C14 1_555 1_555
+C10 C9 1_555 1_555
+C10 C12 1_555 1_555
+C8 H8 1_555 1_555
+C8 C7 1_555 1_555
+C8 C9 1_555 1_555
+C7 H7 1_555 1_555
+C9 H9 1_555 1_555
+C12 H12 1_555 1_555
+C12 C13 1_555 1_555
+C16 H16 1_555 1_555
+C16 C14 1_555 1_555
+C16 C17 1_555 1_555
+C14 C13 1_555 1_555
+C13 H13 1_555 1_555
+O2 H2A 1_555 1_555
+O2 H2B 1_555 1_555
+N4 Gd1_2 1_555 1_555
+C18 H18 1_555 1_555
+C18 C17 1_555 1_555
+C17 H17 1_555 1_555
+
+#END

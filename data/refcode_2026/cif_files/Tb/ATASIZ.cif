@@ -1,0 +1,111 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_ATASIZ
+_chemical_formula_moiety         
+'(C3 H14 N1 O11 P3 Tb1 1+)n,2n(H2 O1),n(Cl1 1-)'
+_chemical_name_systematic        
+'catena-((\m-tetrahydrogen nitrilotris(methylene)triphosphonato)-diaqua-terbium chloride dihydrate)'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'C c'
+_symmetry_Int_Tables_number      9
+_space_group_name_Hall           'C -2yc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 x,-y,1/2+z
+3 1/2+x,1/2+y,z
+4 1/2+x,1/2-y,1/2+z
+_cell_length_a                   11.14639(21)
+_cell_length_b                   17.63006(21)
+_cell_length_c                   8.55030(19)
+_cell_angle_alpha                90.0
+_cell_angle_beta                 115.4404(13)
+_cell_angle_gamma                90.0
+_cell_volume                     1517.3
+_exptl_crystal_colour            white
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_thermal_displace_type
+Tb1 Tb 0.5682(6) 0.79353(11) 0.69998 0.0086 Uiso
+P1 P 0.4162(8) 0.7106(4) 1.2379(10) 0.0105 Uiso
+P2 P 0.7539(8) 0.77882(33) 1.2146(11) 0.0105 Uiso
+P3 P 0.7179(9) 0.6178(4) 0.9185(11) 0.0105 Uiso
+O1 O 0.5129(14) 0.7382(8) 1.4179(12) 0.0105 Uiso
+O2 O 0.3974(18) 0.7684(5) 1.0954(15) 0.0105 Uiso
+O3 O 0.2800(10) 0.6885(7) 1.2284(24) 0.0105 Uiso
+C1 C 0.4894(13) 0.6270(5) 1.1914(20) 0.0105 Uiso
+O4 O 0.9030(10) 0.7754(7) 1.2582(26) 0.0105 Uiso
+O5 O 0.6709(18) 0.7915(7) 1.0198(11) 0.0105 Uiso
+O6 O 0.7242(17) 0.8411(6) 1.3194(19) 0.0105 Uiso
+C2 C 0.7090(13) 0.6876(5) 1.2699(16) 0.0105 Uiso
+O7 O 0.8425(11) 0.6531(8) 1.0610(18) 0.0105 Uiso
+O8 O 0.7491(19) 0.5399(6) 0.8596(24) 0.0105 Uiso
+O9 O 0.6529(17) 0.6716(8) 0.7628(15) 0.0105 Uiso
+C3 C 0.6029(17) 0.5994(8) 1.0114(22) 0.0105 Uiso
+N1 N 0.5850(11) 0.6590(6) 1.1240(16) 0.0105 Uiso
+Ow1 O 0.6118(16) 0.8969(7) 0.5346(18) 0.0105 Uiso
+Ow2 O 0.5768(26) 0.9197(6) 0.8382(24) 0.0105 Uiso
+Tb1_2 Tb 0.5682(6) 0.79353(11) 1.69998 0.0086 Uiso
+Tb Tb 0.0682(6) 0.70647(11) 1.19998 0.0086 Uiso
+Tb_2 Tb 1.0682(6) 0.70647(11) 1.19998 0.0086 Uiso
+O1_2 O 0.5129(14) 0.7382(8) 0.4179(12) 0.0105 Uiso
+O3_2 O 0.7800(10) 0.8115(7) 0.7284(24) 0.0105 Uiso
+O4_2 O 0.4030(10) 0.7246(7) 0.7582(26) 0.0105 Uiso
+O7_2 O 0.3425(11) 0.8469(8) 0.5610(18) 0.0105 Uiso
+Cl1 Cl 0.9366(11) 0.4418(4) 0.1000(14) 0.0105 Uiso
+Ow3 O 0.7562(25) 0.9761(8) 0.1803(33) 0.0105 Uiso
+Ow4 O 0.4189(26) 0.5561(11) 0.5172(33) 0.0105 Uiso
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Tb1 O5 1_555 1_555
+Tb1 O9 1_555 1_555
+Tb1 Ow1 1_555 1_555
+Tb1 Ow2 1_555 1_555
+Tb1 O1_2 1_555 1_555
+Tb1 O3_2 1_555 1_555
+Tb1 O4_2 1_555 1_555
+Tb1 O7_2 1_555 1_555
+P1 O1 1_555 1_555
+P1 O2 1_555 1_555
+P1 O3 1_555 1_555
+P1 C1 1_555 1_555
+P2 O4 1_555 1_555
+P2 O5 1_555 1_555
+P2 O6 1_555 1_555
+P2 C2 1_555 1_555
+P3 O7 1_555 1_555
+P3 O8 1_555 1_555
+P3 O9 1_555 1_555
+P3 C3 1_555 1_555
+O1 Tb1_2 1_555 1_555
+O3 Tb 1_555 1_555
+C1 N1 1_555 1_555
+O4 Tb_2 1_555 1_555
+C2 N1 1_555 1_555
+O7 Tb_2 1_555 1_555
+C3 N1 1_555 1_555
+
+#END

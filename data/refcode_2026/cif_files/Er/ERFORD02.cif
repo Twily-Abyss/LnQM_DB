@@ -1,0 +1,86 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_ERFORD02
+_chemical_formula_moiety         '(C3 H7 Er1 O8)n'
+_chemical_name_systematic        
+catena-(Diaqua-tris(\m~2~-formato)-erbium(iii))
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P 21 21 21'
+_symmetry_Int_Tables_number      19
+_space_group_name_Hall           'P 2ac 2ab'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2+x,1/2-y,-z
+3 -x,1/2+y,1/2-z
+4 1/2-x,-y,1/2+z
+_cell_length_a                   12.230(1)
+_cell_length_b                   7.4462(6)
+_cell_length_c                   8.3231(6)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     757.96
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Er1 Er 0.14970 0.26350 -0.00290
+O1 O -0.00030 0.39000 0.13320
+O2 O -0.10100 0.54340 0.30700
+O3 O 0.02810 0.36980 -0.19150
+O4 O -0.08830 0.51360 -0.35080
+O5 O 0.22880 0.36930 0.23180
+O6 O 0.29160 0.44000 0.47310
+O7 O 0.30620 0.08300 0.04480
+O8 O 0.26240 0.25550 -0.23200
+C1 C -0.01090 0.50210 0.24510
+C2 C 0.00730 0.46700 -0.30500
+C3 C 0.25280 0.33260 0.37330
+O2B O 0.10100 0.04340 0.19300
+O4B O 0.08830 0.01360 -0.14920
+O6C O 0.20840 0.56000 -0.02690
+Er1B Er -0.14970 0.76350 0.50290
+Er1B_2 Er -0.14970 0.76350 -0.49710
+Er1C Er 0.35030 0.73650 0.49710
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Er1 O1 1_555 1_555
+O1 C1 1_555 1_555
+O2 C1 1_555 1_555
+O3 Er1 1_555 1_555
+O4 C2 1_555 1_555
+O5 Er1 1_555 1_555
+O6 C3 1_555 1_555
+O7 Er1 1_555 1_555
+O8 Er1 1_555 1_555
+C2 O3 1_555 1_555
+C3 O5 1_555 1_555
+O2B Er1 1_555 1_555
+O4B Er1 1_555 1_555
+O6C Er1 1_555 1_555
+Er1B O2 1_555 1_555
+Er1B_2 O4 1_555 1_555
+Er1C O6 1_555 1_555
+
+#END

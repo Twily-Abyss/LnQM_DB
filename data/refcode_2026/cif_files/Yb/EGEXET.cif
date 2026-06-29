@@ -1,0 +1,127 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_EGEXET
+_chemical_formula_moiety         'C18 H34 Fe1 N10 O7 Yb1,H2 O1'
+_chemical_name_systematic        
+'(\m~2~-Cyano)-triaqua-tetrakis(dimethylformamide)-ytterbium-pentacyano-iron monohydrate'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/c'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2ybc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,1/2-z
+3 -x,-y,-z
+4 x,1/2-y,1/2+z
+_cell_length_a                   13.952(1)
+_cell_length_b                   8.864(1)
+_cell_length_c                   24.812(2)
+_cell_angle_alpha                90
+_cell_angle_beta                 96.33(1)
+_cell_angle_gamma                90
+_cell_volume                     3049.81
+_exptl_crystal_colour            yellow
+_exptl_crystal_description       parallelepiped
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Yb1 Yb 0.2567(1) 0.0932(1) 0.1499(1)
+O1 O 0.1567(7) 0.1757(12) 0.0752(4)
+C1 C 0.0715(9) 0.1966(22) 0.0660(8)
+N1 N 0.0203(9) 0.2238(19) 0.0204(5)
+C2 C -0.0817(14) 0.2526(39) 0.0144(11)
+C3 C 0.0651(17) 0.2236(47) -0.0262(9)
+O2 O 0.1108(7) -0.0343(12) 0.1541(4)
+C4 C 0.0942(12) -0.1637(15) 0.1653(7)
+N2 N 0.0112(8) -0.2255(15) 0.1699(5)
+C5 C -0.0754(14) -0.1344(19) 0.1677(10)
+C6 C 0.0026(15) -0.3842(19) 0.1838(9)
+O3 O 0.4088(6) -0.0099(11) 0.1716(4)
+C7 C 0.4851(9) -0.0627(21) 0.1617(6)
+N3 N 0.5165(8) -0.2014(13) 0.1732(5)
+C8 C 0.4638(16) -0.3018(29) 0.2025(9)
+C9 C 0.6067(13) -0.2582(26) 0.1580(8)
+O4 O 0.2627(8) -0.1198(11) 0.0967(4)
+C10 C 0.3189(11) -0.1585(21) 0.0657(7)
+N4 N 0.3398(11) -0.2981(19) 0.0524(7)
+C11 C 0.4080(16) -0.3353(30) 0.0156(9)
+C12 C 0.2898(20) -0.4236(25) 0.0745(12)
+O5 O 0.3497(6) 0.1881(12) 0.0855(4)
+O6 O 0.3498(6) 0.2887(11) 0.1921(4)
+O7 O 0.1587(6) 0.2707(11) 0.1863(4)
+Fe1 Fe 0.2570(1) -0.2256(2) 0.3354(1)
+C13 C 0.2579(8) -0.0834(16) 0.2754(4)
+N5 N 0.2592(7) -0.0047(13) 0.2390(4)
+C14 C 0.2449(9) -0.0617(14) 0.3862(5)
+N6 N 0.2356(9) 0.0311(14) 0.4172(5)
+C15 C 0.2650(9) -0.3910(16) 0.2840(5)
+N7 N 0.2679(9) -0.4854(15) 0.2523(5)
+C16 C 0.2615(10) -0.3738(15) 0.3930(5)
+N8 N 0.2682(11) -0.4574(16) 0.4286(6)
+C17 C 0.1178(8) -0.2369(14) 0.3216(5)
+N9 N 0.0353(8) -0.2415(15) 0.3143(5)
+C18 C 0.3956(7) -0.2059(12) 0.3491(5)
+N10 N 0.4764(9) -0.1906(14) 0.3582(5)
+O8 O 0.6740(8) 0.7697(13) 0.0204(4)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Yb1 O1 1_555 1_555
+O1 C1 1_555 1_555
+C1 N1 1_555 1_555
+N1 C2 1_555 1_555
+C3 N1 1_555 1_555
+O2 Yb1 1_555 1_555
+C4 O2 1_555 1_555
+N2 C4 1_555 1_555
+C5 N2 1_555 1_555
+C6 N2 1_555 1_555
+O3 Yb1 1_555 1_555
+C7 O3 1_555 1_555
+N3 C7 1_555 1_555
+C8 N3 1_555 1_555
+C9 N3 1_555 1_555
+O4 Yb1 1_555 1_555
+C10 O4 1_555 1_555
+N4 C10 1_555 1_555
+C11 N4 1_555 1_555
+C12 N4 1_555 1_555
+O5 Yb1 1_555 1_555
+O6 Yb1 1_555 1_555
+O7 Yb1 1_555 1_555
+Fe1 C13 1_555 1_555
+C13 N5 1_555 1_555
+N5 Yb1 1_555 1_555
+C14 Fe1 1_555 1_555
+N6 C14 1_555 1_555
+C15 Fe1 1_555 1_555
+N7 C15 1_555 1_555
+C16 Fe1 1_555 1_555
+N8 C16 1_555 1_555
+C17 Fe1 1_555 1_555
+N9 C17 1_555 1_555
+C18 Fe1 1_555 1_555
+N10 C18 1_555 1_555
+
+#END

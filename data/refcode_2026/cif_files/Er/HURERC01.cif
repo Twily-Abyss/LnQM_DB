@@ -1,0 +1,164 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_HURERC01
+_chemical_formula_moiety         'C30 H72 Er1 N12 O6 3+,3(Cl1 O4 1-)'
+_chemical_name_systematic        
+'hexakis(Tetramethylurea)-erbium(iii) triperchlorate'
+_symmetry_cell_setting           rhombohedral
+_symmetry_space_group_name_H-M   'R -3'
+_symmetry_Int_Tables_number      148
+_space_group_name_Hall           '-R 3'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -y,x-y,z
+3 -x+y,-x,z
+4 1/3+x,2/3+y,2/3+z
+5 1/3-y,2/3+x-y,2/3+z
+6 1/3-x+y,2/3-x,2/3+z
+7 2/3+x,1/3+y,1/3+z
+8 2/3-y,1/3+x-y,1/3+z
+9 2/3-x+y,1/3-x,1/3+z
+10 -x,-y,-z
+11 y,-x+y,-z
+12 x-y,x,-z
+13 2/3-x,1/3-y,1/3-z
+14 2/3+y,1/3-x+y,1/3-z
+15 2/3+x-y,1/3+x,1/3-z
+16 1/3-x,2/3-y,2/3-z
+17 1/3+y,2/3-x+y,2/3-z
+18 1/3+x-y,2/3+x,2/3-z
+_cell_length_a                   11.841(6)
+_cell_length_b                   11.841(6)
+_cell_length_c                   32.62(2)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                120
+_cell_volume                     3960.88
+_cell_formula_units_Z            3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Cl1 Cl 0.6667 0.3333 0.0988
+Cl2 Cl 0.3333 0.6667 0.1667
+Er1 Er 0.6667 0.3333 0.3333
+O1 O 0.5222 0.3497 0.2956
+N1 N 0.3867 0.4288 0.2846
+N2 N 0.4153 0.3055 0.2354
+C1 C 0.4390 0.3603 0.2733
+C2 C 0.4395 0.5108 0.3212
+C3 C 0.2476 0.3918 0.2710
+C4 C 0.4458 0.1950 0.2257
+C5 C 0.3832 0.3665 0.1973
+O1A O 0.6503 0.1725 0.2956
+C1A C 0.6397 0.0787 0.2733
+N1A N 0.5712 -0.0421 0.2846
+C2A C 0.4892 -0.0713 0.3212
+C3A C 0.6082 -0.1442 0.2710
+N2A N 0.6945 0.1098 0.2354
+C4A C 0.8050 0.2508 0.2257
+C5A C 0.6335 0.0167 0.1973
+O1B O 0.8275 0.4778 0.2956
+C1B C 0.9213 0.5610 0.2733
+N1B N 1.0421 0.6133 0.2846
+C2B C 1.0713 0.5605 0.3212
+C3B C 1.1442 0.7524 0.2710
+N2B N 0.8902 0.5847 0.2354
+C4B C 0.7492 0.5542 0.2257
+C5B C 0.9833 0.6168 0.1973
+O1O O 0.8111 0.3170 0.3711
+C1O C 0.8943 0.3064 0.3934
+N1O N 0.9466 0.2379 0.3821
+C2O C 0.8938 0.1559 0.3455
+C3O C 1.0857 0.2749 0.3957
+N2O N 0.9180 0.3612 0.4313
+C4O C 0.8875 0.4717 0.4410
+C5O C 0.9501 0.3002 0.4694
+O1P O 0.6830 0.4942 0.3711
+C1P C 0.6936 0.5880 0.3934
+N1P N 0.7621 0.7088 0.3821
+C2P C 0.8441 0.7380 0.3455
+C3P C 0.7251 0.8109 0.3957
+N2P N 0.6388 0.5569 0.4313
+C4P C 0.5283 0.4159 0.4410
+C5P C 0.6998 0.6500 0.4694
+O1Q O 0.5058 0.1889 0.3711
+C1Q C 0.4120 0.1057 0.3934
+N1Q N 0.2912 0.0534 0.3821
+C2Q C 0.2620 0.1062 0.3455
+C3Q C 0.1891 -0.0857 0.3957
+N2Q N 0.4431 0.0820 0.4313
+C4Q C 0.5841 0.1125 0.4410
+C5Q C 0.3500 0.0499 0.4694
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Er1 O1 1_555 1_555
+O1 C1 1_555 1_555
+N1 C1 1_555 1_555
+N2 C1 1_555 1_555
+C2 N1 1_555 1_555
+C3 N1 1_555 1_555
+C4 N2 1_555 1_555
+C5 N2 1_555 1_555
+O1A Er1 1_555 1_555
+C1A O1A 1_555 1_555
+N1A C1A 1_555 1_555
+C2A N1A 1_555 1_555
+C3A N1A 1_555 1_555
+N2A C1A 1_555 1_555
+C4A N2A 1_555 1_555
+C5A N2A 1_555 1_555
+O1B Er1 1_555 1_555
+C1B O1B 1_555 1_555
+N1B C1B 1_555 1_555
+C2B N1B 1_555 1_555
+C3B N1B 1_555 1_555
+N2B C1B 1_555 1_555
+C4B N2B 1_555 1_555
+C5B N2B 1_555 1_555
+O1O Er1 1_555 1_555
+C1O O1O 1_555 1_555
+N1O C1O 1_555 1_555
+C2O N1O 1_555 1_555
+C3O N1O 1_555 1_555
+N2O C1O 1_555 1_555
+C4O N2O 1_555 1_555
+C5O N2O 1_555 1_555
+O1P Er1 1_555 1_555
+C1P O1P 1_555 1_555
+N1P C1P 1_555 1_555
+C2P N1P 1_555 1_555
+C3P N1P 1_555 1_555
+N2P C1P 1_555 1_555
+C4P N2P 1_555 1_555
+C5P N2P 1_555 1_555
+O1Q Er1 1_555 1_555
+C1Q O1Q 1_555 1_555
+N1Q C1Q 1_555 1_555
+C2Q N1Q 1_555 1_555
+C3Q N1Q 1_555 1_555
+N2Q C1Q 1_555 1_555
+C4Q N2Q 1_555 1_555
+C5Q N2Q 1_555 1_555
+
+#END

@@ -1,0 +1,135 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_IHAGIJ
+_chemical_formula_moiety         '(C6 H5 Ce1 O9 P3 1-)2n,n(C6 H14 N2 2+)'
+_chemical_name_systematic        
+'catena-[1,4-diazoniabicyclo[2.2.2]octane (\m-(3,5-bis(hydroxyphosphinato)phenyl)phosphonato)-cerium]'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/m'
+_symmetry_Int_Tables_number      11
+_space_group_name_Hall           '-P 2yb'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,-z
+3 -x,-y,-z
+4 x,1/2-y,z
+_cell_length_a                   9.086(1)
+_cell_length_b                   23.459(3)
+_cell_length_c                   8.7835(8)
+_cell_angle_alpha                90
+_cell_angle_beta                 118.927(4)
+_cell_angle_gamma                90
+_cell_volume                     1638.61
+_exptl_crystal_colour            colorless
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_thermal_displace_type
+P2 P 1.359(1) 0.4095(6) 0.320(1) 0.0200 Uiso
+P3 P 0.943(1) 0.4112(4) -0.390(1) 0.0200 Uiso
+P4 P 0.665(1) 0.4059(5) 0.052(2) 0.0200 Uiso
+O5 O 1.442(3) 0.4590(5) 0.305(3) 0.0160 Uiso
+O6 O 1.352(4) 0.4075(9) 0.492(3) 0.0160 Uiso
+O7 O 1.462(2) 0.3581(6) 0.316(3) 0.0240 Uiso
+O8 O 0.838(3) 0.4637(7) -0.474(3) 0.0160 Uiso
+O9 O 1.115(2) 0.414(1) -0.369(2) 0.0160 Uiso
+O10 O 0.862(2) 0.3559(7) -0.491(3) 0.0240 Uiso
+O11 O 0.652(3) 0.4676(5) 0.096(2) 0.0160 Uiso
+O12 O 0.508(2) 0.395(1) -0.127(2) 0.0160 Uiso
+O13 O 0.677(3) 0.3654(7) 0.192(2) 0.0240 Uiso
+C14 C 1.149(1) 0.404(3) 0.135(2) 0.0160 Uiso
+C15 C 0.968(3) 0.405(2) -0.177(2) 0.0160 Uiso
+C16 C 0.845(2) 0.402(1) 0.016(2) 0.0160 Uiso
+C17 C 1.129(3) 0.406(3) -0.034(2) 0.0160 Uiso
+C18 C 1.007(2) 0.403(3) 0.157(2) 0.0160 Uiso
+C19 C 0.825(2) 0.404(2) -0.156(2) 0.0160 Uiso
+H20 H 1.223(2) 0.411(7) -0.048(4) 0.0160 Uiso
+H21 H 1.02(2) 0.40(2) 0.27(4) 0.0160 Uiso
+H22 H 0.72(2) 0.41(1) -0.25(2) 0.0160 Uiso
+Ce1 Ce 1.6481(4) 0.5228(1) 0.3109(5) 0.0090 Uiso
+O6_2 O 1.648(4) 0.5925(9) 0.508(3) 0.0160 Uiso
+O8_2 O 1.838(3) 0.4637(7) 0.526(3) 0.0160 Uiso
+O9_2 O 1.885(2) 0.586(1) 0.369(2) 0.0160 Uiso
+O11_2 O 1.652(3) 0.4676(5) 0.096(2) 0.0160 Uiso
+O12_2 O 1.492(2) 0.605(1) 0.127(2) 0.0160 Uiso
+Ce1_2 Ce 0.6481(4) 0.5228(1) -0.6891(5) 0.0090 Uiso
+Ce1_3 Ce 0.6481(4) 0.5228(1) 0.3109(5) 0.0090 Uiso
+Ce1_4 Ce 0.3519(4) 0.4772(1) -0.3109(5) 0.0090 Uiso
+Ce1_5 Ce 1.3519(4) 0.4772(1) -0.3109(5) 0.0090 Uiso
+Ce1_6 Ce 1.3519(4) 0.4772(1) 0.6891(5) 0.0090 Uiso
+N23 N 0.661(2) -0.1930(6) 0.338(3) 0.0160 Uiso
+C24 C 0.497(2) -0.2164(3) 0.314(3) 0.0320 Uiso
+C25 C 0.804(3) -0.2163(3) 0.502(3) 0.0320 Uiso
+C26 C 0.683(3) -0.2164(3) 0.192(3) 0.0320 Uiso
+N2 N 0.661(2) -0.3070(6) 0.338(3) 0.0160 Uiso
+C10 C 0.497(2) -0.2836(3) 0.314(3) 0.0320 Uiso
+C11 C 0.804(3) -0.2837(3) 0.502(3) 0.0320 Uiso
+C12 C 0.683(3) -0.2836(3) 0.192(3) 0.0320 Uiso
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+P2 O5 1_555 1_555
+P2 O6 1_555 1_555
+P2 O7 1_555 1_555
+P2 C14 1_555 1_555
+P3 O8 1_555 1_555
+P3 O9 1_555 1_555
+P3 O10 1_555 1_555
+P3 C15 1_555 1_555
+P4 O11 1_555 1_555
+P4 O12 1_555 1_555
+P4 O13 1_555 1_555
+P4 C16 1_555 1_555
+O5 Ce1 1_555 1_555
+O6 Ce1_6 1_555 1_555
+O8 Ce1_2 1_555 1_555
+O9 Ce1_5 1_555 1_555
+O11 Ce1_3 1_555 1_555
+O12 Ce1_4 1_555 1_555
+C14 C17 1_555 1_555
+C14 C18 1_555 1_555
+C15 C17 1_555 1_555
+C15 C19 1_555 1_555
+C16 C18 1_555 1_555
+C16 C19 1_555 1_555
+C17 H20 1_555 1_555
+C18 H21 1_555 1_555
+C19 H22 1_555 1_555
+Ce1 O6_2 1_555 1_555
+Ce1 O8_2 1_555 1_555
+Ce1 O9_2 1_555 1_555
+Ce1 O11_2 1_555 1_555
+Ce1 O12_2 1_555 1_555
+N23 C24 1_555 1_555
+N23 C25 1_555 1_555
+N23 C26 1_555 1_555
+C24 C10 1_555 1_555
+C25 C11 1_555 1_555
+C26 C12 1_555 1_555
+N2 C10 1_555 1_555
+N2 C11 1_555 1_555
+N2 C12 1_555 1_555
+
+#END

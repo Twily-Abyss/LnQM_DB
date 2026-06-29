@@ -1,0 +1,116 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_QIWLUF
+_chemical_formula_moiety         '(C6 H4 Eu1 Fe1 N6 O2)n,2n(H2 O1)'
+_chemical_name_systematic        
+'catena-(hexakis(\m~2~-Cyano-C,N)-diaqua-europium-iron dihydrate)'
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'C m c m'
+_symmetry_Int_Tables_number      63
+_space_group_name_Hall           '-C 2c 2'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,1/2+z
+3 -x,y,1/2-z
+4 -x,y,z
+5 x,-y,-z
+6 x,-y,1/2+z
+7 x,y,1/2-z
+8 -x,-y,-z
+9 1/2+x,1/2+y,z
+10 1/2-x,1/2-y,1/2+z
+11 1/2-x,1/2+y,1/2-z
+12 1/2-x,1/2+y,z
+13 1/2+x,1/2-y,-z
+14 1/2+x,1/2-y,1/2+z
+15 1/2+x,1/2+y,1/2-z
+16 1/2-x,1/2-y,-z
+_cell_length_a                   7.39922(91)
+_cell_length_b                   12.8285(16)
+_cell_length_c                   13.6748(17)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     1298.02
+_exptl_crystal_description       powder
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Eu1 Eu 0.5 0.176785(85) 0.25
+Fe1 Fe 0.5 0.5 0.5
+O1 O 0.23060(97) 0.28297(62) 0.25
+N1 N 0.5 0.28857(85) 0.40216(78)
+C1 C 0.5 0.3663(10) 0.43934(94)
+N2 N 0.29434(87) 0.07618(58) 0.36074(42)
+C2 C 0.1763(11) 0.04676(85) 0.41159(54)
+O3 O 0.76940(97) 0.28297(62) 0.25
+N3 N 0.5 0.28857(85) 0.09784(78)
+C3 C 0.5 0.3663(10) 0.06066(94)
+N4 N 0.70566(87) 0.07618(58) 0.13926(42)
+C4 C 0.8237(11) 0.04676(85) 0.08841(54)
+N5 N 0.70566(87) 0.07618(58) 0.36074(42)
+C5 C 0.8237(11) 0.04676(85) 0.41159(54)
+N6 N 0.29434(87) 0.07618(58) 0.13926(42)
+C6 C 0.1763(11) 0.04676(85) 0.08841(54)
+Fe1_2 Fe 0.5 0.5 0.0
+Fe1_3 Fe 0.0 0.0 0.5
+Fe1_4 Fe 1.0 0.0 0.5
+Fe1_5 Fe 0.0 0.0 0.0
+Fe1_6 Fe 1.0 0.0 0.0
+C1_2 C 0.5 0.6337(10) 0.56066(94)
+C2_2 C 0.6763(11) 0.54676(85) 0.41159(54)
+C2_3 C 0.3237(11) 0.54676(85) 0.41159(54)
+C2_4 C 0.6763(11) 0.45324(85) 0.58841(54)
+C2_5 C 0.3237(11) 0.45324(85) 0.58841(54)
+O2 O 0 0.34083(70) 0.39956(39)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Eu1 O1 1_555 1_555
+Eu1 N1 1_555 1_555
+Eu1 N2 1_555 1_555
+Eu1 O3 1_555 1_555
+Eu1 N3 1_555 1_555
+Eu1 N4 1_555 1_555
+Eu1 N5 1_555 1_555
+Eu1 N6 1_555 1_555
+Fe1 C1 1_555 1_555
+Fe1 C1_2 1_555 1_555
+Fe1 C2_2 1_555 1_555
+Fe1 C2_3 1_555 1_555
+Fe1 C2_4 1_555 1_555
+Fe1 C2_5 1_555 1_555
+N1 C1 1_555 1_555
+N2 C2 1_555 1_555
+C2 Fe1_3 1_555 1_555
+N3 C3 1_555 1_555
+C3 Fe1_2 1_555 1_555
+N4 C4 1_555 1_555
+C4 Fe1_6 1_555 1_555
+N5 C5 1_555 1_555
+C5 Fe1_4 1_555 1_555
+N6 C6 1_555 1_555
+C6 Fe1_5 1_555 1_555
+
+#END

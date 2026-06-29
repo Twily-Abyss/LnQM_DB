@@ -1,0 +1,114 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_RUGJEK
+_chemical_formula_moiety         '(C5 H9 Lu1 N2 O8)n'
+_chemical_name_systematic        
+catena-[tris(\m~2~-formato)-bis(formamide)-lutetium]
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'C 2'
+_symmetry_Int_Tables_number      5
+_space_group_name_Hall           'C 2y'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,y,-z
+3 1/2+x,1/2+y,z
+4 1/2-x,1/2+y,-z
+_cell_length_a                   11.081(3)
+_cell_length_b                   7.0226(18)
+_cell_length_c                   6.4850(17)
+_cell_angle_alpha                90.00
+_cell_angle_beta                 109.129(4)
+_cell_angle_gamma                90.00
+_cell_volume                     476.781
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       Rhomboid
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Lu1 Lu 0.0000 0.1813 0.0000
+O1 O 0.1091(3) -0.0339(4) 0.2620(5)
+O3 O -0.0062(3) 0.3291(4) -0.3329(4)
+O5 O -0.1707(3) 0.3745(4) -0.1152(5)
+O9 O -0.3478(3) 0.5201(5) -0.1220(5)
+N1 N 0.1530(4) -0.2987(14) 0.4634(6)
+H1A H 0.2173 -0.2470 0.5633
+H1B H 0.1326 -0.4166 0.4766
+C1 C 0.0881(4) -0.2013(6) 0.2958(7)
+H1 H 0.0202 -0.2617 0.1924
+C3 C -0.2357(4) 0.4758(6) -0.0343(6)
+H3 H -0.1954 0.5223 0.1058
+C4 C 0.0000 0.2464(8) -0.5000
+H4 H 0.0000 0.1139 -0.5000
+O6 O 0.0062(3) 0.3291(4) -0.6671(4)
+O7 O -0.1091(3) -0.0339(4) -0.2620(5)
+N2 N -0.1530(4) -0.2987(14) -0.4634(6)
+H6 H -0.2173 -0.2470 -0.5633
+H7 H -0.1326 -0.4166 -0.4766
+C5 C -0.0881(4) -0.2013(6) -0.2958(7)
+H8 H -0.0202 -0.2617 -0.1924
+O8 O 0.1707(3) 0.3745(4) 0.1152(5)
+O10 O 0.3478(3) 0.5201(5) 0.1220(5)
+C6 C 0.2357(4) 0.4758(6) 0.0343(6)
+H9 H 0.1954 0.5223 -0.1058
+Lu1_2 Lu 0.0000 0.1813 -1.0000
+Lu1_3 Lu -0.5000 0.6813 0.0000
+Lu1_4 Lu 0.5000 0.6813 0.0000
+O6_2 O 0.0062(3) 0.3291(4) 0.3329(4)
+O9_2 O 0.1522(3) 0.0201(5) -0.1220(5)
+O9_3 O -0.1522(3) 0.0201(5) 0.1220(5)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Lu1 O1 1_555 1_555
+Lu1 O3 1_555 1_555
+Lu1 O5 1_555 1_555
+Lu1 O7 1_555 1_555
+Lu1 O8 1_555 1_555
+Lu1 O6_2 1_555 1_555
+Lu1 O9_2 1_555 1_555
+Lu1 O9_3 1_555 1_555
+O1 C1 1_555 1_555
+O3 C4 1_555 1_555
+O5 C3 1_555 1_555
+O9 C3 1_555 1_555
+O9 Lu1_3 1_555 1_555
+N1 H1A 1_555 1_555
+N1 H1B 1_555 1_555
+N1 C1 1_555 1_555
+C1 H1 1_555 1_555
+C3 H3 1_555 1_555
+C4 H4 1_555 1_555
+C4 O6 1_555 1_555
+O6 Lu1_2 1_555 1_555
+O7 C5 1_555 1_555
+N2 H6 1_555 1_555
+N2 H7 1_555 1_555
+N2 C5 1_555 1_555
+C5 H8 1_555 1_555
+O8 C6 1_555 1_555
+O10 C6 1_555 1_555
+O10 Lu1_4 1_555 1_555
+C6 H9 1_555 1_555
+
+#END

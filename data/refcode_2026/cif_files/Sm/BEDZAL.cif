@@ -1,0 +1,97 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_BEDZAL
+_chemical_formula_moiety         '(C6 H11 O7 Sm1)n,n(C1 H4 N2 S1)'
+_chemical_name_systematic        
+'catena-(Aqua-triacetato-samarium(iii)) thiourea'
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   11.767(3)
+_cell_length_b                   8.039(2)
+_cell_length_c                   8.523(2)
+_cell_angle_alpha                116.04(2)
+_cell_angle_beta                 99.57(2)
+_cell_angle_gamma                93.92(2)
+_cell_volume                     705.16
+_exptl_crystal_colour            yellow
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Sm1 Sm -0.01533 0.28029 0.06911
+O1 O -0.12410 0.32890 0.31200
+O2 O -0.05000 -0.06740 -0.17960
+O3 O 0.17670 0.24400 -0.00940
+O4 O 0.10820 0.47780 -0.03930
+O5 O -0.21430 0.14960 0.03730
+O6 O -0.09020 0.15090 -0.25690
+O7 O 0.10230 0.54760 0.32900
+C1 C 0.19380 0.38860 -0.03020
+C2 C 0.31020 0.44960 -0.05140
+C3 C -0.08820 -0.02290 -0.30340
+C4 C -0.21160 0.21950 0.20370
+C5 C -0.31680 0.16770 0.26260
+C7 C -0.12850 -0.16660 -0.49140
+O2A O 0.05000 0.06740 0.17960
+O4A O -0.10820 0.52220 0.03930
+Sm1A Sm 0.01533 -0.28029 -0.06911
+Sm1A_2 Sm 0.01533 0.71971 -0.06911
+S1 S 0.49080 0.30050 0.59420
+N1 N 0.35970 0.28090 0.30120
+N2 N 0.38150 0.00100 0.29940
+C6 C 0.40480 0.18610 0.38280
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Sm1 O1 1_555 1_555
+S1 C6 1_555 1_555
+O1 C4 1_555 1_555
+O2 Sm1 1_555 1_555
+O3 Sm1 1_555 1_555
+O4 Sm1 1_555 1_555
+O5 Sm1 1_555 1_555
+O6 Sm1 1_555 1_555
+O7 Sm1 1_555 1_555
+N1 C6 1_555 1_555
+N2 C6 1_555 1_555
+C1 O3 1_555 1_555
+C2 C1 1_555 1_555
+C3 O2 1_555 1_555
+C4 O5 1_555 1_555
+C5 C4 1_555 1_555
+C7 C3 1_555 1_555
+O2A Sm1 1_555 1_555
+O4A Sm1 1_555 1_555
+Sm1A O2 1_555 1_555
+Sm1A_2 O4 1_555 1_555
+O4 C1 1_555 1_555
+O6 C3 1_555 1_555
+O2A Sm1A 1_555 1_555
+O4A Sm1A_2 1_555 1_555
+
+#END

@@ -1,0 +1,115 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_KICLIS
+_chemical_formula_moiety         '(C10 H14 Fe1 N6 Nd1 O3 S2)n'
+_chemical_name_systematic        
+'catena-(tetrakis(\m~2~-cyano)-aqua-dicyano-bis(dimethyl sulfoxide-O)-iron(iii)-neodymium(iii))'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 2/n'
+_symmetry_Int_Tables_number      13
+_space_group_name_Hall           '-P 2yac'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,y,1/2-z
+3 -x,-y,-z
+4 1/2+x,-y,1/2+z
+_cell_length_a                   7.8223(10)
+_cell_length_b                   10.7070(13)
+_cell_length_c                   11.0979(14)
+_cell_angle_alpha                90
+_cell_angle_beta                 96.9050(10)
+_cell_angle_gamma                90
+_cell_volume                     922.745
+_exptl_crystal_colour            brown
+_exptl_crystal_description       block
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Nd1 Nd 0.2500 0.29680(2) 0.2500
+Fe1 Fe 0.2500 0.32431(6) -0.2500
+O1 O -0.0229(3) 0.2255(3) 0.1649(3)
+S1 S -0.2054(3) 0.2458(3) 0.1128(2)
+C1 C -0.2879(7) 0.1009(5) 0.0656(6)
+C2 C -0.2142(7) 0.3295(5) -0.0205(5)
+C3 C 0.2722(4) 0.3225(3) -0.0749(3)
+N1 N 0.2833(5) 0.3189(3) 0.0261(3)
+C4 C 0.4181(5) 0.1915(3) -0.2489(4)
+N2 N 0.5114(5) 0.1083(3) -0.2488(4)
+C5 C 0.5680(4) 0.5524(3) 0.2469(3)
+N3 N 0.4576(4) 0.4814(3) 0.2478(3)
+O2 O 0.2500 0.0760(4) 0.2500
+H1 H 0.1512 0.0504 0.2501
+Fe1C Fe 0.7500 0.67569(6) 0.2500
+Fe1_2 Fe 0.2500 0.32431(6) 0.7500
+Fe1C_2 Fe -0.2500 0.67569(6) 0.2500
+O1A O 0.5229(3) 0.2255(3) 0.3351(3)
+S1A S 0.7054(3) 0.2458(3) 0.3872(2)
+C1A C 0.7879(7) 0.1009(5) 0.4344(6)
+C2A C 0.7142(7) 0.3295(5) 0.5205(5)
+C3A C 0.2278(4) 0.3225(3) 0.5749(3)
+C3A_2 C 0.2278(4) 0.3225(3) -0.4251(3)
+N1A N 0.2167(5) 0.3189(3) 0.4739(3)
+C4A C 0.0819(5) 0.1915(3) -0.2511(4)
+N2A N -0.0114(5) 0.1083(3) -0.2512(4)
+C5A C -0.0680(4) 0.5524(3) 0.2531(3)
+C5C C 0.0680(4) 0.4476(3) -0.2531(3)
+C5B C 0.4320(4) 0.4476(3) -0.2469(3)
+N3A N 0.0424(4) 0.4814(3) 0.2522(3)
+H1A H 0.3488 0.0504 0.2499
+S2? S -0.1125(3) 0.18801(18) 0.0403(2)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Nd1 O1 1_555 1_555
+Fe1 C3 1_555 1_555
+O1 S1 1_555 1_555
+S1 C1 1_555 1_555
+C2 S1 1_555 1_555
+C3 N1 1_555 1_555
+N1 Nd1 1_555 1_555
+C4 Fe1 1_555 1_555
+N2 C4 1_555 1_555
+C5 N3 1_555 1_555
+N3 Nd1 1_555 1_555
+O2 Nd1 1_555 1_555
+H1 O2 1_555 1_555
+Fe1C C5 1_555 1_555
+Fe1_2 C3A 1_555 1_555
+Fe1C_2 C5A 1_555 1_555
+O1A Nd1 1_555 1_555
+S1A O1A 1_555 1_555
+C1A S1A 1_555 1_555
+C2A S1A 1_555 1_555
+C3A N1A 1_555 1_555
+C3A_2 Fe1 1_555 1_555
+N1A Nd1 1_555 1_555
+C4A Fe1 1_555 1_555
+N2A C4A 1_555 1_555
+C5A N3A 1_555 1_555
+C5C Fe1 1_555 1_555
+C5B Fe1 1_555 1_555
+N3A Nd1 1_555 1_555
+H1A O2 1_555 1_555
+
+#END

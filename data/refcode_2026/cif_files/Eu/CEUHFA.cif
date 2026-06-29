@@ -1,0 +1,165 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CEUHFA
+_chemical_formula_moiety         'Cs1 1+,C20 H4 Eu1 F24 O8 1-'
+_chemical_name_systematic        
+'Cesium tetrakis(hexafluoroacetylacetonato)-europium(iii)'
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P b c n'
+_symmetry_Int_Tables_number      60
+_space_group_name_Hall           '-P 2n 2ab'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,z
+3 x,-y,1/2+z
+4 1/2-x,1/2-y,1/2+z
+5 -x,-y,-z
+6 1/2+x,1/2-y,-z
+7 -x,y,1/2-z
+8 1/2+x,1/2+y,1/2-z
+_cell_length_a                   8.660(4)
+_cell_length_b                   21.75(2)
+_cell_length_c                   17.43(2)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     3283.03
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Cs1 Cs 0.50000 0.26957 0.25000
+C1 C -0.40900 0.40930 0.38600
+C2 C 0.28200 0.22150 0.44600
+C3 C -0.24200 0.40500 0.35800
+C4 C -0.13800 0.45150 0.37800
+C5 C 0.01600 0.44260 0.36000
+C6 C 0.12700 0.49520 0.38400
+C7 C -0.21100 0.13470 0.35300
+C8 C -0.09900 0.18810 0.34600
+C9 C 0.03200 0.17810 0.39100
+C10 C 0.14400 0.22710 0.38800
+Eu1 Eu 0.00000 0.31651 0.25000
+F1 F -0.42700 0.44490 0.43700
+F2 F 0.25100 0.24620 0.50900
+F3 F 0.40600 0.23590 0.42000
+F4 F 0.29700 0.16420 0.46900
+F5 F -0.48800 0.36710 0.38600
+F6 F -0.48100 0.43970 0.33100
+F7 F 0.22000 0.47310 0.43800
+F8 F 0.21200 0.51390 0.33200
+F9 F 0.05500 0.53850 0.41800
+F10 F -0.21900 0.10450 0.41000
+F11 F -0.19400 0.09690 0.29900
+F12 F -0.34700 0.15030 0.33900
+O1 O -0.22100 0.35690 0.31790
+O2 O 0.08400 0.40090 0.32460
+O3 O -0.13900 0.23080 0.30020
+O4 O 0.15200 0.27450 0.34950
+O1F O 0.22100 0.35690 0.18210
+O2F O -0.08400 0.40090 0.17540
+O3F O 0.13900 0.23080 0.19980
+O4F O -0.15200 0.27450 0.15050
+C3F C 0.24200 0.40500 0.14200
+C5F C -0.01600 0.44260 0.14000
+C8F C 0.09900 0.18810 0.15400
+C10F C -0.14400 0.22710 0.11200
+C1F C 0.40900 0.40930 0.11400
+C4F C 0.13800 0.45150 0.12200
+C6F C -0.12700 0.49520 0.11600
+C7F C 0.21100 0.13470 0.14700
+C9F C -0.03200 0.17810 0.10900
+C2F C -0.28200 0.22150 0.05400
+F1F F 0.42700 0.44490 0.06300
+F5F F 0.48800 0.36710 0.11400
+F6F F 0.48100 0.43970 0.16900
+F7F F -0.22000 0.47310 0.06200
+F8F F -0.21200 0.51390 0.16800
+F9F F -0.05500 0.53850 0.08200
+F10F F 0.21900 0.10450 0.09000
+F11F F 0.19400 0.09690 0.20100
+F12F F 0.34700 0.15030 0.16100
+F2F F -0.25100 0.24620 -0.00900
+F3F F -0.40600 0.23590 0.08000
+F4F F -0.29700 0.16420 0.03100
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+C1 C3 1_555 1_555
+C2 C10 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C5 C6 1_555 1_555
+C6 F7 1_555 1_555
+C7 C8 1_555 1_555
+C8 C9 1_555 1_555
+C9 C10 1_555 1_555
+C10 O4 1_555 1_555
+Eu1 O1 1_555 1_555
+F1 C1 1_555 1_555
+F2 C2 1_555 1_555
+F3 C2 1_555 1_555
+F4 C2 1_555 1_555
+F5 C1 1_555 1_555
+F6 C1 1_555 1_555
+F8 C6 1_555 1_555
+F9 C6 1_555 1_555
+F10 C7 1_555 1_555
+F11 C7 1_555 1_555
+F12 C7 1_555 1_555
+O1 C3 1_555 1_555
+O2 C5 1_555 1_555
+O3 C8 1_555 1_555
+O4 Eu1 1_555 1_555
+O1F Eu1 1_555 1_555
+O2F Eu1 1_555 1_555
+O3F Eu1 1_555 1_555
+O4F Eu1 1_555 1_555
+C3F O1F 1_555 1_555
+C5F O2F 1_555 1_555
+C8F O3F 1_555 1_555
+C10F O4F 1_555 1_555
+C1F C3F 1_555 1_555
+C4F C3F 1_555 1_555
+C6F C5F 1_555 1_555
+C7F C8F 1_555 1_555
+C9F C8F 1_555 1_555
+C2F C10F 1_555 1_555
+F1F C1F 1_555 1_555
+F5F C1F 1_555 1_555
+F6F C1F 1_555 1_555
+F7F C6F 1_555 1_555
+F8F C6F 1_555 1_555
+F9F C6F 1_555 1_555
+F10F C7F 1_555 1_555
+F11F C7F 1_555 1_555
+F12F C7F 1_555 1_555
+F2F C2F 1_555 1_555
+F3F C2F 1_555 1_555
+F4F C2F 1_555 1_555
+Eu1 O2 1_555 1_555
+Eu1 O3 1_555 1_555
+C5F C4F 1_555 1_555
+C10F C9F 1_555 1_555
+
+#END

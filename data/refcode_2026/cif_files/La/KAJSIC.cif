@@ -1,0 +1,132 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_KAJSIC
+_chemical_formula_moiety         '(C12 H8 La1 N9 O4)n'
+_chemical_name_systematic        
+catena-(bis(\m-tricyanomethanide)-tetra-aqua-(tricyanomethanide)-lanthanum)
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'C 2/c'
+_symmetry_Int_Tables_number      15
+_space_group_name_Hall           '-C 2yc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,y,1/2-z
+3 1/2+x,1/2+y,z
+4 1/2-x,1/2+y,1/2-z
+5 -x,-y,-z
+6 x,-y,1/2+z
+7 1/2-x,1/2-y,-z
+8 1/2+x,1/2-y,1/2+z
+_cell_length_a                   28.4317(19)
+_cell_length_b                   7.8974(5)
+_cell_length_c                   18.1231(12)
+_cell_angle_alpha                90.00
+_cell_angle_beta                 106.938(3)
+_cell_angle_gamma                90.00
+_cell_volume                     3892.77
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       'irregular block'
+_cell_formula_units_Z            8
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+La1 La 0.134890(3) 0.142214(12) 0.443774(6)
+C0B C 0.05354(7) 0.2074(3) 0.15135(11)
+C1B C 0.07832(8) 0.1783(3) 0.22907(13)
+N1B N 0.09829(8) 0.1554(3) 0.29305(13)
+C2B C 0.00401(8) 0.1620(3) 0.12160(13)
+N2B N -0.03690(8) 0.1260(3) 0.09753(13)
+C3B C 0.07823(7) 0.2888(3) 0.10352(12)
+N3B N 0.09771(9) 0.3556(3) 0.06477(14)
+O2 O 0.10236(6) 0.4401(2) 0.43977(11)
+H2A H 0.0799(12) 0.476(5) 0.412(2)
+H2B H 0.1057(16) 0.487(6) 0.482(3)
+O4 O 0.18689(6) 0.3483(2) 0.38949(11)
+H4A H 0.2015(13) 0.313(4) 0.363(2)
+H4B H 0.1731(12) 0.432(4) 0.368(2)
+C0A C 0.07305(7) 0.2907(3) 0.67088(12)
+C1A C 0.08979(7) 0.2160(3) 0.61297(12)
+N1A N 0.10326(8) 0.1552(2) 0.56527(12)
+C2A C 0.10697(8) 0.3411(2) 0.74048(13)
+N2A N 0.13469(8) 0.3808(3) 0.79789(13)
+C3A C 0.02296(8) 0.3332(3) 0.65549(13)
+N3A N -0.01790(9) 0.3669(3) 0.64282(14)
+C0C C 0.25425(7) -0.2412(2) 0.34754(11)
+C1C C 0.22566(7) -0.1239(2) 0.37394(12)
+N1C N 0.20293(7) -0.0264(2) 0.39712(11)
+C2C C 0.25086(8) -0.2482(3) 0.26864(12)
+N2C N 0.24758(8) -0.2527(3) 0.20420(11)
+C3C C 0.28474(8) -0.3542(2) 0.40068(13)
+N3C N 0.30921(7) -0.4441(3) 0.44589(12)
+O1 O 0.10680(7) -0.1559(2) 0.40825(11)
+H1A H 0.0763(18) -0.188(6) 0.398(3)
+H1B H 0.1215(15) -0.226(6) 0.385(2)
+O3 O 0.19574(7) 0.3204(2) 0.54488(11)
+H3A H 0.2090(19) 0.381(6) 0.523(3)
+H3B H 0.2052(17) 0.310(6) 0.593(3)
+La La -0.134890(3) 0.142214(12) 0.056226(6)
+La_2 La 0.365110(3) -0.642214(12) 0.556226(6)
+N2B_2 N 0.03690(8) 0.1260(3) 0.40247(13)
+N3C_2 N 0.19079(7) -0.0559(3) 0.55411(12)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+La1 N1B 1_555 1_555
+La1 O2 1_555 1_555
+La1 O4 1_555 1_555
+La1 N1A 1_555 1_555
+La1 N1C 1_555 1_555
+La1 O1 1_555 1_555
+La1 O3 1_555 1_555
+La1 N2B_2 1_555 1_555
+La1 N3C_2 1_555 1_555
+C0B C1B 1_555 1_555
+C0B C2B 1_555 1_555
+C0B C3B 1_555 1_555
+C1B N1B 1_555 1_555
+C2B N2B 1_555 1_555
+N2B La 1_555 1_555
+C3B N3B 1_555 1_555
+O2 H2A 1_555 1_555
+O2 H2B 1_555 1_555
+O4 H4A 1_555 1_555
+O4 H4B 1_555 1_555
+C0A C1A 1_555 1_555
+C0A C2A 1_555 1_555
+C0A C3A 1_555 1_555
+C1A N1A 1_555 1_555
+C2A N2A 1_555 1_555
+C3A N3A 1_555 1_555
+C0C C1C 1_555 1_555
+C0C C2C 1_555 1_555
+C0C C3C 1_555 1_555
+C1C N1C 1_555 1_555
+C2C N2C 1_555 1_555
+C3C N3C 1_555 1_555
+N3C La_2 1_555 1_555
+O1 H1A 1_555 1_555
+O1 H1B 1_555 1_555
+O3 H3A 1_555 1_555
+O3 H3B 1_555 1_555
+
+#END

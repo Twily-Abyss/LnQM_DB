@@ -1,0 +1,135 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_GAKMEM
+_chemical_formula_moiety         '(C8 H26 As1 Ce1 N6 Se4)n'
+_chemical_name_systematic        
+catena-[(\m~2~-Arsenotetraselenoato-Se,Se':Se'')-bis(N,N-bis(2-aminoethyl)amine-N,N',N'')-cerium(iii)]
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P b c a'
+_symmetry_Int_Tables_number      61
+_space_group_name_Hall           '-P 2ac 2ab'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,-y,1/2+z
+3 1/2+x,1/2-y,-z
+4 -x,1/2+y,1/2-z
+5 -x,-y,-z
+6 1/2+x,y,1/2-z
+7 1/2-x,1/2+y,z
+8 x,1/2-y,1/2+z
+_cell_length_a                   8.8021(9)
+_cell_length_b                   16.5022(14)
+_cell_length_c                   26.691(3)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     3876.97
+_exptl_crystal_colour            orange
+_exptl_crystal_description       block
+_cell_formula_units_Z            8
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Ce1 Ce 0.04323(5) 0.24176(3) 0.617129(17)
+Se1 Se 0.33301(9) 0.16434(5) 0.56517(3)
+Se2 Se 0.34300(10) 0.33706(5) 0.65043(3)
+Se3 Se 0.56887(10) 0.15082(6) 0.68409(3)
+Se4 Se 0.69549(9) 0.28156(6) 0.57455(3)
+As1 As 0.49117(9) 0.23340(5) 0.61948(3)
+N1 N -0.0820(9) 0.0933(4) 0.6309(3)
+H1 H -0.1863 0.1013 0.6335
+N2 N -0.0333(8) 0.1625(5) 0.5320(3)
+H2 H -0.0928 0.1960 0.5126
+H3 H 0.0537 0.1514 0.5142
+N3 N 0.1670(8) 0.1504(4) 0.6889(3)
+H4 H 0.2707 0.1570 0.6877
+H5 H 0.1346 0.1697 0.7194
+N4 N -0.0325(9) 0.3973(4) 0.6320(2)
+N5 N -0.1059(9) 0.2759(4) 0.7048(3)
+N6 N 0.0939(9) 0.3430(4) 0.5406(3)
+C1 C -0.0579(12) 0.0420(5) 0.5868(3)
+H6 H -0.1122 -0.0101 0.5910
+H7 H 0.0518 0.0302 0.5828
+C2 C -0.1166(11) 0.0855(5) 0.5408(4)
+H8 H -0.1052 0.0498 0.5112
+H9 H -0.2261 0.0972 0.5452
+C3 C -0.0331(10) 0.0533(5) 0.6788(3)
+H10 H -0.0894 0.0772 0.7073
+H11 H -0.0575 -0.0053 0.6773
+C4 C 0.1340(11) 0.0641(5) 0.6867(4)
+H12 H 0.1653 0.0377 0.7184
+H13 H 0.1911 0.0388 0.6589
+C6 C -0.064(2) 0.4145(9) 0.6856(4)
+C8 C -0.1730(19) 0.3574(6) 0.7107(8)
+C10 C -0.024(2) 0.4512(10) 0.5879(5)
+C12 C 0.095(3) 0.4322(7) 0.5491(10)
+Ce1_2 Ce 1.04323(5) 0.24176(3) 0.617129(17)
+Se4_2 Se -0.30451(9) 0.28156(6) 0.57455(3)
+C5? C -0.146(2) 0.4197(12) 0.6703(6)
+C7? C -0.114(3) 0.3649(6) 0.7141(8)
+C9? C 0.047(2) 0.4601(9) 0.6015(6)
+C11? C 0.040(2) 0.4267(7) 0.5484(7)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Ce1 Se1 1_555 1_555
+Se1 As1 1_555 1_555
+Se2 Ce1 1_555 1_555
+Se3 As1 1_555 1_555
+Se4 As1 1_555 1_555
+As1 Se2 1_555 1_555
+N1 Ce1 1_555 1_555
+H1 N1 1_555 1_555
+N2 Ce1 1_555 1_555
+H2 N2 1_555 1_555
+H3 N2 1_555 1_555
+N3 Ce1 1_555 1_555
+H4 N3 1_555 1_555
+H5 N3 1_555 1_555
+N4 Ce1 1_555 1_555
+N5 Ce1 1_555 1_555
+N6 Ce1 1_555 1_555
+C1 N1 1_555 1_555
+H6 C1 1_555 1_555
+H7 C1 1_555 1_555
+C2 N2 1_555 1_555
+H8 C2 1_555 1_555
+H9 C2 1_555 1_555
+C3 N1 1_555 1_555
+H10 C3 1_555 1_555
+H11 C3 1_555 1_555
+C4 N3 1_555 1_555
+H12 C4 1_555 1_555
+H13 C4 1_555 1_555
+C6 N4 1_555 1_555
+C8 N5 1_555 1_555
+C10 N4 1_555 1_555
+C12 N6 1_555 1_555
+Ce1_2 Se4 1_555 1_555
+Se4_2 Ce1 1_555 1_555
+C1 C2 1_555 1_555
+C3 C4 1_555 1_555
+C6 C8 1_555 1_555
+C10 C12 1_555 1_555
+
+#END

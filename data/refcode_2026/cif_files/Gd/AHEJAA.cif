@@ -1,0 +1,128 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_AHEJAA
+_chemical_formula_moiety         '(C7 H9 Cl3 Gd1 N7 S1)n'
+_chemical_name_systematic        
+catena-[(\m-1H-1,2,4-triazole)-(\m-chloro)-(1H-1,2,4-triazole)-(1,3-thiazole)-dichloro-gadolinium]
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   7.1731(14)
+_cell_length_b                   8.6217(17)
+_cell_length_c                   12.541(3)
+_cell_angle_alpha                105.78(3)
+_cell_angle_beta                 103.98(3)
+_cell_angle_gamma                100.85(3)
+_cell_volume                     696.96
+_exptl_crystal_colour            'light colorless'
+_exptl_crystal_description       block
+_cell_formula_units_Z            2
+_chemical_properties_physical    'Air-sensitive, Moisture-sensitive'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Gd01 Gd 0.094108(17) 0.001152(13) 0.687459(9)
+Cl1 Cl -0.21895(9) -0.11999(7) 0.47939(5)
+Cl3 Cl 0.22666(10) 0.02701(8) 0.91305(5)
+Cl2 Cl 0.20941(10) -0.26744(7) 0.59405(5)
+S1 S -0.33429(16) -0.44223(13) 0.78834(9)
+N2 N -0.1957(3) 0.0953(3) 0.75078(17)
+N3 N -0.3760(3) 0.1691(3) 0.86209(18)
+N4 N -0.5079(3) 0.0943(3) 0.75344(18)
+N7 N 0.2151(4) 0.5830(3) 0.80030(19)
+N1 N -0.1509(3) -0.2512(3) 0.70562(18)
+N5 N 0.1898(3) 0.3200(3) 0.77645(17)
+N6 N 0.2907(4) 0.5795(3) 0.90975(19)
+C2 C -0.3487(3) -0.5305(3) 0.65123(19)
+C7 C 0.1571(4) 0.4306(3) 0.7228(2)
+H7a H 0.1006(4) 0.4040(3) 0.6412(2)
+C5 C -0.3925(4) 0.0526(3) 0.6895(2)
+H5 H -0.4425(4) -0.0024(3) 0.6075(2)
+C6 C 0.2713(4) 0.4186(3) 0.8911(2)
+H6 H 0.3105(4) 0.3746(3) 0.9521(2)
+C3 C -0.2363(4) -0.4031(3) 0.6198(2)
+C4 C -0.1929(4) 0.1681(3) 0.8595(2)
+H4 H -0.0766(4) 0.2128(3) 0.9256(2)
+C1 C -0.2019(4) -0.2613(4) 0.7989(2)
+H3 H -0.4076(3) 0.2121(3) 0.92522(18)
+H7 H 0.2061(4) 0.6743(3) 0.78331(19)
+C1A C -0.33429(16) -0.44223(13) 0.78834(9)
+S2A S -0.3487(3) -0.5305(3) 0.65123(19)
+H2 H -0.4172(3) -0.6427(3) 0.60289(19)
+H1Aa H -0.38524(16) -0.48283(13) 0.84175(9)
+H3a H -0.2225(4) -0.4233(3) 0.5441(2)
+H1a H -0.1629(4) -0.1674(4) 0.8682(2)
+Gd01_2 Gd -0.905892(17) 0.001152(13) 0.687459(9)
+Gd3 Gd -0.094108(17) -0.001152(13) 0.312541(9)
+Cl4 Cl 0.21895(9) 0.11999(7) 0.52061(5)
+N4_2 N 0.4921(3) 0.0943(3) 0.75344(18)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Gd01 Cl1 1_555 1_555
+Gd01 Cl3 1_555 1_555
+Gd01 Cl2 1_555 1_555
+Gd01 N2 1_555 1_555
+Gd01 N1 1_555 1_555
+Gd01 N5 1_555 1_555
+Gd01 Cl4 1_555 1_555
+Gd01 N4_2 1_555 1_555
+Cl1 Gd3 1_555 1_555
+S1 C2 1_555 1_555
+S1 C1 1_555 1_555
+N2 C5 1_555 1_555
+N2 C4 1_555 1_555
+N3 N4 1_555 1_555
+N3 C4 1_555 1_555
+N3 H3 1_555 1_555
+N4 C5 1_555 1_555
+N4 Gd01_2 1_555 1_555
+N7 N6 1_555 1_555
+N7 C7 1_555 1_555
+N7 H7 1_555 1_555
+N1 C3 1_555 1_555
+N1 C1 1_555 1_555
+N5 C7 1_555 1_555
+N5 C6 1_555 1_555
+N6 C6 1_555 1_555
+C2 C3 1_555 1_555
+C2 H2 1_555 1_555
+C7 H7a 1_555 1_555
+C5 H5 1_555 1_555
+C6 H6 1_555 1_555
+C3 H3a 1_555 1_555
+C4 H4 1_555 1_555
+C1 H1a 1_555 1_555
+Gd3 Cl4 1_555 1_555
+S1 S2A 1_555 1_555
+C2 C1A 1_555 1_555
+C3 S2A 1_555 1_555
+C1 C1A 1_555 1_555
+C1A S2A 1_555 1_555
+C1A H1Aa 1_555 1_555
+
+#END

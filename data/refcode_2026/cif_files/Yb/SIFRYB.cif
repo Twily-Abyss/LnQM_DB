@@ -1,0 +1,122 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_SIFRYB
+_chemical_formula_moiety         'C24 H42 O2 Si2 Yb1'
+_chemical_name_systematic        
+bis(\h^5^-Trimethylsilyl-cyclopentadienyl)-bis(tetrahydrofuran)-ytterbium
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/n'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2yn'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2-z
+3 -x,-y,-z
+4 1/2+x,1/2-y,1/2+z
+_cell_length_a                   13.439(7)
+_cell_length_b                   10.322(7)
+_cell_length_c                   21.340(9)
+_cell_angle_alpha                90
+_cell_angle_beta                 105.57(3)
+_cell_angle_gamma                90
+_cell_volume                     2851.6
+_exptl_crystal_colour            purple
+_chemical_melting_point          '393 K'
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Yb1 Yb 0.48700 0.53400 0.24430
+Si1 Si 0.59100 0.68400 0.42440
+Si2 Si 0.50800 0.80200 0.10760
+O1 O 0.52700 0.32000 0.29000
+O2 O 0.36200 0.42400 0.16000
+C1 C 0.47900 0.66200 0.35600
+C2 C 0.43600 0.73800 0.30300
+C3 C 0.34100 0.70400 0.26000
+C4 C 0.32200 0.58800 0.29300
+C5 C 0.40700 0.56000 0.35200
+C6 C 0.64800 0.52200 0.45500
+C7 C 0.55500 0.76600 0.49400
+C8 C 0.68600 0.79500 0.40200
+C9 C 0.57600 0.67900 0.16200
+C10 C 0.58400 0.54300 0.14200
+C11 C 0.65300 0.48700 0.19600
+C12 C 0.69100 0.57000 0.25100
+C13 C 0.63700 0.69700 0.22800
+C14 C 0.47000 0.75000 0.02400
+C15 C 0.36000 0.83000 0.09900
+C16 C 0.52200 0.96000 0.14500
+C17 C 0.62900 0.26000 0.31700
+C18 C 0.61900 0.15200 0.35600
+C19 C 0.50800 0.11500 0.34000
+C20 C 0.45900 0.23100 0.31700
+C21 C 0.25900 0.46600 0.13000
+C22 C 0.22400 0.37900 0.06900
+C23 C 0.30100 0.27700 0.07900
+C24 C 0.37900 0.30800 0.13500
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Yb1 O1 1_555 1_555
+Si1 C1 1_555 1_555
+Si2 C9 1_555 1_555
+O1 C17 1_555 1_555
+O2 Yb1 1_555 1_555
+C1 Yb1 1_555 1_555
+C2 Yb1 1_555 1_555
+C3 Yb1 1_555 1_555
+C4 Yb1 1_555 1_555
+C5 Yb1 1_555 1_555
+C6 Si1 1_555 1_555
+C7 Si1 1_555 1_555
+C8 Si1 1_555 1_555
+C9 Yb1 1_555 1_555
+C10 Yb1 1_555 1_555
+C11 Yb1 1_555 1_555
+C12 Yb1 1_555 1_555
+C13 Yb1 1_555 1_555
+C14 Si2 1_555 1_555
+C15 Si2 1_555 1_555
+C16 Si2 1_555 1_555
+C17 C18 1_555 1_555
+C18 C19 1_555 1_555
+C19 C20 1_555 1_555
+C20 O1 1_555 1_555
+C21 O2 1_555 1_555
+C22 C21 1_555 1_555
+C23 C22 1_555 1_555
+C24 O2 1_555 1_555
+C1 C2 1_555 1_555
+C1 C5 1_555 1_555
+C2 C3 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C9 C10 1_555 1_555
+C9 C13 1_555 1_555
+C10 C11 1_555 1_555
+C11 C12 1_555 1_555
+C12 C13 1_555 1_555
+C23 C24 1_555 1_555
+
+#END

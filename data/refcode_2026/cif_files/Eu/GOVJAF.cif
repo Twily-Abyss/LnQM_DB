@@ -1,0 +1,144 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_GOVJAF
+_chemical_formula_moiety         '(C8 H6 Eu1 Na1 O9)n'
+_chemical_name_systematic        
+catena-[(\m-cyclobutane-1,2,3,4-tetracarboxylato)-aqua-europium-sodium]
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P 21 21 21'
+_symmetry_Int_Tables_number      19
+_space_group_name_Hall           'P 2ac 2ab'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,-y,1/2+z
+3 1/2+x,1/2-y,-z
+4 -x,1/2+y,1/2-z
+_cell_length_a                   7.9349(4)
+_cell_length_b                   8.8716(4)
+_cell_length_c                   14.1611(7)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     996.874
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       block
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Eu1 Eu 0.40854(3) 0.83622(3) 0.49762(2)
+O1 O 0.3148(7) 1.0268(5) 0.6205(3)
+O2 O 0.5526(6) 1.0730(5) 0.5469(3)
+C2 C 0.4538(9) 1.2625(7) 0.6518(4)
+H2 H 0.5583 1.2677 0.6885
+C7 C 0.3032(8) 1.3178(7) 0.7120(4)
+H7 H 0.1978 1.2736 0.6888
+C5 C 0.3303(8) 1.4769(7) 0.6681(4)
+H5 H 0.4009 1.5398 0.7089
+C1 C 0.4385(9) 1.1110(7) 0.6046(4)
+O6 O 0.2045(6) 1.6706(5) 0.5756(3)
+O5 O 0.0348(6) 1.5263(5) 0.6579(3)
+C6 C 0.1797(9) 1.5617(8) 0.6347(5)
+C3 C 0.4362(9) 1.4024(7) 0.5891(4)
+H3 H 0.3626 1.3786 0.5356
+O8 O 0.5595(6) 1.5948(4) 0.4965(4)
+C4 C 0.5862(9) 1.4898(7) 0.5542(4)
+O7 O 0.7315(7) 1.4633(6) 0.5835(4)
+C8 C 0.3156(9) 1.3010(7) 0.8176(5)
+O3 O 0.4587(7) 1.2884(5) 0.8527(3)
+O4 O 0.1793(6) 1.3049(6) 0.8636(3)
+Na1 Na 0.0497(4) 0.9728(4) 0.6790(2)
+O9 O -0.1296(8) 1.1767(7) 0.6446(4)
+H9A H -0.1199 1.2721 0.6436
+H9B H -0.2215 1.1542 0.6171
+Eu1_2 Eu 0.40854(3) 1.83622(3) 0.49762(2)
+Eu1_3 Eu 0.09146(3) 1.16378(3) 0.99762(2)
+Eu1_4 Eu -0.09146(3) 1.66378(3) 0.50238(2)
+Eu1_5 Eu 0.90854(3) 1.66378(3) 0.50238(2)
+Eu1_6 Eu 0.59146(3) 1.33622(3) 1.00238(2)
+O6_2 O 0.2045(6) 0.6706(5) 0.5756(3)
+O6_3 O 0.7045(6) 0.8294(5) 0.4244(3)
+O5_2 O 0.5348(6) 0.9737(5) 0.3421(3)
+O5_3 O -0.0348(6) 1.0263(5) 0.8421(3)
+O8_2 O 0.5595(6) 0.5948(4) 0.4965(4)
+O8_3 O 0.0595(6) 0.9052(4) 0.5035(4)
+O7_2 O 0.2315(7) 1.0367(6) 0.4165(4)
+O3_2 O 0.5413(7) 0.7884(5) 0.6473(3)
+O4_2 O 0.3207(6) 0.6951(6) 0.3636(3)
+O4_3 O -0.1793(6) 0.8049(6) 0.6364(3)
+Na1_2 Na 0.5497(4) 1.5272(4) 0.3210(2)
+Na1_3 Na -0.0497(4) 1.4728(4) 0.8210(2)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Eu1 O1 1_555 1_555
+Eu1 O2 1_555 1_555
+Eu1 O6_2 1_555 1_555
+Eu1 O6_3 1_555 1_555
+Eu1 O5_2 1_555 1_555
+Eu1 O8_2 1_555 1_555
+Eu1 O8_3 1_555 1_555
+Eu1 O7_2 1_555 1_555
+Eu1 O3_2 1_555 1_555
+Eu1 O4_2 1_555 1_555
+O1 C1 1_555 1_555
+O1 Na1 1_555 1_555
+O2 C1 1_555 1_555
+C2 H2 1_555 1_555
+C2 C7 1_555 1_555
+C2 C1 1_555 1_555
+C2 C3 1_555 1_555
+C7 H7 1_555 1_555
+C7 C5 1_555 1_555
+C7 C8 1_555 1_555
+C5 H5 1_555 1_555
+C5 C6 1_555 1_555
+C5 C3 1_555 1_555
+O6 C6 1_555 1_555
+O6 Eu1_2 1_555 1_555
+O6 Eu1_4 1_555 1_555
+O5 C6 1_555 1_555
+O5 Eu1_4 1_555 1_555
+O5 Na1_3 1_555 1_555
+C3 H3 1_555 1_555
+C3 C4 1_555 1_555
+O8 C4 1_555 1_555
+O8 Eu1_2 1_555 1_555
+O8 Eu1_5 1_555 1_555
+O8 Na1_2 1_555 1_555
+C4 O7 1_555 1_555
+O7 Eu1_5 1_555 1_555
+C8 O3 1_555 1_555
+C8 O4 1_555 1_555
+O3 Eu1_6 1_555 1_555
+O4 Eu1_3 1_555 1_555
+O4 Na1_3 1_555 1_555
+Na1 O9 1_555 1_555
+Na1 O5_3 1_555 1_555
+Na1 O8_3 1_555 1_555
+Na1 O4_3 1_555 1_555
+O9 H9A 1_555 1_555
+O9 H9B 1_555 1_555
+Eu1_3 O5_3 1_555 1_555
+
+#END

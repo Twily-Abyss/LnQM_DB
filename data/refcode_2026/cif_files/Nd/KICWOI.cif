@@ -1,0 +1,126 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_KICWOI
+_chemical_formula_moiety         'C6 H6 Al3 Cl12 Nd1,C6 H6'
+_chemical_name_systematic        
+'hexakis(\m~2~-Chloro)-(\h^6^-benzene)-hexachloro-tri-aluminium-neodymium benzene solvate'
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   9.397(3)
+_cell_length_b                   9.739(3)
+_cell_length_c                   16.612(5)
+_cell_angle_alpha                96.69(2)
+_cell_angle_beta                 93.54(3)
+_cell_angle_gamma                111.61(2)
+_cell_volume                     1394.76
+_cell_formula_units_Z            2
+_chemical_properties_physical    'Air- and moisture-sensitive'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Nd1 Nd 0.5352(2) 0.0976(2) 0.2522(1)
+Cl1 Cl 0.8605(9) 0.2624(7) 0.2516(3)
+Cl2 Cl 0.6132(8) 0.0926(7) 0.0896(3)
+Cl3 Cl 0.6421(8) -0.1348(6) 0.2534(3)
+Cl4 Cl 0.6760(8) 0.1274(7) 0.4133(3)
+Cl5 Cl 0.2921(8) -0.1244(7) 0.1416(4)
+Cl6 Cl 0.3073(8) -0.0968(7) 0.3401(3)
+Cl7 Cl 0.9637(8) 0.3624(8) 0.0573(4)
+Cl8 Cl 0.9518(10) 0.0178(8) 0.1093(4)
+Cl9 Cl 0.9837(10) 0.0091(8) 0.3897(4)
+Cl10 Cl 0.6297(11) -0.2354(8) 0.4479(4)
+Cl11 Cl -0.0527(9) -0.3100(7) 0.2225(4)
+Cl12 Cl 0.2553(10) -0.4427(7) 0.2341(4)
+Al1 Al 0.8654(10) 0.1878(8) 0.1225(4)
+Al2 Al 0.7446(10) -0.0629(8) 0.3827(4)
+Al3 Al 0.1871(10) -0.2615(8) 0.2334(4)
+C1 C 0.5162(16) 0.3644(16) 0.3457(11)
+C2 C 0.3641(16) 0.2620(16) 0.3328(11)
+C3 C 0.2883(16) 0.2131(16) 0.2538(11)
+C4 C 0.3645(16) 0.2666(16) 0.1877(11)
+C5 C 0.5166(16) 0.3691(16) 0.2006(11)
+C6 C 0.5925(16) 0.4180(16) 0.2796(11)
+C7 C 0.4563(46) 0.3537(32) 0.9614(14)
+C8 C 0.3461(34) 0.4004(30) 0.9807(15)
+C9 C 0.6192(40) 0.4519(31) 0.9822(15)
+C9A C 0.3808(40) 0.5481(31) 1.0178(15)
+C8A C 0.6539(34) 0.5996(30) 1.0193(15)
+C7A C 0.5437(46) 0.6463(32) 1.0386(14)
+C10 C 1.0137(61) 0.3997(36) 0.5459(24)
+C11 C 0.9176(73) 0.4704(50) 0.5640(22)
+C12 C 1.1037(61) 0.4260(44) 0.4878(25)
+C12A C 0.8963(61) 0.5740(44) 0.5122(25)
+C11A C 1.0824(73) 0.5296(50) 0.4360(22)
+C10A C 0.9863(61) 0.6003(36) 0.4541(24)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Nd1 Cl1 1_555 1_555
+Cl1 Al1 1_555 1_555
+Cl2 Nd1 1_555 1_555
+Cl3 Nd1 1_555 1_555
+Cl4 Nd1 1_555 1_555
+Cl5 Nd1 1_555 1_555
+Cl6 Nd1 1_555 1_555
+Cl7 Al1 1_555 1_555
+Cl8 Al1 1_555 1_555
+Cl9 Al2 1_555 1_555
+Cl10 Al2 1_555 1_555
+Cl11 Al3 1_555 1_555
+Cl12 Al3 1_555 1_555
+Al1 Cl2 1_555 1_555
+Al2 Cl3 1_555 1_555
+Al3 Cl5 1_555 1_555
+C1 Nd1 1_555 1_555
+C2 Nd1 1_555 1_555
+C3 Nd1 1_555 1_555
+C4 Nd1 1_555 1_555
+C5 Nd1 1_555 1_555
+C6 Nd1 1_555 1_555
+C7 C8 1_555 1_555
+C8 C9A 1_555 1_555
+C9 C7 1_555 1_555
+C10 C11 1_555 1_555
+C11 C12A 1_555 1_555
+C12 C10 1_555 1_555
+C9A C7A 1_555 1_555
+C8A C9 1_555 1_555
+C7A C8A 1_555 1_555
+C12A C10A 1_555 1_555
+C11A C12 1_555 1_555
+C10A C11A 1_555 1_555
+Cl4 Al2 1_555 1_555
+Cl6 Al3 1_555 1_555
+C1 C2 1_555 1_555
+C1 C6 1_555 1_555
+C2 C3 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C5 C6 1_555 1_555
+
+#END

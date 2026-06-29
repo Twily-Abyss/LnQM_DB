@@ -1,0 +1,122 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_ICULEZ
+_chemical_formula_moiety         '(C6 H17 La1 N3 O7 3+)n,3n(Cl1 O4 1-)'
+_chemical_name_systematic        
+'catena-(bis(\m~2~-glycinato)-glycyl-aqua-lanthanum triperchlorate)'
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   10.693(3)
+_cell_length_b                   12.956(3)
+_cell_length_c                   8.762(3)
+_cell_angle_alpha                82.83(3)
+_cell_angle_beta                 67.25(3)
+_cell_angle_gamma                71.50(2)
+_cell_volume                     1061.58
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Cl1 Cl 0.1363(4) 0.3839(3) 0.3160(5)
+O1 O 0.2243(12) 0.2995(10) 0.1954(13)
+O2 O 0.0535(13) 0.3426(11) 0.4547(15)
+O3 O 0.0359(14) 0.4535(12) 0.2542(15)
+O4 O 0.2914(14) 0.4331(12) 0.3415(15)
+Cl2 Cl 0.4484(4) 0.1417(4) 0.7467(5)
+O5 O 0.4097(14) 0.2358(12) 0.6386(15)
+O6 O 0.4678(13) 0.0533(11) 0.6637(15)
+O7 O 0.5698(12) 0.1549(10) 0.7468(13)
+O8 O 0.3355(13) 0.1683(11) 0.8957(15)
+Cl3 Cl 0.3611(4) 0.5207(3) 0.8244(5)
+O9 O 0.4413(11) 0.5619(10) 0.6739(13)
+O10 O 0.4469(12) 0.4205(10) 0.8619(13)
+O11 O 0.2415(12) 0.5060(10) 0.8073(13)
+O12 O 0.3112(12) 0.6005(10) 0.9527(13)
+La1 La 0.0143(1) 0.9944(1) 0.2386(1)
+O13 O 0.0852(8) 0.8972(6) 0.4933(9)
+O14 O 0.1479(9) 0.7842(7) 0.2921(10)
+O15 O -0.2250(8) 1.0972(7) 0.2407(9)
+O16 O 0.0145(9) 1.1962(7) 0.1457(10)
+O17 O 0.1835(8) 1.0890(7) 0.2661(10)
+O18 O 0.2265(9) 1.0602(7) 0.2369(10)
+O19 O 0.0339(8) 1.1102(7) -0.0636(9)
+N1 N 0.5200(15) 1.2537(13) 0.0717(16)
+N2 N 0.2725(11) 0.6098(19) 0.4362(12)
+N3 N 0.0795(14) 1.2989(3) -0.2442(16)
+C1 C 0.1461(10) 0.8034(8) 0.4279(11)
+C2 C 0.2219(11) 0.7174(9) 0.5188(12)
+C3 C 0.2879(10) 1.1191(9) 0.1432(12)
+C4 C 0.4009(12) 1.1807(11) 0.140(14)
+C5 C 0.0283(10) 1.1945(9) -0.0032(12)
+C6 C 0.0370(15) 1.3017(13) -0.0880(16)
+La1_2 La -0.0143(1) 1.0056(1) -0.2386(1)
+La1_3 La -0.0143(1) 1.0056(1) 0.7614(1)
+O13_2 O -0.0852(8) 1.1028(6) 0.5067(9)
+O19_2 O -0.0339(8) 0.8898(7) 0.0636(9)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Cl1 O1 1_555 1_555
+Cl1 O2 1_555 1_555
+Cl1 O3 1_555 1_555
+Cl1 O4 1_555 1_555
+Cl2 O5 1_555 1_555
+Cl2 O6 1_555 1_555
+Cl2 O7 1_555 1_555
+Cl2 O8 1_555 1_555
+Cl3 O9 1_555 1_555
+Cl3 O10 1_555 1_555
+Cl3 O11 1_555 1_555
+Cl3 O12 1_555 1_555
+La1 O13 1_555 1_555
+La1 O14 1_555 1_555
+La1 O15 1_555 1_555
+La1 O16 1_555 1_555
+La1 O17 1_555 1_555
+La1 O18 1_555 1_555
+La1 O19 1_555 1_555
+La1 O13_2 1_555 1_555
+La1 O19_2 1_555 1_555
+O13 C1 1_555 1_555
+O13 La1_3 1_555 1_555
+O14 C1 1_555 1_555
+O16 C5 1_555 1_555
+O17 C3 1_555 1_555
+O18 C3 1_555 1_555
+O19 C5 1_555 1_555
+O19 La1_2 1_555 1_555
+N1 C4 1_555 1_555
+N2 C2 1_555 1_555
+N3 C6 1_555 1_555
+C1 C2 1_555 1_555
+C3 C4 1_555 1_555
+C5 C6 1_555 1_555
+La1_2 O19_2 1_555 1_555
+La1_3 O13_2 1_555 1_555
+
+#END

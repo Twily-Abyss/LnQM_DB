@@ -1,0 +1,133 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_ABXALA
+_chemical_formula_moiety         'C20 H20 La1 O14 1-,Na1 1+,4(H2 O1)'
+_chemical_name_systematic        
+'Sodium diaqua-bis(benzene-1,2-dioxydiacetato)-lanthanum(iii) tetrahydrate'
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   12.350(3)
+_cell_length_b                   12.760(2)
+_cell_length_c                   8.783(2)
+_cell_angle_alpha                101.54(2)
+_cell_angle_beta                 95.28(2)
+_cell_angle_gamma                75.98(2)
+_cell_volume                     1314.32
+_exptl_crystal_colour            colorless
+_cell_formula_units_Z            2
+_chemical_properties_physical    Air-sensitive
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+La1 La 0.21089 -0.20298 -0.18564
+O1 O 0.08270 -0.21850 0.00800
+O2 O -0.03330 -0.28830 0.11690
+O3 O 0.10730 -0.37240 -0.23320
+O4 O 0.19150 -0.32400 -0.46370
+O5 O 0.19820 -0.11490 -0.41680
+O6 O 0.20320 -0.11480 -0.66960
+C1 C 0.03050 -0.29060 0.01500
+C2 C 0.04760 -0.39300 -0.11430
+C3 C 0.13290 -0.45700 -0.36070
+C4 C 0.11580 -0.56170 -0.36870
+C5 C 0.14560 -0.64170 -0.50400
+C6 C 0.19070 -0.61540 -0.62510
+C7 C 0.20660 -0.50970 -0.61730
+C8 C 0.17770 -0.43080 -0.48520
+C9 C 0.21060 -0.28630 -0.60130
+C10 C 0.20340 -0.16180 -0.55800
+O7 O 0.32010 -0.20200 0.06860
+O8 O 0.00580 -0.13420 -0.29200
+O10 O 0.13740 -0.01360 -0.02910
+O11 O 0.16490 0.13620 0.13760
+O12 O 0.33270 -0.04640 -0.15020
+O13 O 0.41660 -0.24430 -0.29810
+O14 O 0.34070 -0.38760 -0.19340
+O15 O 0.49130 -0.52330 -0.26100
+C11 C 0.19190 0.06020 0.02720
+C12 C 0.29840 0.05710 -0.04910
+C13 C 0.42640 -0.05810 -0.23310
+C14 C 0.47670 0.02870 -0.23770
+C15 C 0.57070 0.00830 -0.33270
+C16 C 0.61400 -0.09790 -0.40640
+C17 C 0.56380 -0.18400 -0.40410
+C18 C 0.47010 -0.16270 -0.31320
+C19 C 0.48630 -0.35510 -0.32970
+C20 C 0.43510 -0.42890 -0.25380
+O9 O -0.06200 -0.10990 0.38300
+Na1 Na 0.04050 -0.05530 0.18190
+O16 O 0.47000 -0.70100 -0.14530
+O17 O 0.30780 -0.47210 0.06290
+O18 O 0.26200 -0.67630 -0.02140
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+La1 O1 1_555 1_555
+O1 C1 1_555 1_555
+O2 C1 1_555 1_555
+O3 La1 1_555 1_555
+O4 La1 1_555 1_555
+O5 La1 1_555 1_555
+O6 C10 1_555 1_555
+C1 C2 1_555 1_555
+C2 O3 1_555 1_555
+C3 O3 1_555 1_555
+C4 C3 1_555 1_555
+C5 C4 1_555 1_555
+C6 C5 1_555 1_555
+C7 C6 1_555 1_555
+C8 O4 1_555 1_555
+C9 O4 1_555 1_555
+C10 O5 1_555 1_555
+O7 La1 1_555 1_555
+O8 La1 1_555 1_555
+O10 La1 1_555 1_555
+O11 C11 1_555 1_555
+O12 La1 1_555 1_555
+O13 La1 1_555 1_555
+O14 La1 1_555 1_555
+O15 C20 1_555 1_555
+C11 O10 1_555 1_555
+C12 O12 1_555 1_555
+C13 O12 1_555 1_555
+C14 C13 1_555 1_555
+C15 C14 1_555 1_555
+C16 C15 1_555 1_555
+C17 C16 1_555 1_555
+C18 O13 1_555 1_555
+C19 O13 1_555 1_555
+C20 O14 1_555 1_555
+C3 C8 1_555 1_555
+C7 C8 1_555 1_555
+C9 C10 1_555 1_555
+C11 C12 1_555 1_555
+C13 C18 1_555 1_555
+C17 C18 1_555 1_555
+C19 C20 1_555 1_555
+
+#END

@@ -1,0 +1,90 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_IMACND
+_chemical_formula_moiety         '(C4 H11 N1 Nd1 O7 1+)n,n(Cl1 1-)'
+_chemical_name_systematic        
+'catena(Triaqua-(\m~3~-iminodiacetato)-neodymium(iii) chloride)'
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P 21 21 21'
+_symmetry_Int_Tables_number      19
+_space_group_name_Hall           'P 2ac 2ab'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2+x,1/2-y,-z
+3 -x,1/2+y,1/2-z
+4 1/2-x,-y,1/2+z
+_cell_length_a                   8.356(1)
+_cell_length_b                   14.164(2)
+_cell_length_c                   8.424(1)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     997.017
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Cl1 Cl 1.35260 -0.32900 1.05780
+C1 C 0.44210 -0.01070 0.27110
+C2 C 0.58190 -0.07820 0.30180
+C3 C 0.73690 -0.14860 0.52510
+C4 C 0.65830 -0.23430 0.57430
+Nd1 Nd 0.34460 -0.08550 0.63420
+N1 N 0.62110 -0.07040 0.47870
+O1 O 0.33590 0.00020 0.37200
+O2 O 0.42890 0.01520 0.12450
+O3 O 0.72260 -0.31560 0.56130
+O4 O 0.51390 -0.22860 0.62710
+O5 O 0.19860 -0.20110 0.80060
+O6 O 0.51830 -0.08470 0.86750
+O7 O 0.41010 0.08230 0.67900
+O1C O 0.16410 -0.00020 0.87200
+O2C O 0.07110 -0.01520 0.62450
+O3A O 0.22260 -0.18440 0.43870
+Nd1C Nd 0.15540 0.08550 0.13420
+Nd1A Nd 0.84460 -0.41450 0.36580
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+C1 C2 1_555 1_555
+C2 N1 1_555 1_555
+C3 C4 1_555 1_555
+C4 O3 1_555 1_555
+Nd1 N1 1_555 1_555
+N1 C3 1_555 1_555
+O1 C1 1_555 1_555
+O2 C1 1_555 1_555
+O3 Nd1A 1_555 1_555
+O4 C4 1_555 1_555
+O5 Nd1 1_555 1_555
+O6 Nd1 1_555 1_555
+O7 Nd1 1_555 1_555
+O1C Nd1 1_555 1_555
+O2C Nd1 1_555 1_555
+O3A Nd1 1_555 1_555
+Nd1C O1 1_555 1_555
+Nd1 O1 1_555 1_555
+Nd1 O4 1_555 1_555
+O2 Nd1C 1_555 1_555
+
+#END

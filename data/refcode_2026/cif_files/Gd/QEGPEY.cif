@@ -1,0 +1,153 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_QEGPEY
+_chemical_formula_moiety         '(C3 H10 N1 1+)n,n(C8 H2 F12 Gd1 O9 1-)'
+_chemical_name_systematic        
+"catena-(Trimethylammonium tris(\m~2~-trifluoroacetato-O,O')-aqua-(trifluoroacetato-O)-gadolinium(iii))"
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   9.6514(12)
+_cell_length_b                   10.2863(14)
+_cell_length_c                   12.7129(17)
+_cell_angle_alpha                111.830(15)
+_cell_angle_beta                 111.330(15)
+_cell_angle_gamma                90.442(16)
+_cell_volume                     1076.32
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       parallelepiped
+_cell_formula_units_Z            2
+_exptl_crystal_preparation       'weakly antiferromagnetic'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Gd1 Gd 0.75999(3) 0.98697(3) 0.49157(2)
+O1 O 0.6942(6) 1.0581(6) 0.6638(5)
+O2 O 0.4765(5) 1.1064(6) 0.6725(6)
+C1 C 0.6117(7) 1.1139(6) 0.7140(5)
+C2 C 0.6928(10) 1.2076(10) 0.8501(7)
+F1 F 0.724(2) 1.3276(8) 0.8765(7)
+F2 F 0.8031(15) 1.1662(12) 0.9085(8)
+F3 F 0.6199(17) 1.197(2) 0.9127(8)
+O3 O 0.9743(5) 0.9454(5) 0.6275(5)
+O4 O 1.2131(6) 0.9327(6) 0.6570(5)
+C3 C 1.1018(7) 0.9294(6) 0.6823(5)
+C4 C 1.1286(10) 0.8998(8) 0.7959(7)
+F4 F 1.144(2) 0.7840(10) 0.7875(9)
+F5 F 1.2334(19) 0.9740(16) 0.8830(7)
+F6 F 1.039(2) 0.934(3) 0.8419(18)
+O5 O 0.8303(5) 0.7984(5) 0.3532(5)
+O6 O 1.0727(5) 0.7915(5) 0.3842(5)
+C5 C 0.9353(7) 0.7479(6) 0.3325(5)
+C6 C 0.8905(9) 0.6056(7) 0.2176(7)
+F7 F 0.7583(9) 0.5420(9) 0.1874(9)
+F8 F 0.9751(11) 0.5167(7) 0.2334(8)
+F9 F 0.8885(16) 0.6221(10) 0.1266(6)
+O7 O 0.6687(5) 0.7732(4) 0.5019(4)
+O8 O 0.5064(6) 0.5760(6) 0.3695(6)
+C7 C 0.6309(7) 0.6428(7) 0.4435(6)
+C8 C 0.7566(9) 0.5539(8) 0.4741(8)
+F10 F 0.7264(9) 0.4260(6) 0.3900(7)
+F11 F 0.8904(6) 0.6128(6) 0.5005(6)
+F12 F 0.7634(10) 0.5362(9) 0.5757(7)
+O9 O 0.6244(6) 1.1892(5) 0.4904(5)
+H1 H 0.655(10) 1.290(4) 0.550(7)
+H2 H 0.535(6) 1.165(9) 0.505(8)
+Gd1A Gd 0.24001(3) 1.01303(3) 0.50843(2)
+Gd1A_2 Gd 1.24001(3) 1.01303(3) 0.50843(2)
+O2A O 0.5235(5) 0.8936(6) 0.3275(6)
+O4A O 0.7869(6) 1.0673(6) 0.3430(5)
+O6A O 0.9273(5) 1.2085(5) 0.6158(5)
+N1 N 0.3788(8) 0.3154(7) 0.1803(6)
+H3 H 0.4292 0.3909 0.2531
+C9 C 0.2157(11) 0.3341(12) 0.1339(10)
+H4 H 0.2071 0.4126 0.1096
+H5 H 0.1795 0.3526 0.1983
+H6 H 0.1567 0.2492 0.0643
+C10 C 0.3888(16) 0.1857(12) 0.2062(11)
+H7 H 0.3606 0.1033 0.1302
+H8 H 0.3220 0.1809 0.2456
+H9 H 0.4904 0.1889 0.2596
+C11 C 0.4416(13) 0.3194(13) 0.0947(10)
+H10 H 0.5468 0.3124 0.1259
+H11 H 0.4303 0.4071 0.0845
+H12 H 0.3898 0.2413 0.0166
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Gd1 O1 1_555 1_555
+O1 C1 1_555 1_555
+O2 C1 1_555 1_555
+C1 C2 1_555 1_555
+C2 F1 1_555 1_555
+F2 C2 1_555 1_555
+F3 C2 1_555 1_555
+O3 Gd1 1_555 1_555
+O4 C3 1_555 1_555
+C3 O3 1_555 1_555
+C4 C3 1_555 1_555
+F4 C4 1_555 1_555
+F5 C4 1_555 1_555
+F6 C4 1_555 1_555
+O5 Gd1 1_555 1_555
+O6 C5 1_555 1_555
+C5 O5 1_555 1_555
+C6 C5 1_555 1_555
+F7 C6 1_555 1_555
+F8 C6 1_555 1_555
+F9 C6 1_555 1_555
+O7 Gd1 1_555 1_555
+O8 C7 1_555 1_555
+C7 O7 1_555 1_555
+C8 C7 1_555 1_555
+F10 C8 1_555 1_555
+F11 C8 1_555 1_555
+F12 C8 1_555 1_555
+O9 Gd1 1_555 1_555
+H1 O9 1_555 1_555
+H2 O9 1_555 1_555
+N1 H3 1_555 1_555
+C9 N1 1_555 1_555
+H4 C9 1_555 1_555
+H5 C9 1_555 1_555
+H6 C9 1_555 1_555
+C10 N1 1_555 1_555
+H7 C10 1_555 1_555
+H8 C10 1_555 1_555
+H9 C10 1_555 1_555
+C11 N1 1_555 1_555
+H10 C11 1_555 1_555
+H11 C11 1_555 1_555
+H12 C11 1_555 1_555
+Gd1A O2 1_555 1_555
+Gd1A_2 O4 1_555 1_555
+O2A Gd1 1_555 1_555
+O4A Gd1 1_555 1_555
+O6A Gd1 1_555 1_555
+O6 Gd1A_2 1_555 1_555
+
+#END

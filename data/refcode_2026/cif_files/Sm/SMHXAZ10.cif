@@ -1,0 +1,171 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_SMHXAZ10
+_chemical_name_common            
+'(2,2,2-Cryptand)-nitrato-samarium(iii) aqua-pentanitrato-samarium(iii)'
+_chemical_formula_moiety         'C18 H36 N3 O9 Sm1 2+,H2 N5 O16 Sm1 2-'
+_chemical_name_systematic        
+'(4,7,13,16,21,24-Hexaoxa-1,10-diazabicyclo(8.8.8)hexacosane)-nitrato-samarium(iii) aqua-pentanitrato-samarium(iii)'
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   14.815(3)
+_cell_length_b                   8.813(1)
+_cell_length_c                   13.253(3)
+_cell_angle_alpha                91.51(2)
+_cell_angle_beta                 92.48(2)
+_cell_angle_gamma                86.73(2)
+_cell_volume                     1725.44
+_exptl_crystal_colour            'pale yellow'
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Sm1 Sm 0.20269 0.86977 0.69245
+O1 O 0.31060 0.92080 0.83760
+O2 O 0.13980 0.98990 0.85530
+O3 O 0.30810 0.65330 0.65850
+O4 O 0.19000 0.63870 0.79160
+O5 O 0.23380 0.91160 0.50880
+O6 O 0.10770 0.73770 0.56410
+O22 O 0.21130 1.15260 0.69660
+O23 O 0.09110 1.06770 0.62620
+O24 O 0.09910 1.30870 0.65740
+N1 N 0.37450 0.93390 0.64310
+N2 N 0.03130 0.80150 0.74850
+N8 N 0.13250 1.18230 0.65960
+C1 C 0.42020 1.01020 0.72990
+C2 C 0.40820 0.92360 0.82160
+C3 C 0.28230 0.98770 0.92630
+C4 C 0.19670 1.04160 0.93470
+C5 C 0.05130 0.99880 0.88640
+C6 C -0.00930 0.94250 0.80120
+C7 C 0.43100 0.79420 0.61200
+C8 C 0.37420 0.66430 0.58000
+C9 C 0.29990 0.50440 0.69780
+C10 C 0.26590 0.52980 0.79980
+C11 C 0.11580 0.61750 0.85300
+C12 C 0.02990 0.66690 0.80980
+C13 C 0.36370 1.04400 0.55970
+C14 C 0.31200 0.97830 0.47080
+C15 C 0.16850 0.84910 0.43140
+C16 C 0.13140 0.71020 0.47080
+C17 C 0.02020 0.68340 0.58510
+C18 C -0.02080 0.76690 0.65740
+Sm2 Sm 0.31683 0.44718 0.18578
+O7 O 0.35700 0.64710 0.31700
+O8 O 0.46740 0.50080 0.26820
+O9 O 0.49230 0.67750 0.38090
+O10 O 0.46030 0.38760 0.07360
+O11 O 0.32800 0.34900 0.00710
+O12 O 0.44680 0.28430 -0.07660
+O13 O 0.38430 0.17010 0.18280
+O14 O 0.23940 0.19620 0.17970
+O15 O 0.30400 -0.02900 0.18340
+O16 O 0.33140 0.33210 0.36110
+O17 O 0.20310 0.44520 0.32320
+O18 O 0.22360 0.34030 0.46780
+O19 O 0.19640 0.67580 0.18350
+O20 O 0.16610 0.47640 0.09520
+O21 O 0.06640 0.65910 0.10560
+O25 O 0.36410 0.67290 0.09610
+N3 N 0.44040 0.61100 0.32330
+N4 N 0.41260 0.33930 0.00030
+N5 N 0.30900 0.10870 0.18230
+N6 N 0.25200 0.37180 0.38580
+N7 N 0.14070 0.60690 0.12780
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Sm1 O1 1_555 1_555
+Sm2 O7 1_555 1_555
+O1 C2 1_555 1_555
+O2 Sm1 1_555 1_555
+O3 Sm1 1_555 1_555
+O4 Sm1 1_555 1_555
+O5 Sm1 1_555 1_555
+O6 Sm1 1_555 1_555
+O7 N3 1_555 1_555
+O8 Sm2 1_555 1_555
+O9 N3 1_555 1_555
+O10 Sm2 1_555 1_555
+O11 Sm2 1_555 1_555
+O12 N4 1_555 1_555
+O13 Sm2 1_555 1_555
+O14 Sm2 1_555 1_555
+O15 N5 1_555 1_555
+O16 Sm2 1_555 1_555
+O17 Sm2 1_555 1_555
+O18 N6 1_555 1_555
+O19 Sm2 1_555 1_555
+O20 Sm2 1_555 1_555
+O21 N7 1_555 1_555
+O22 Sm1 1_555 1_555
+O23 Sm1 1_555 1_555
+O24 N8 1_555 1_555
+O25 Sm2 1_555 1_555
+N1 Sm1 1_555 1_555
+N2 Sm1 1_555 1_555
+N3 O8 1_555 1_555
+N4 O10 1_555 1_555
+N5 O13 1_555 1_555
+N6 O16 1_555 1_555
+N7 O19 1_555 1_555
+N8 O22 1_555 1_555
+C1 N1 1_555 1_555
+C2 C1 1_555 1_555
+C3 O1 1_555 1_555
+C4 O2 1_555 1_555
+C5 O2 1_555 1_555
+C6 N2 1_555 1_555
+C7 N1 1_555 1_555
+C8 O3 1_555 1_555
+C9 O3 1_555 1_555
+C10 O4 1_555 1_555
+C11 O4 1_555 1_555
+C12 N2 1_555 1_555
+C13 N1 1_555 1_555
+C14 O5 1_555 1_555
+C15 O5 1_555 1_555
+C16 O6 1_555 1_555
+C17 O6 1_555 1_555
+C18 N2 1_555 1_555
+O11 N4 1_555 1_555
+O14 N5 1_555 1_555
+O17 N6 1_555 1_555
+O20 N7 1_555 1_555
+O23 N8 1_555 1_555
+C3 C4 1_555 1_555
+C5 C6 1_555 1_555
+C7 C8 1_555 1_555
+C9 C10 1_555 1_555
+C11 C12 1_555 1_555
+C13 C14 1_555 1_555
+C15 C16 1_555 1_555
+C17 C18 1_555 1_555
+
+#END

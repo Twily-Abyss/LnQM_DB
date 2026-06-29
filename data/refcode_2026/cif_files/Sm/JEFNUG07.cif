@@ -1,0 +1,153 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_JEFNUG07
+_chemical_formula_moiety         '(C6 H12 O18 Sm1 Y1)n,4(H2 O1)'
+_chemical_name_systematic        
+'catena-[tris(\m-oxalato)-hexa-aqua-samarium(iii)-yttrium(iii) tetrahydrate]'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/c'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2ybc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,1/2-z
+3 -x,-y,-z
+4 x,1/2-y,1/2+z
+_cell_length_a                   11.3207(15)
+_cell_length_b                   8.609(8)
+_cell_length_c                   9.9150(17)
+_cell_angle_alpha                90
+_cell_angle_beta                 119.040(19)
+_cell_angle_gamma                90
+_cell_volume                     844.831
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       prism
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_thermal_displace_type
+C1 C 0.002(2) 0.557(6) 0.560(2) 0.0220 Uiso
+C2 C 0.438(2) 0.501(5) 1.015(2) 0.0220 Uiso
+C3 C 0.477(3) 0.407(7) 0.485(3) 0.0340 Uiso
+O1 O -0.1082(15) 0.591(4) 0.5584(19) 0.0340 Uiso
+O2 O 0.1092(16) 0.617(5) 0.6468(19) 0.0380 Uiso
+O3 O 0.3248(15) 0.541(4) 0.9002(17) 0.0250 Uiso
+O4 O 0.4653(18) 0.493(4) 1.151(2) 0.0370 Uiso
+O5 O 0.3755(16) 0.381(5) 0.4910(19) 0.0390 Uiso
+O6 O 0.5256(16) 0.328(5) 0.4131(19) 0.0420 Uiso
+O7 O 0.1883(19) 0.710(5) 0.420(2) 0.0550 Uiso
+O8 O 0.295(2) 0.291(6) 0.697(2) 0.0600 Uiso
+O9 O 0.3305(15) 0.813(5) 0.7288(18) 0.0370 Uiso
+Sm1 Sm 0.3079(3) 0.5193(11) 0.6374(4) 0.0334 Uiso
+C4 C -0.002(2) 0.443(6) 0.440(2) 0.0220 Uiso
+O11 O 0.1082(15) 0.409(4) 0.4416(19) 0.0340 Uiso
+O14 O -0.1092(16) 0.383(5) 0.3532(19) 0.0380 Uiso
+C5 C 0.562(2) 0.499(5) 0.985(2) 0.0220 Uiso
+O15 O 0.6752(15) 0.459(4) 1.0998(17) 0.0250 Uiso
+O16 O 0.5347(18) 0.507(4) 0.849(2) 0.0370 Uiso
+C6 C 0.523(3) 0.593(7) 0.515(3) 0.0340 Uiso
+O17 O 0.6245(16) 0.619(5) 0.5090(19) 0.0390 Uiso
+O18 O 0.4744(16) 0.672(5) 0.5869(19) 0.0420 Uiso
+O19 O -0.1883(19) 0.290(5) 0.580(2) 0.0550 Uiso
+O20 O -0.295(2) 0.709(6) 0.303(2) 0.0600 Uiso
+O21 O -0.3305(15) 0.187(5) 0.2712(18) 0.0370 Uiso
+Sm2 Sm -0.3079(3) 0.4807(11) 0.3626(4) 0.0334 Uiso
+O15_2 O -0.3248(15) 0.459(4) 0.0998(17) 0.0250 Uiso
+O4_2 O -0.5347(18) 0.493(4) 0.151(2) 0.0370 Uiso
+O17_2 O -0.3755(16) 0.619(5) 0.5090(19) 0.0390 Uiso
+O6_2 O -0.4744(16) 0.328(5) 0.4131(19) 0.0420 Uiso
+Sm2_2 Sm 0.6921(3) 0.4807(11) 0.3626(4) 0.0334 Uiso
+Sm2_3 Sm 0.6921(3) 0.4807(11) 1.3626(4) 0.0334 Uiso
+O10 O 0.115(3) 0.477(7) 1.143(4) 0.1050 Uiso
+O13 O 0.090(2) 0.356(7) 0.816(4) 0.0640 Uiso
+Y1 Y 0.3071(4) 0.6042(18) 0.6389(5) 0.0190 Uiso
+O12 O 0.065(8) 0.28(3) 0.733(11) 0.0000 Uiso
+Y2 Y -0.3071(4) 0.3958(18) 0.3611(5) 0.0190 Uiso
+Y2_2 Y 0.6929(4) 0.3958(18) 0.3611(5) 0.0190 Uiso
+Y2_3 Y 0.6929(4) 0.3958(18) 1.3611(5) 0.0190 Uiso
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+C1 O1 1_555 1_555
+C1 O2 1_555 1_555
+C1 C4 1_555 1_555
+C2 O3 1_555 1_555
+C2 O4 1_555 1_555
+C2 C5 1_555 1_555
+C3 O5 1_555 1_555
+C3 O6 1_555 1_555
+C3 C6 1_555 1_555
+O1 Sm2 1_555 1_555
+O2 Sm1 1_555 1_555
+O3 Sm1 1_555 1_555
+O4 Sm2_3 1_555 1_555
+O5 Sm1 1_555 1_555
+O6 Sm2_2 1_555 1_555
+O7 Sm1 1_555 1_555
+O8 Sm1 1_555 1_555
+O9 Sm1 1_555 1_555
+Sm1 O11 1_555 1_555
+Sm1 O16 1_555 1_555
+Sm1 O18 1_555 1_555
+C4 O11 1_555 1_555
+C4 O14 1_555 1_555
+O14 Sm2 1_555 1_555
+C5 O15 1_555 1_555
+C5 O16 1_555 1_555
+O15 Sm2_3 1_555 1_555
+C6 O17 1_555 1_555
+C6 O18 1_555 1_555
+O17 Sm2_2 1_555 1_555
+O19 Sm2 1_555 1_555
+O20 Sm2 1_555 1_555
+O21 Sm2 1_555 1_555
+Sm2 O15_2 1_555 1_555
+Sm2 O4_2 1_555 1_555
+Sm2 O17_2 1_555 1_555
+Sm2 O6_2 1_555 1_555
+O1 Y2 1_555 1_555
+O2 Y1 1_555 1_555
+O3 Y1 1_555 1_555
+O4 Y2_3 1_555 1_555
+O5 Y1 1_555 1_555
+O6 Y2_2 1_555 1_555
+O7 Y1 1_555 1_555
+O8 Y1 1_555 1_555
+O9 Y1 1_555 1_555
+Y1 O11 1_555 1_555
+Y1 O16 1_555 1_555
+Y1 O18 1_555 1_555
+O14 Y2 1_555 1_555
+O15 Y2_3 1_555 1_555
+O17 Y2_2 1_555 1_555
+O19 Y2 1_555 1_555
+O20 Y2 1_555 1_555
+O21 Y2 1_555 1_555
+Y2 O15_2 1_555 1_555
+Y2 O4_2 1_555 1_555
+Y2 O17_2 1_555 1_555
+Y2 O6_2 1_555 1_555
+
+#END

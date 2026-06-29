@@ -1,0 +1,158 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_EWUWIE
+_chemical_formula_moiety         'C16 H36 P1 1+,Cl6 Eu1 3-'
+_chemical_name_systematic        'tetra-n-butylphosphonium hexachloro-europium'
+_symmetry_cell_setting           tetragonal
+_symmetry_space_group_name_H-M   'P 41 21 2'
+_symmetry_Int_Tables_number      92
+_space_group_name_Hall           'P 4abw 2nw'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,1/2+z
+3 1/2-y,1/2+x,1/4+z
+4 1/2+y,1/2-x,3/4+z
+5 1/2-x,1/2+y,1/4-z
+6 1/2+x,1/2-y,3/4-z
+7 y,x,-z
+8 -y,-x,1/2-z
+_cell_length_a                   16.5192(6)
+_cell_length_b                   16.5192(6)
+_cell_length_c                   46.471(3)
+_cell_angle_alpha                90.00
+_cell_angle_beta                 90.00
+_cell_angle_gamma                90.00
+_cell_volume                     12681.2
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       block
+_cell_formula_units_Z            16
+_chemical_properties_physical    Hygroscopic
+_exptl_crystal_recrystallization_method 'From the Melt'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_thermal_displace_type
+Eu01 Eu 0.50696(2) 0.03903(3) 0.623569(9) 0.0633 Uani
+Cl02 Cl 0.55011(13) -0.10452(16) 0.64561(6) 0.0913 Uani
+Cl03 Cl 0.38883(13) 0.04655(15) 0.66306(5) 0.0847 Uani
+Cl04 Cl 0.61735(13) 0.02229(14) 0.58256(5) 0.0782 Uani
+Cl05 Cl 0.47524(17) 0.18688(15) 0.60217(6) 0.1065 Uani
+Cl08 Cl 0.61557(15) 0.10633(16) 0.65917(6) 0.0999 Uani
+Cl09 Cl 0.39503(16) -0.03008(16) 0.58873(5) 0.0985 Uani
+P2 P 0.7012(2) 0.33610(18) 0.62325(8) 0.1267 Uani
+C2F C 0.5941(7) 0.3344(7) 0.6379(2) 0.1230 Uiso
+C2I C 0.7311(8) 0.4163(8) 0.6044(3) 0.1360 Uiso
+C2D C 0.7833(7) 0.3285(8) 0.6484(3) 0.1280 Uiso
+C2E C 0.5843(8) 0.4059(8) 0.6584(3) 0.1380 Uiso
+C2G C 0.7757(10) 0.2554(10) 0.6702(3) 0.1940 Uiso
+C2H C 0.4973(13) 0.3999(12) 0.6673(4) 0.2510 Uiso
+C2J C 0.7973(15) 0.2789(15) 0.6940(6) 0.3180 Uiso
+C2K C 0.6530(8) 0.4388(8) 0.5815(3) 0.1460 Uiso
+C2L C 0.6807(13) 0.5045(13) 0.5615(4) 0.2540 Uiso
+C2M C 0.5958(12) 0.4976(12) 0.5398(4) 0.2410 Uiso
+C2N C 0.4828(12) 0.4728(12) 0.6898(4) 0.2580 Uiso
+C2O C 0.7780(16) 0.2041(16) 0.7131(6) 0.3300 Uiso
+C2C C 0.8159(14) 0.1165(14) 0.5789(5) 0.0850 Uiso
+C2AB C 0.7024(10) 0.2345(10) 0.6043(3) 0.0850 Uiso
+C2BB C 0.7629(9) 0.2548(9) 0.5753(3) 0.0850 Uiso
+C2CB C 0.7775(10) 0.1751(10) 0.5620(3) 0.0850 Uiso
+C2A? C 0.6986(14) 0.2587(14) 0.5953(5) 0.0850 Uiso
+C2B? C 0.7823(14) 0.2332(14) 0.5891(5) 0.0850 Uiso
+P3? P 0.23602(16) 0.27196(16) 0.61672(6) 0.0887 Uani
+C3A? C 0.1330(7) 0.2801(7) 0.6199(2) 0.1140 Uiso
+C3B? C 0.2796(7) 0.2374(7) 0.6502(2) 0.1160 Uiso
+C3D? C 0.0906(11) 0.2078(10) 0.6336(4) 0.2020 Uiso
+C3E? C 0.0084(11) 0.1924(10) 0.6265(4) 0.2050 Uiso
+C3F? C 0.2707(8) 0.2997(8) 0.6734(3) 0.1390 Uiso
+C3G? C 0.3020(11) 0.2446(11) 0.6975(4) 0.2090 Uiso
+C3H? C 0.2547(10) 0.1932(6) 0.58434(15) 0.2220 Uiso
+C3I? C 0.2354(17) 0.1456(8) 0.55540(18) 0.6600 Uiso
+C3K? C -0.0406(13) 0.1210(12) 0.6366(4) 0.2360 Uiso
+C3L? C 0.2593(10) 0.3888(10) 0.6085(3) 0.1830 Uiso
+C3M? C 0.3212(14) 0.3782(15) 0.5965(5) 0.2900 Uiso
+C3N? C 0.3605(13) 0.4604(14) 0.5952(5) 0.2660 Uiso
+C3O? C 0.3372(13) 0.4960(14) 0.5670(5) 0.2620 Uiso
+C3P? C 0.3015(15) 0.2945(15) 0.7178(5) 0.3030 Uiso
+C71? C 0.248(3) 0.189(2) 0.5382(9) 0.5300 Uiso
+P1? P 1.00493(14) 0.50281(14) 0.50269(5) 0.0755 Uiso
+C1A? C 1.1014(7) 0.5114(8) 0.4823(3) 0.1330 Uiso
+C1B? C 0.9270(6) 0.4814(6) 0.4765(2) 0.0990 Uiso
+C1C? C 1.0054(7) 0.4278(6) 0.5302(2) 0.1140 Uiso
+C1D? C 0.9906(6) 0.5970(6) 0.5210(2) 0.1050 Uiso
+C1E? C 1.1758(9) 0.5255(9) 0.4997(3) 0.1570 Uiso
+C1F? C 1.0079(8) 0.3429(8) 0.5161(3) 0.1360 Uiso
+C1G? C 0.9965(7) 0.6694(6) 0.4994(2) 0.1000 Uiso
+C1H? C 0.9649(10) 0.7431(10) 0.5158(3) 0.1820 Uiso
+C1I? C 0.8468(8) 0.4752(9) 0.4900(3) 0.1490 Uiso
+C1J? C 1.0087(10) 0.2846(9) 0.5414(3) 0.1740 Uiso
+C1K? C 1.2647(10) 0.5181(11) 0.4786(3) 0.1920 Uiso
+C1L? C 1.0030(11) 0.1959(10) 0.5280(3) 0.1930 Uiso
+C1M? C 0.7052(11) 0.4537(11) 0.4755(4) 0.2000 Uiso
+C1N? C 0.7856(10) 0.4505(11) 0.4645(4) 0.1910 Uiso
+C1O? C 0.9770(11) 0.8103(10) 0.4943(4) 0.1990 Uiso
+C32? C 0.2738(18) 0.2738(18) 0.5000 0.3800 Uiso
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_23
+_atom_site_aniso_U_13
+_atom_site_aniso_U_12
+Eu01 0.0571(2) 0.0650(2) 0.0677(2) 0.0022(2) 0.0025(2) -0.0018(2)
+Cl02 0.0495(13) 0.1033(17) 0.1211(18) 0.0102(16) 0.0153(14) 0.0046(13)
+Cl03 0.0627(13) 0.1063(17) 0.0851(14) 0.0003(15) 0.0112(12) 0.0116(14)
+Cl04 0.0675(13) 0.0805(15) 0.0866(14) 0.0149(13) 0.0138(12) 0.0065(12)
+Cl05 0.0933(18) 0.0743(15) 0.152(2) 0.0385(15) 0.0265(18) 0.0164(14)
+Cl08 0.0868(16) 0.1029(18) 0.1100(18) -0.0106(16) -0.0145(15) -0.0306(14)
+Cl09 0.1058(17) 0.1071(18) 0.0826(15) -0.0149(15) -0.0064(14) -0.0354(15)
+P2 0.145(2) 0.0782(18) 0.157(3) -0.003(2) 0.068(2) -0.0244(17)
+P3? 0.0814(17) 0.0857(18) 0.099(2) -0.0074(16) -0.0031(16) -0.0097(14)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Eu01 Cl02 1_555 1_555
+Eu01 Cl03 1_555 1_555
+Eu01 Cl04 1_555 1_555
+Eu01 Cl05 1_555 1_555
+Eu01 Cl08 1_555 1_555
+Eu01 Cl09 1_555 1_555
+P2 C2F 1_555 1_555
+P2 C2I 1_555 1_555
+P2 C2D 1_555 1_555
+P2 C2AB 1_555 1_555
+C2F C2E 1_555 1_555
+C2I C2K 1_555 1_555
+C2D C2G 1_555 1_555
+C2E C2H 1_555 1_555
+C2G C2J 1_555 1_555
+C2H C2N 1_555 1_555
+C2J C2O 1_555 1_555
+C2K C2L 1_555 1_555
+C2L C2M 1_555 1_555
+C2C C2CB 1_555 1_555
+C2AB C2BB 1_555 1_555
+C2BB C2CB 1_555 1_555
+
+#END

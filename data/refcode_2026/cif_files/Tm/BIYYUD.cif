@@ -1,0 +1,149 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_BIYYUD
+_chemical_formula_moiety         'C8 H24 P4 S8 Tm1 1-,C24 H20 As1 1+'
+_chemical_name_systematic        
+"Tetraphenylarsonium tetrakis(dimethyldithiophosphinato-S,S')-thulium"
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P c a 21'
+_symmetry_Int_Tables_number      29
+_space_group_name_Hall           'P 2c -2ac'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,y,1/2+z
+3 1/2+x,-y,z
+4 -x,-y,1/2+z
+_cell_length_a                   19.899(3)
+_cell_length_b                   11.451(2)
+_cell_length_c                   19.051(2)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     4341.03
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+As1 As 0.52890 0.24980 0.37830
+C9 C 0.48430 0.11700 0.41800
+C10 C 0.45930 0.12800 0.48600
+C11 C 0.42260 0.03000 0.51700
+C12 C 0.41900 -0.07700 0.48000
+C13 C 0.44910 -0.08500 0.41100
+C14 C 0.48100 0.01100 0.38000
+C15 C 0.52530 0.24200 0.27750
+C16 C 0.57540 0.17400 0.24400
+C17 C 0.56670 0.16500 0.17000
+C18 C 0.51400 0.22700 0.13300
+C19 C 0.46690 0.28700 0.17080
+C20 C 0.47150 0.29800 0.24400
+C21 C 0.61910 0.25400 0.40910
+C22 C 0.66810 0.32400 0.37000
+C23 C 0.73340 0.32000 0.39300
+C24 C 0.75110 0.25500 0.45400
+C25 C 0.70500 0.19000 0.49400
+C26 C 0.63650 0.18500 0.47000
+C27 C 0.48380 0.38700 0.40980
+C28 C 0.41310 0.38400 0.41300
+C29 C 0.37990 0.48400 0.43900
+C30 C 0.41800 0.57800 0.46000
+C31 C 0.49200 0.58300 0.45500
+C32 C 0.52350 0.48300 0.42700
+P1 P 0.25060 0.48050 0.14370
+P2 P 0.03070 0.33540 0.20690
+P3 P 0.19530 0.18640 0.42540
+P4 P 0.30060 0.02020 0.22260
+S1 S 0.27770 0.46870 0.24340
+S2 S 0.20670 0.33660 0.11060
+S3 S 0.09410 0.42840 0.26450
+S4 S 0.06500 0.17540 0.19440
+S5 S 0.15060 0.09310 0.34940
+S6 S 0.21630 0.34440 0.38940
+S7 S 0.32200 0.16850 0.27220
+S8 S 0.21730 0.03540 0.16840
+Tm1 Tm 0.19297 0.25640 0.25000
+C1 C 0.19400 0.60800 0.13400
+C2 C 0.32170 0.51700 0.08420
+C3 C -0.05300 0.33900 0.24800
+C4 C 0.01400 0.40400 0.11900
+C5 C 0.14300 0.19200 0.50300
+C6 C 0.26730 0.11500 0.45900
+C7 C 0.29310 -0.10000 0.28400
+C8 C 0.37270 -0.02500 0.16700
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+As1 C9 1_555 1_555
+P1 S1 1_555 1_555
+P2 S3 1_555 1_555
+P3 S5 1_555 1_555
+P4 S7 1_555 1_555
+S1 Tm1 1_555 1_555
+S2 P1 1_555 1_555
+S3 Tm1 1_555 1_555
+S4 P2 1_555 1_555
+S5 Tm1 1_555 1_555
+S6 P3 1_555 1_555
+S7 Tm1 1_555 1_555
+S8 P4 1_555 1_555
+Tm1 S2 1_555 1_555
+C1 P1 1_555 1_555
+C2 P1 1_555 1_555
+C3 P2 1_555 1_555
+C4 P2 1_555 1_555
+C5 P3 1_555 1_555
+C6 P3 1_555 1_555
+C7 P4 1_555 1_555
+C8 P4 1_555 1_555
+C9 C10 1_555 1_555
+C10 C11 1_555 1_555
+C11 C12 1_555 1_555
+C12 C13 1_555 1_555
+C13 C14 1_555 1_555
+C14 C9 1_555 1_555
+C15 As1 1_555 1_555
+C16 C15 1_555 1_555
+C17 C16 1_555 1_555
+C18 C17 1_555 1_555
+C19 C18 1_555 1_555
+C20 C15 1_555 1_555
+C21 As1 1_555 1_555
+C22 C21 1_555 1_555
+C23 C22 1_555 1_555
+C24 C23 1_555 1_555
+C25 C24 1_555 1_555
+C26 C21 1_555 1_555
+C27 As1 1_555 1_555
+C28 C27 1_555 1_555
+C29 C28 1_555 1_555
+C30 C29 1_555 1_555
+C31 C30 1_555 1_555
+C32 C27 1_555 1_555
+S4 Tm1 1_555 1_555
+S6 Tm1 1_555 1_555
+S8 Tm1 1_555 1_555
+C19 C20 1_555 1_555
+C25 C26 1_555 1_555
+C31 C32 1_555 1_555
+
+#END

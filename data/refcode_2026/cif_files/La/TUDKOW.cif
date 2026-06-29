@@ -1,0 +1,130 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_TUDKOW
+_chemical_formula_moiety         '(C2 H4 La1 O8 1-)n,2(H2 O1),K1 1+'
+_chemical_name_systematic        
+'catena-[potassium (\m-carbonato)-carbonato-diaqua-lanthanum(iii) trihydrate]'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/n'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2yn'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2-z
+3 -x,-y,-z
+4 1/2+x,1/2-y,1/2+z
+_cell_length_a                   6.5092(13)
+_cell_length_b                   20.929(3)
+_cell_length_c                   6.5543(12)
+_cell_angle_alpha                90
+_cell_angle_beta                 97.116(5)
+_cell_angle_gamma                90
+_cell_volume                     886.021
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       plate
+_cell_formula_units_Z            4
+_chemical_properties_physical    Efflorescent
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+La01 La 0.60362(8) 0.27584(3) 0.76730(8)
+O003 O -0.0046(9) 0.2651(3) 0.8873(9)
+O004 O 0.7582(12) 0.3588(3) 0.5479(11)
+O005 O -0.1020(9) 0.2195(3) 0.5875(9)
+O006 O 0.5754(11) 0.1552(3) 0.8245(11)
+H00A H 0.436132 0.142792 0.856234
+H00B H 0.681704 0.139692 0.934433
+O007 O 0.6876(12) 0.3816(3) 0.9675(11)
+H00C H 0.658624 0.378547 1.111958
+H00D H 0.612222 0.418451 0.899606
+O008 O 0.2290(10) 0.2489(4) 0.6611(10)
+O009 O 0.5704(17) 0.4247(4) 0.3333(12)
+O00A O 0.4250(11) 0.3710(3) 0.5741(11)
+C00B C 0.5860(19) 0.3855(5) 0.4844(17)
+C00C C 0.0443(14) 0.2439(5) 0.7184(15)
+K02 K 0.1499(4) 0.38750(12) 0.9352(5)
+O00D O -0.255(2) 0.5017(4) 0.8309(18)
+H00G H -0.153359 0.490599 0.762967
+H00H H -0.357008 0.510447 0.735594
+La01_2 La -0.39638(8) 0.27584(3) 0.76730(8)
+La01_3 La 0.10362(8) 0.22416(3) 0.26730(8)
+La01_4 La 0.10362(8) 0.22416(3) 1.26730(8)
+O003_2 O 0.9954(9) 0.2651(3) 0.8873(9)
+O003_3 O 0.4954(9) 0.2349(3) 0.3873(9)
+O005_2 O 0.8980(9) 0.2195(3) 0.5875(9)
+O005_3 O 0.3980(9) 0.2805(3) 1.0875(9)
+O008_2 O 0.7290(10) 0.2511(4) 1.1611(10)
+O00F O 0.067(4) 0.4913(9) 0.675(3)
+H00I H 0.188009 0.521456 0.659851
+H00J H 0.027606 0.479472 0.522841
+O16 O -0.067(4) 0.5087(9) 0.325(3)
+H9 H -0.188009 0.478544 0.340149
+H10 H -0.027606 0.520528 0.477159
+O00E O 0.218(3) 0.4772(7) 0.673(2)
+H00E H 0.311908 0.515879 0.727958
+H00F H 0.304525 0.463369 0.554960
+O18 O -0.218(3) 0.5228(7) 0.327(2)
+H13 H -0.311908 0.484121 0.272042
+H14 H -0.304525 0.536631 0.445040
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+La01 O004 1_555 1_555
+La01 O006 1_555 1_555
+La01 O007 1_555 1_555
+La01 O008 1_555 1_555
+La01 O00A 1_555 1_555
+La01 O003_2 1_555 1_555
+La01 O003_3 1_555 1_555
+La01 O005_2 1_555 1_555
+La01 O005_3 1_555 1_555
+La01 O008_2 1_555 1_555
+O003 C00C 1_555 1_555
+O003 La01_2 1_555 1_555
+O003 La01_4 1_555 1_555
+O004 C00B 1_555 1_555
+O005 C00C 1_555 1_555
+O005 La01_2 1_555 1_555
+O005 La01_3 1_555 1_555
+O006 H00A 1_555 1_555
+O006 H00B 1_555 1_555
+O007 H00C 1_555 1_555
+O007 H00D 1_555 1_555
+O008 C00C 1_555 1_555
+O008 La01_3 1_555 1_555
+O009 C00B 1_555 1_555
+O00A C00B 1_555 1_555
+O00D H00G 1_555 1_555
+O00D H00H 1_555 1_555
+La01_3 O003_3 1_555 1_555
+La01_4 O005_3 1_555 1_555
+O00F H00I 1_555 1_555
+O00F H00J 1_555 1_555
+O16 H9 1_555 1_555
+O16 H10 1_555 1_555
+O00E H00E 1_555 1_555
+O00E H00F 1_555 1_555
+O18 H13 1_555 1_555
+O18 H14 1_555 1_555
+
+#END

@@ -1,0 +1,142 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_WUHZAE
+_chemical_formula_moiety         '(C10 H23 B2 Dy1)n'
+_chemical_name_systematic        
+catena-((\m-tetrahydridoborate)-(tetrahydridoborate)-(pentamethyl-cyclopentadienyl)-dysprosium)
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/c'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2ybc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,1/2-z
+3 -x,-y,-z
+4 x,1/2-y,1/2+z
+_cell_length_a                   8.3735(3)
+_cell_length_b                   20.8167(5)
+_cell_length_c                   8.5037(3)
+_cell_angle_alpha                90
+_cell_angle_beta                 117.930(5)
+_cell_angle_gamma                90
+_cell_volume                     1309.61
+_exptl_crystal_colour            'light yellow'
+_exptl_crystal_description       block
+_cell_formula_units_Z            4
+_chemical_properties_physical    Air-sensitive,Moisture-sensitive
+_exptl_crystal_recrystallization_method 
+'Re-crystallisation from solvent: Toluene'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Dy1 Dy 0.19236(4) 0.68495(2) 0.67422(4)
+C1 C 0.2342(7) 0.5631(2) 0.6491(7)
+C5 C 0.1094(7) 0.5688(2) 0.7180(7)
+C6 C 0.4194(8) 0.5339(3) 0.7454(8)
+H6A H 0.491484 0.547286 0.687637
+H6B H 0.409248 0.486999 0.742002
+H6C H 0.478423 0.548504 0.869439
+C2 C 0.1485(7) 0.5873(2) 0.4716(7)
+C10 C 0.1401(8) 0.5447(3) 0.8981(8)
+H10A H 0.261238 0.557257 0.989201
+H10B H 0.129612 0.497791 0.895133
+H10C H 0.049442 0.563491 0.926607
+C4 C -0.0525(7) 0.5952(2) 0.5840(7)
+C8 C -0.1710(8) 0.6308(3) 0.2534(8)
+H8A H -0.243106 0.664197 0.271940
+H8B H -0.249901 0.595192 0.186062
+H8C H -0.112812 0.648859 0.186580
+C7 C 0.2313(9) 0.5873(3) 0.3473(8)
+H7A H 0.173611 0.620616 0.256466
+H7B H 0.212873 0.545265 0.289614
+H7C H 0.361087 0.596144 0.415221
+C3 C -0.0293(7) 0.6068(3) 0.4300(7)
+C9 C -0.2259(8) 0.6054(3) 0.5931(9)
+H9A H -0.198308 0.616109 0.715467
+H9B H -0.298531 0.566097 0.555994
+H9C H -0.293801 0.640781 0.513731
+B1 B 0.0816(9) 0.7299(3) 0.8971(8)
+H1A H 0.171(6) 0.6851(16) 0.934(7)
+H1B H 0.170(6) 0.7749(16) 0.919(6)
+H1C H 0.012(6) 0.733(2) 0.985(5)
+H1D H -0.026(5) 0.728(2) 0.750(3)
+B2 B 0.5170(9) 0.7118(3) 0.8233(10)
+H2A H 0.434(6) 0.7587(16) 0.793(7)
+H2B H 0.476(8) 0.685(2) 0.692(4)
+H2C H 0.480(7) 0.680(2) 0.914(6)
+H2D H 0.667(3) 0.723(3) 0.892(7)
+Dy1_2 Dy 0.19236(4) 0.81505(2) 1.17422(4)
+H1B_2 H 0.170(6) 0.7251(16) 0.419(6)
+H1C_2 H 0.012(6) 0.767(2) 0.485(5)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Dy1 C1 1_555 1_555
+Dy1 C5 1_555 1_555
+Dy1 C2 1_555 1_555
+Dy1 C4 1_555 1_555
+Dy1 C3 1_555 1_555
+Dy1 H1A 1_555 1_555
+Dy1 H1D 1_555 1_555
+Dy1 H2A 1_555 1_555
+Dy1 H2B 1_555 1_555
+Dy1 H2C 1_555 1_555
+Dy1 H1B_2 1_555 1_555
+Dy1 H1C_2 1_555 1_555
+C1 C5 1_555 1_555
+C1 C6 1_555 1_555
+C1 C2 1_555 1_555
+C5 C10 1_555 1_555
+C5 C4 1_555 1_555
+C6 H6A 1_555 1_555
+C6 H6B 1_555 1_555
+C6 H6C 1_555 1_555
+C2 C7 1_555 1_555
+C2 C3 1_555 1_555
+C10 H10A 1_555 1_555
+C10 H10B 1_555 1_555
+C10 H10C 1_555 1_555
+C4 C3 1_555 1_555
+C4 C9 1_555 1_555
+C8 H8A 1_555 1_555
+C8 H8B 1_555 1_555
+C8 H8C 1_555 1_555
+C8 C3 1_555 1_555
+C7 H7A 1_555 1_555
+C7 H7B 1_555 1_555
+C7 H7C 1_555 1_555
+C9 H9A 1_555 1_555
+C9 H9B 1_555 1_555
+C9 H9C 1_555 1_555
+B1 H1A 1_555 1_555
+B1 H1B 1_555 1_555
+B1 H1C 1_555 1_555
+B1 H1D 1_555 1_555
+H1B Dy1_2 1_555 1_555
+H1C Dy1_2 1_555 1_555
+B2 H2A 1_555 1_555
+B2 H2B 1_555 1_555
+B2 H2C 1_555 1_555
+B2 H2D 1_555 1_555
+
+#END

@@ -1,0 +1,107 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CUFLEV
+_chemical_formula_moiety         '(C2 La1 Li1 N4)n'
+_chemical_name_systematic        
+catena-(bis(\m~6~-Carbodiimido)-lithium-lanthanum)
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/m'
+_symmetry_Int_Tables_number      11
+_space_group_name_Hall           '-P 2yb'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,-z
+3 -x,-y,-z
+4 x,1/2-y,z
+_cell_length_a                   5.424(1)
+_cell_length_b                   3.7916(7)
+_cell_length_c                   10.130(3)
+_cell_angle_alpha                90
+_cell_angle_beta                 101.35(3)
+_cell_angle_gamma                90
+_cell_volume                     204.256
+_exptl_crystal_colour            brown
+_exptl_crystal_description       needle
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+La1 La 0.98319(5) 0.2500 0.19343(3)
+N1 N 0.6502(9) -0.2500 0.1585(5)
+C1 C 0.4260(11) -0.2500 0.1093(6)
+N2 N 0.1962(9) -0.2500 0.0658(5)
+N3 N 0.7576(9) 0.2500 0.4048(5)
+C2 C 0.7797(10) 0.2500 0.5259(6)
+N4 N 0.7929(9) 0.2500 0.6509(5)
+Li1 Li 0.5945(19) -0.2500 0.3574(12)
+La1_2 La 0.98319(5) -0.7500 0.19343(3)
+La1_3 La -0.01681(5) 0.2500 0.19343(3)
+La1_4 La -0.01681(5) -0.7500 0.19343(3)
+La1A La 0.01681(5) -0.2500 -0.19343(3)
+La1A_2 La 1.01681(5) 0.7500 0.80657(3)
+La1A_3 La 1.01681(5) -0.2500 0.80657(3)
+N1_2 N 0.6502(9) 0.7500 0.1585(5)
+N2_2 N 1.1962(9) -0.2500 0.0658(5)
+N2_3 N 1.1962(9) 0.7500 0.0658(5)
+N2A N 0.8038(9) 0.2500 -0.0658(5)
+N3_2 N 0.7576(9) -0.7500 0.4048(5)
+N4A N 1.2071(9) -0.2500 0.3491(5)
+N4A_2 N 1.2071(9) 0.7500 0.3491(5)
+N4A_3 N 0.2071(9) -0.2500 0.3491(5)
+Li1_2 Li 0.5945(19) 0.7500 0.3574(12)
+Li1A Li 0.4055(19) 0.2500 0.6426(12)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+La1 N1 1_555 1_555
+N1 C1 1_555 1_555
+C1 N2 1_555 1_555
+N2 La1_3 1_555 1_555
+N3 La1 1_555 1_555
+C2 N3 1_555 1_555
+N4 C2 1_555 1_555
+Li1 N1 1_555 1_555
+La1_2 N1 1_555 1_555
+La1_3 N4A_3 1_555 1_555
+La1_4 N2 1_555 1_555
+La1A N2 1_555 1_555
+La1A_2 N4 1_555 1_555
+La1A_3 N4 1_555 1_555
+N1_2 La1 1_555 1_555
+N2_2 La1 1_555 1_555
+N2_3 La1 1_555 1_555
+N2A La1 1_555 1_555
+N3_2 Li1 1_555 1_555
+N4A La1 1_555 1_555
+N4A_2 La1 1_555 1_555
+N4A_3 Li1 1_555 1_555
+Li1_2 N3 1_555 1_555
+Li1A N4 1_555 1_555
+N3 Li1 1_555 1_555
+La1_2 N2_2 1_555 1_555
+La1_2 N3_2 1_555 1_555
+La1_2 N4A 1_555 1_555
+La1_4 N4A_3 1_555 1_555
+N1_2 Li1_2 1_555 1_555
+
+#END

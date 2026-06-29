@@ -1,0 +1,113 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_KUZZEO
+_chemical_formula_moiety         '(C4 H8 Ce1 Cl3 N8)n'
+_chemical_name_systematic        
+catena-((\m-chloro)-bis(\m-4H-1,2,4-triazol-4-amine)-dichloro-cerium)
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/n'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2yn'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2-z
+3 -x,-y,-z
+4 1/2+x,1/2-y,1/2+z
+_cell_length_a                   8.3938(3)
+_cell_length_b                   16.2647(6)
+_cell_length_c                   9.1975(3)
+_cell_angle_alpha                90
+_cell_angle_beta                 106.646(4)
+_cell_angle_gamma                90
+_cell_volume                     1203.05
+_exptl_crystal_description       block
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Ce01 Ce 0.72024(2) 0.53914(2) 0.41571(2)
+Cl02 Cl 1.04083(5) 0.58766(3) 0.60450(5)
+Cl03 Cl 0.70747(6) 0.53465(3) 0.11179(5)
+Cl04 Cl 0.74191(7) 0.70640(3) 0.34935(7)
+N005 N 0.40324(19) 0.58152(11) 0.30367(19)
+N006 N 0.2640(2) 0.55507(11) 0.3422(2)
+N007 N 0.6194(2) 0.61336(11) 0.62825(19)
+N008 N 0.6164(2) 0.68534(10) 0.82708(19)
+N009 N 0.4804(2) 0.59085(10) 0.67219(19)
+N00A N 0.1835(2) 0.61287(11) 0.12002(18)
+N00B N 0.0767(3) 0.63594(15) -0.0222(2)
+H00A H 0.074480 0.597224 -0.086622
+H00B H -0.021962 0.643556 -0.014345
+N00C N 0.6735(3) 0.73956(13) 0.9504(2)
+H00C H 0.753040 0.769134 0.936398
+H00D H 0.593558 0.771240 0.956923
+C00D C 0.6974(3) 0.66972(13) 0.7229(2)
+H00E H 0.795095 0.695482 0.719147
+C00E C 0.4833(3) 0.63521(13) 0.7916(2)
+H00F H 0.404280 0.632486 0.844538
+C00F C 0.1347(2) 0.57504(14) 0.2296(2)
+H00G H 0.024716 0.564511 0.226111
+C00G C 0.3505(2) 0.61585(14) 0.1700(2)
+H00H H 0.418524 0.638988 0.116984
+Ce01_2 Ce 0.27976(2) 0.46086(2) 0.58429(2)
+Ce01_3 Ce 1.27976(2) 0.46086(2) 0.58429(2)
+Cl02_2 Cl 0.95917(5) 0.41234(3) 0.39550(5)
+N006_2 N 0.7360(2) 0.44493(11) 0.6578(2)
+N009_2 N 0.5196(2) 0.40915(10) 0.32781(19)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Ce01 Cl02 1_555 1_555
+Ce01 Cl03 1_555 1_555
+Ce01 Cl04 1_555 1_555
+Ce01 N005 1_555 1_555
+Ce01 N007 1_555 1_555
+Ce01 Cl02_2 1_555 1_555
+Ce01 N006_2 1_555 1_555
+Ce01 N009_2 1_555 1_555
+Cl02 Ce01_3 1_555 1_555
+N005 N006 1_555 1_555
+N005 C00G 1_555 1_555
+N006 C00F 1_555 1_555
+N006 Ce01_2 1_555 1_555
+N007 N009 1_555 1_555
+N007 C00D 1_555 1_555
+N008 N00C 1_555 1_555
+N008 C00D 1_555 1_555
+N008 C00E 1_555 1_555
+N009 C00E 1_555 1_555
+N009 Ce01_2 1_555 1_555
+N00A N00B 1_555 1_555
+N00A C00F 1_555 1_555
+N00A C00G 1_555 1_555
+N00B H00A 1_555 1_555
+N00B H00B 1_555 1_555
+N00C H00C 1_555 1_555
+N00C H00D 1_555 1_555
+C00D H00E 1_555 1_555
+C00E H00F 1_555 1_555
+C00F H00G 1_555 1_555
+C00G H00H 1_555 1_555
+Ce01_3 Cl02_2 1_555 1_555
+
+#END

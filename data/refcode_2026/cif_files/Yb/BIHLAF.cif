@@ -1,0 +1,115 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_BIHLAF
+_chemical_formula_moiety         'C25 H40 N1 S2 Yb1'
+_chemical_name_systematic        
+bis(\h^5^-Pentamethyl-cyclopentadienyl)-diethyldithiocarbamato-ytterbium(iii)
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'C 2/c'
+_symmetry_Int_Tables_number      15
+_space_group_name_Hall           '-C 2yc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2+x,1/2+y,z
+3 -x,y,1/2-z
+4 1/2-x,1/2+y,1/2-z
+5 -x,-y,-z
+6 1/2-x,1/2-y,-z
+7 x,-y,1/2+z
+8 1/2+x,1/2-y,1/2+z
+_cell_length_a                   12.268(4)
+_cell_length_b                   15.536(6)
+_cell_length_c                   14.269(5)
+_cell_angle_alpha                90
+_cell_angle_beta                 105.23(3)
+_cell_angle_gamma                90
+_cell_volume                     2624.09
+_exptl_crystal_colour            purple
+_chemical_melting_point          226-7deg.C
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Yb1 Yb 0.00000 0.20917 0.25000
+S1 S 0.05410 0.35390 0.35650
+C1 C 0.18060 0.11090 0.30120
+C2 C 0.22380 0.19530 0.29790
+C3 C 0.19180 0.22550 0.20070
+C4 C 0.12950 0.15930 0.14260
+C5 C 0.12280 0.08830 0.20390
+C6 C 0.20730 0.05280 0.38970
+C7 C 0.30440 0.24240 0.38080
+C8 C 0.22980 0.31010 0.16650
+C9 C 0.08400 0.16080 0.03340
+C10 C 0.08800 -0.00170 0.16650
+C11 C 0.00000 0.40780 0.25000
+S1B S -0.05410 0.35390 0.14350
+C1B C -0.18060 0.11090 0.19880
+C2B C -0.22380 0.19530 0.20210
+C3B C -0.19180 0.22550 0.29930
+C4B C -0.12950 0.15930 0.35740
+C5B C -0.12280 0.08830 0.29610
+C6B C -0.20730 0.05280 0.11030
+C7B C -0.30440 0.24240 0.11920
+C8B C -0.22980 0.31010 0.33350
+C9B C -0.08400 0.16080 0.46660
+C10B C -0.08800 -0.00170 0.33350
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Yb1 S1 1_555 1_555
+S1 C11 1_555 1_555
+C1 Yb1 1_555 1_555
+C2 Yb1 1_555 1_555
+C3 Yb1 1_555 1_555
+C4 Yb1 1_555 1_555
+C5 Yb1 1_555 1_555
+C6 C1 1_555 1_555
+C7 C2 1_555 1_555
+C8 C3 1_555 1_555
+C9 C4 1_555 1_555
+C10 C5 1_555 1_555
+C11 S1B 1_555 1_555
+S1B Yb1 1_555 1_555
+C1B Yb1 1_555 1_555
+C2B Yb1 1_555 1_555
+C3B Yb1 1_555 1_555
+C4B Yb1 1_555 1_555
+C5B Yb1 1_555 1_555
+C6B C1B 1_555 1_555
+C7B C2B 1_555 1_555
+C8B C3B 1_555 1_555
+C9B C4B 1_555 1_555
+C10B C5B 1_555 1_555
+C1 C2 1_555 1_555
+C1 C5 1_555 1_555
+C2 C3 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C1B C2B 1_555 1_555
+C1B C5B 1_555 1_555
+C2B C3B 1_555 1_555
+C3B C4B 1_555 1_555
+C4B C5B 1_555 1_555
+
+#END

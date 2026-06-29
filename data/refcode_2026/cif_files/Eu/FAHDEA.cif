@@ -1,0 +1,95 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_FAHDEA
+_chemical_formula_moiety         '(Eu1 O8 S2 1-)n,K1 1+'
+_chemical_name_systematic        'catena-[potassium bis(\m-sulfato)-europium]'
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   5.3589(3)
+_cell_length_b                   6.8831(6)
+_cell_length_c                   8.9525(11)
+_cell_angle_alpha                97.419(9)
+_cell_angle_beta                 92.338(7)
+_cell_angle_gamma                91.025(6)
+_cell_volume                     327.094
+_exptl_crystal_colour            white
+_exptl_crystal_description       block
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Eu1 Eu 0.74457(9) 0.19948(7) 0.77828(6)
+K1 K 0.7750(5) 0.3232(4) 0.3113(3)
+O1 O 1.4848(14) 0.3132(11) 0.5776(9)
+O2 O 1.3049(14) 0.0636(11) 0.6947(9)
+O3 O 1.0379(13) 0.3044(11) 0.6018(9)
+O4 O 0.7960(15) -0.0932(12) 0.8785(10)
+O5 O 1.2260(16) 0.0695(12) 0.4264(10)
+O6 O 0.7299(15) -0.4393(11) 0.8173(9)
+O7 O 0.9140(15) -0.3058(12) 1.0606(10)
+O8 O 0.4782(14) -0.2641(13) 0.9972(10)
+S1 S 0.7311(5) -0.2756(4) 0.9400(3)
+S2 S 1.2623(5) 0.1836(4) 0.5721(3)
+Eu1_2 Eu 0.74457(9) -0.80052(7) 0.77828(6)
+Eu1_3 Eu 1.74457(9) 0.19948(7) 0.77828(6)
+Eu Eu 0.25543(9) -0.19948(7) 1.22172(6)
+Eu_2 Eu 1.25543(9) -0.19948(7) 0.22172(6)
+Eu_3 Eu 1.25543(9) -0.19948(7) 1.22172(6)
+O1_2 O 0.4848(14) 0.3132(11) 0.5776(9)
+O2_2 O 0.3049(14) 0.0636(11) 0.6947(9)
+O5_2 O 0.7740(16) -0.0695(12) 0.5736(10)
+O6_2 O 0.7299(15) 0.5607(11) 0.8173(9)
+O7_2 O 1.0860(15) 0.3058(12) 0.9394(10)
+O8_2 O 0.5218(14) 0.2641(13) 1.0028(10)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Eu1 O3 1_555 1_555
+Eu1 O4 1_555 1_555
+Eu1 O1_2 1_555 1_555
+Eu1 O2_2 1_555 1_555
+Eu1 O5_2 1_555 1_555
+Eu1 O6_2 1_555 1_555
+Eu1 O7_2 1_555 1_555
+Eu1 O8_2 1_555 1_555
+O1 S2 1_555 1_555
+O1 Eu1_3 1_555 1_555
+O2 S2 1_555 1_555
+O2 Eu1_3 1_555 1_555
+O3 S2 1_555 1_555
+O4 S1 1_555 1_555
+O5 S2 1_555 1_555
+O5 Eu_2 1_555 1_555
+O6 S1 1_555 1_555
+O6 Eu1_2 1_555 1_555
+O7 S1 1_555 1_555
+O7 Eu_3 1_555 1_555
+O8 S1 1_555 1_555
+O8 Eu 1_555 1_555
+
+#END

@@ -1,0 +1,114 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_BAWLIU
+_chemical_formula_moiety         'C20 H30 Al1 Cl4 Yb1'
+_chemical_name_systematic        
+Dichloro-bis(\h^5^-pentamethyl-cyclopentadienyl)-ytterbium-bis(\m~2~-chloro)-aluminium
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/n'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2yn'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2-z
+3 -x,-y,-z
+4 1/2+x,1/2-y,1/2+z
+_cell_length_a                   18.184(3)
+_cell_length_b                   12.923(2)
+_cell_length_c                   10.364(2)
+_cell_angle_alpha                90
+_cell_angle_beta                 103.86(1)
+_cell_angle_gamma                90
+_cell_volume                     2364.54
+_exptl_crystal_colour            blue
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Yb1 Yb 0.57646 0.23164 0.35247
+Cl1 Cl 0.48268 0.37919 0.42060
+Cl2 Cl 0.48866 0.13129 0.49580
+Cl3 Cl 0.44804 0.30817 0.73130
+Cl4 Cl 0.31157 0.25491 0.44190
+Al1 Al 0.42761 0.27060 0.52930
+C1 C 0.52700 0.10670 0.15960
+C2 C 0.58650 0.16160 0.12500
+C3 C 0.56360 0.26670 0.10240
+C4 C 0.48960 0.27550 0.12080
+C5 C 0.46640 0.17700 0.15660
+C6 C 0.52640 -0.00900 0.18610
+C7 C 0.65380 0.10970 0.08680
+C8 C 0.60530 0.35160 0.04730
+C9 C 0.44030 0.37210 0.09070
+C10 C 0.38720 0.14850 0.16940
+C11 C 0.67980 0.18050 0.56410
+C12 C 0.71320 0.16830 0.45430
+C13 C 0.72000 0.26800 0.40030
+C14 C 0.68880 0.34150 0.47420
+C15 C 0.66510 0.28710 0.57740
+C16 C 0.67090 0.09430 0.65760
+C17 C 0.74620 0.06790 0.41560
+C18 C 0.76730 0.29740 0.30300
+C19 C 0.68710 0.45800 0.45690
+C20 C 0.63920 0.33660 0.69030
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Yb1 Cl1 1_555 1_555
+Cl1 Al1 1_555 1_555
+Cl2 Yb1 1_555 1_555
+Cl3 Al1 1_555 1_555
+Cl4 Al1 1_555 1_555
+Al1 Cl2 1_555 1_555
+C1 Yb1 1_555 1_555
+C2 Yb1 1_555 1_555
+C3 Yb1 1_555 1_555
+C4 Yb1 1_555 1_555
+C5 Yb1 1_555 1_555
+C6 C1 1_555 1_555
+C7 C2 1_555 1_555
+C8 C3 1_555 1_555
+C9 C4 1_555 1_555
+C10 C5 1_555 1_555
+C11 Yb1 1_555 1_555
+C12 Yb1 1_555 1_555
+C13 Yb1 1_555 1_555
+C14 Yb1 1_555 1_555
+C15 Yb1 1_555 1_555
+C16 C11 1_555 1_555
+C17 C12 1_555 1_555
+C18 C13 1_555 1_555
+C19 C14 1_555 1_555
+C20 C15 1_555 1_555
+C1 C2 1_555 1_555
+C1 C5 1_555 1_555
+C2 C3 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C11 C12 1_555 1_555
+C11 C15 1_555 1_555
+C12 C13 1_555 1_555
+C13 C14 1_555 1_555
+C14 C15 1_555 1_555
+
+#END

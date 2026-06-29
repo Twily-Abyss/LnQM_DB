@@ -1,0 +1,160 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_BAMMAD
+_chemical_formula_moiety         'C30 H58 Cl2 Li1 Nd1 O2 Si4'
+_chemical_name_systematic        
+bis(\m~2~-Chloro)-bis(tetrahydrofuran)-lithium-bis(\h^5^-bis(trimethylsilyl)-cyclopentadienyl)-neodymium
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P b c a'
+_symmetry_Int_Tables_number      61
+_space_group_name_Hall           '-P 2ac 2ab'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,z
+3 x,1/2-y,1/2+z
+4 1/2-x,-y,1/2+z
+5 -x,-y,-z
+6 1/2+x,1/2-y,-z
+7 -x,1/2+y,1/2-z
+8 1/2+x,y,1/2-z
+_cell_length_a                   13.008(6)
+_cell_length_b                   20.280(7)
+_cell_length_c                   31.964(9)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     8432.17
+_exptl_crystal_colour            'blue green pink'
+_cell_formula_units_Z            8
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Nd1 Nd 0.53937 0.13830 0.39465
+Cl1 Cl 0.44510 0.09980 0.32170
+Cl2 Cl 0.69210 0.17480 0.34030
+C1 C 0.38810 0.23400 0.39410
+C2 C 0.48000 0.27020 0.39700
+C3 C 0.52000 0.25480 0.43770
+C4 C 0.45300 0.21250 0.45790
+C5 C 0.37000 0.19790 0.43090
+Si1 Si 0.52270 0.33730 0.36130
+C6 C 0.49400 0.31200 0.30570
+C7 C 0.66500 0.35660 0.36890
+C8 C 0.44700 0.41460 0.37570
+Si2 Si 0.24750 0.15430 0.44400
+C9 C 0.21400 0.09290 0.40130
+C10 C 0.14300 0.21970 0.44720
+C11 C 0.25600 0.11080 0.49700
+C12 C 0.66090 0.02850 0.40730
+C13 C 0.55870 0.00450 0.41310
+C14 C 0.52300 0.03660 0.45000
+C15 C 0.60100 0.07520 0.46630
+C16 C 0.68800 0.07300 0.43990
+Si3 Si 0.81710 0.10990 0.44940
+C17 C 0.81100 0.20250 0.44990
+C18 C 0.86700 0.08100 0.50160
+C19 C 0.90400 0.08200 0.40600
+Si4 Si 0.50240 -0.06830 0.38570
+C20 C 0.54700 -0.14430 0.41450
+C21 C 0.55100 -0.07340 0.32930
+C22 C 0.35600 -0.06570 0.38610
+O1 O 0.68580 0.04740 0.26490
+C23 C 0.78600 0.02900 0.27880
+C24 C 0.81600 -0.03100 0.25620
+C25 C 0.73400 -0.04600 0.22850
+C26 C 0.65900 0.00900 0.22640
+O2 O 0.58300 0.17360 0.23550
+C27 C 0.67000 0.21300 0.21980
+C28 C 0.61700 0.25500 0.18790
+C29 C 0.50800 0.23600 0.18310
+C30 C 0.48300 0.18100 0.21400
+Li1 Li 0.60600 0.11900 0.28510
+H1 H 0.34060 0.23320 0.36810
+H2 H 0.58860 0.27250 0.45000
+H3 H 0.46190 0.19450 0.48770
+H4 H 0.70900 0.01520 0.38310
+H5 H 0.45000 0.03170 0.46230
+H6 H 0.59670 0.10170 0.49370
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Nd1 Cl1 1_555 1_555
+Cl1 Li1 1_555 1_555
+Cl2 Nd1 1_555 1_555
+C1 Nd1 1_555 1_555
+C2 Nd1 1_555 1_555
+C3 Nd1 1_555 1_555
+C4 Nd1 1_555 1_555
+C5 Nd1 1_555 1_555
+Si1 C2 1_555 1_555
+C6 Si1 1_555 1_555
+C7 Si1 1_555 1_555
+C8 Si1 1_555 1_555
+Si2 C5 1_555 1_555
+C9 Si2 1_555 1_555
+C10 Si2 1_555 1_555
+C11 Si2 1_555 1_555
+C12 Nd1 1_555 1_555
+C13 Nd1 1_555 1_555
+C14 Nd1 1_555 1_555
+C15 Nd1 1_555 1_555
+C16 Nd1 1_555 1_555
+Si3 C16 1_555 1_555
+C17 Si3 1_555 1_555
+C18 Si3 1_555 1_555
+C19 Si3 1_555 1_555
+Si4 C13 1_555 1_555
+C20 Si4 1_555 1_555
+C21 Si4 1_555 1_555
+C22 Si4 1_555 1_555
+O1 C23 1_555 1_555
+C23 C24 1_555 1_555
+C24 C25 1_555 1_555
+C25 C26 1_555 1_555
+C26 O1 1_555 1_555
+O2 C27 1_555 1_555
+C27 C28 1_555 1_555
+C28 C29 1_555 1_555
+C29 C30 1_555 1_555
+C30 O2 1_555 1_555
+Li1 Cl2 1_555 1_555
+H1 C1 1_555 1_555
+H2 C3 1_555 1_555
+H3 C4 1_555 1_555
+H4 C12 1_555 1_555
+H5 C14 1_555 1_555
+H6 C15 1_555 1_555
+C1 C2 1_555 1_555
+C1 C5 1_555 1_555
+C2 C3 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C12 C13 1_555 1_555
+C12 C16 1_555 1_555
+C13 C14 1_555 1_555
+C14 C15 1_555 1_555
+C15 C16 1_555 1_555
+O1 Li1 1_555 1_555
+O2 Li1 1_555 1_555
+
+#END

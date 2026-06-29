@@ -1,0 +1,145 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_JANZIH
+_chemical_formula_moiety         'C19 H24 Ce1 O1'
+_chemical_name_systematic        
+tris(\h^5^-Cyclopentadienyl)-t-butoxy-cerium(iv)
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P n m a'
+_symmetry_Int_Tables_number      62
+_space_group_name_Hall           '-P 2ac 2n'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2+z
+3 x,1/2-y,z
+4 1/2-x,-y,1/2+z
+5 -x,-y,-z
+6 1/2+x,1/2-y,1/2-z
+7 -x,1/2+y,-z
+8 1/2+x,y,1/2-z
+_cell_length_a                   14.8351(17)
+_cell_length_b                   13.3467(14)
+_cell_length_c                   8.9677(9)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     1775.6
+_exptl_crystal_colour            black
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Ce1 Ce 0.77869(3) 0.7500 0.15547(5)
+O1 O 0.8852(4) 0.7500 0.0107(7)
+C1 C 0.7741(8) 0.8702(7) 0.4099(10)
+C2 C 0.7258(8) 0.9193(8) 0.3072(13)
+C3 C 0.7850(15) 0.9533(7) 0.1969(11)
+C4 C 0.8712(10) 0.9190(10) 0.2514(18)
+C5 C 0.8585(8) 0.8689(9) 0.3735(13)
+C6 C 0.9561(8) 0.7500 -0.0991(13)
+C7 C 0.9445(20) 0.6540(21) -0.2015(32)
+C10 C 1.0472(29) 0.7500 -0.0292(49)
+C12 C 0.6864(7) 0.7010(8) -0.1001(11)
+C13 C 0.6324(8) 0.6687(9) 0.0093(14)
+C14 C 0.5991(10) 0.7500 0.0816(18)
+H1 H 0.7521 0.8487 0.5054
+H2 H 0.6644 0.9406 0.3197
+H3 H 0.7721 1.0035 0.1231
+H4 H 0.9277 0.9417 0.2114
+H5 H 0.9071 0.8473 0.4363
+H6 H 0.7095 0.6595 -0.1788
+H7 H 0.6109 0.6014 0.0217
+H8 H 0.5499 0.7500 0.1513
+C1B C 0.7741(8) 0.6298(7) 0.4099(10)
+C2B C 0.7258(8) 0.5807(8) 0.3072(13)
+C3B C 0.7850(15) 0.5467(7) 0.1969(11)
+C4B C 0.8712(10) 0.5810(10) 0.2514(18)
+C5B C 0.8585(8) 0.6311(9) 0.3735(13)
+C12B C 0.6864(7) 0.7990(8) -0.1001(11)
+C13B C 0.6324(8) 0.8313(9) 0.0093(14)
+C7B C 0.9445(20) 0.8460(21) -0.2015(32)
+H1B H 0.7521 0.6513 0.5054
+H2B H 0.6644 0.5594 0.3197
+H3B H 0.7721 0.4965 0.1231
+H4B H 0.9277 0.5583 0.2114
+H5B H 0.9071 0.6527 0.4363
+H6B H 0.7095 0.8405 -0.1788
+H7B H 0.6109 0.8986 0.0217
+C8? C 0.9810(22) 0.6386(24) -0.1352(34)
+C9? C 0.9205(20) 0.6971(21) -0.2390(34)
+C11? C 1.0378(16) 0.6932(18) -0.0350(29)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Ce1 O1 1_555 1_555
+O1 C6 1_555 1_555
+C1 Ce1 1_555 1_555
+C2 Ce1 1_555 1_555
+C3 Ce1 1_555 1_555
+C4 Ce1 1_555 1_555
+C5 Ce1 1_555 1_555
+C6 C7 1_555 1_555
+C10 C6 1_555 1_555
+C12 Ce1 1_555 1_555
+C13 Ce1 1_555 1_555
+C14 Ce1 1_555 1_555
+H1 C1 1_555 1_555
+H2 C2 1_555 1_555
+H3 C3 1_555 1_555
+H4 C4 1_555 1_555
+H5 C5 1_555 1_555
+H6 C12 1_555 1_555
+H7 C13 1_555 1_555
+H8 C14 1_555 1_555
+C1B Ce1 1_555 1_555
+C2B Ce1 1_555 1_555
+C3B Ce1 1_555 1_555
+C4B Ce1 1_555 1_555
+C5B Ce1 1_555 1_555
+C12B Ce1 1_555 1_555
+C13B Ce1 1_555 1_555
+C7B C6 1_555 1_555
+H1B C1B 1_555 1_555
+H2B C2B 1_555 1_555
+H3B C3B 1_555 1_555
+H4B C4B 1_555 1_555
+H5B C5B 1_555 1_555
+H6B C12B 1_555 1_555
+H7B C13B 1_555 1_555
+C1 C2 1_555 1_555
+C1 C5 1_555 1_555
+C2 C3 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C12 C12B 1_555 1_555
+C12 C13 1_555 1_555
+C13 C14 1_555 1_555
+C14 C13B 1_555 1_555
+C1B C2B 1_555 1_555
+C1B C5B 1_555 1_555
+C2B C3B 1_555 1_555
+C3B C4B 1_555 1_555
+C4B C5B 1_555 1_555
+C12B C13B 1_555 1_555
+
+#END

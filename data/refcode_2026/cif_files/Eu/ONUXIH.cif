@@ -1,0 +1,138 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_ONUXIH
+_chemical_formula_moiety         '(C10 H15 Eu1 O10 2-)n,2(H4 N1 1+),H2 O1'
+_chemical_name_systematic        
+'catena-[bis(ammonium) (\m-acetato)-tetrakis(acetato)-europium monohydrate unknown solvate]'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/n'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2yn'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2-z
+3 -x,-y,-z
+4 1/2+x,1/2-y,1/2+z
+_cell_length_a                   6.7137(4)
+_cell_length_b                   14.8928(8)
+_cell_length_c                   20.2772(12)
+_cell_angle_alpha                90
+_cell_angle_beta                 97.157(3)
+_cell_angle_gamma                90
+_cell_volume                     2011.64
+_exptl_crystal_colour            achromatic
+_exptl_crystal_description       'rectangular blocks'
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Eu01 Eu 0.52948(5) 0.59395(2) 0.78336(2)
+O002 O -0.1352(8) 0.6445(4) 0.7993(3)
+O004 O 0.7301(8) 0.4757(4) 0.8503(3)
+O006 O 0.4035(8) 0.4647(4) 0.8480(3)
+O007 O 0.4947(8) 0.6806(4) 0.6874(3)
+O008 O 0.1803(8) 0.6147(4) 0.7870(3)
+O00A O 0.4935(8) 0.7517(3) 0.8268(3)
+O00B O 0.3704(9) 0.4826(4) 0.7010(3)
+O00C O 0.5280(8) 0.6450(3) 0.9025(3)
+O00E O 0.6973(9) 0.4945(4) 0.7068(3)
+C00F C 0.5770(10) 0.4401(5) 0.8715(4)
+C00G C 0.5351(13) 0.4587(6) 0.6814(4)
+C00H C 0.5350(15) 0.3905(7) 0.6265(5)
+H00A H 0.472470 0.336213 0.638984
+H00B H 0.670737 0.378088 0.619076
+H00C H 0.461805 0.413887 0.586483
+C00I C 0.5037(11) 0.7277(5) 0.8870(4)
+C00J C 0.4653(11) 0.7091(5) 0.6288(4)
+C00K C 0.0199(11) 0.6586(5) 0.7717(4)
+C00L C 0.6045(12) 0.3693(5) 0.9245(4)
+H00D H 0.732203 0.340499 0.923828
+H00E H 0.499376 0.325486 0.916511
+H00F H 0.599652 0.396540 0.967215
+C00M C 0.4882(14) 0.7960(6) 0.9403(4)
+H00G H 0.482964 0.855048 0.921113
+H00H H 0.603199 0.791421 0.973330
+H00I H 0.368444 0.785396 0.960489
+C00O C 0.0265(17) 0.7391(8) 0.7227(7)
+H00J H -0.107874 0.758325 0.707495
+H00K H 0.091471 0.720584 0.685384
+H00L H 0.099969 0.787890 0.745112
+C00P C 0.503(2) 0.6488(8) 0.5736(5)
+H00M H 0.623360 0.615243 0.586064
+H00N H 0.516684 0.683960 0.534740
+H00O H 0.391582 0.608228 0.564138
+O009 O 0.4095(9) 0.7889(4) 0.6154(3)
+Eu01_2 Eu -0.47052(5) 0.59395(2) 0.78336(2)
+O002_2 O 0.8648(8) 0.6445(4) 0.7993(3)
+N3 N 1.0931(10) 0.5427(5) 0.9158(3)
+O1 O 0.3458(8) 0.8835(4) 0.5025(3)
+H1A H 0.368200 0.851589 0.537419
+H1B H 0.258380 0.854166 0.477329
+N1 N 0.4544(9) 0.8912(4) 0.7327(3)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Eu01 O004 1_555 1_555
+Eu01 O006 1_555 1_555
+Eu01 O007 1_555 1_555
+Eu01 O008 1_555 1_555
+Eu01 O00A 1_555 1_555
+Eu01 O00B 1_555 1_555
+Eu01 O00C 1_555 1_555
+Eu01 O00E 1_555 1_555
+Eu01 O002_2 1_555 1_555
+O002 C00K 1_555 1_555
+O002 Eu01_2 1_555 1_555
+O004 C00F 1_555 1_555
+O006 C00F 1_555 1_555
+O007 C00J 1_555 1_555
+O008 C00K 1_555 1_555
+O00A C00I 1_555 1_555
+O00B C00G 1_555 1_555
+O00C C00I 1_555 1_555
+O00E C00G 1_555 1_555
+C00F C00L 1_555 1_555
+C00G C00H 1_555 1_555
+C00H H00A 1_555 1_555
+C00H H00B 1_555 1_555
+C00H H00C 1_555 1_555
+C00I C00M 1_555 1_555
+C00J C00P 1_555 1_555
+C00J O009 1_555 1_555
+C00K C00O 1_555 1_555
+C00L H00D 1_555 1_555
+C00L H00E 1_555 1_555
+C00L H00F 1_555 1_555
+C00M H00G 1_555 1_555
+C00M H00H 1_555 1_555
+C00M H00I 1_555 1_555
+C00O H00J 1_555 1_555
+C00O H00K 1_555 1_555
+C00O H00L 1_555 1_555
+C00P H00M 1_555 1_555
+C00P H00N 1_555 1_555
+C00P H00O 1_555 1_555
+O1 H1A 1_555 1_555
+O1 H1B 1_555 1_555
+
+#END

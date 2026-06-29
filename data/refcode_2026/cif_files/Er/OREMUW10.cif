@@ -1,0 +1,121 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_OREMUW10
+_chemical_formula_moiety         '(C4 H2 Er1 O8 1-)n,C2 H8 N1 1+'
+_chemical_name_systematic        
+'catena-(dimethylammonium bis(\m-formato)-(\m-oxalato)-erbium(iii))'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 2/n'
+_symmetry_Int_Tables_number      13
+_space_group_name_Hall           '-P 2yac'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,y,1/2-z
+3 -x,-y,-z
+4 1/2+x,-y,1/2+z
+_cell_length_a                   9.1326(5)
+_cell_length_b                   8.974(4)
+_cell_length_c                   13.1405(6)
+_cell_angle_alpha                90
+_cell_angle_beta                 96.410(4)
+_cell_angle_gamma                90
+_cell_volume                     1070.21
+_exptl_crystal_colour            pink
+_exptl_crystal_description       block
+_cell_formula_units_Z            4
+_exptl_crystal_recrystallization_method 'crash cooling'
+_exptl_crystal_preparation       'solvothermal synthesis,Magnetic properties'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Er1 Er 0.2500 0.2842(2) 0.7500
+O4 O 0.3453(12) 0.487(3) 0.6608(7)
+O3 O 0.4671(13) 0.373(4) 0.8402(9)
+O1 O 0.0741(18) 0.088(5) 0.7330(9)
+O7 O 0.2585(18) 0.195(3) 0.5858(7)
+O4_2 O 0.1547(12) 0.487(3) 0.8392(7)
+O3_2 O 0.0329(13) 0.373(4) 0.6598(9)
+O1_2 O 0.4259(18) 0.088(5) 0.7670(9)
+O7_2 O 0.2415(18) 0.195(3) 0.9142(7)
+C4 C 0.4629(16) 0.552(4) 0.7002(11)
+C3 C 0.5342(16) 0.489(3) 0.7996(10)
+C1 C 0.026(2) -0.014(6) 0.7665(13)
+C2 C 0.2680(14) 0.249(3) 0.5026(7)
+O6 O 0.5287(14) 0.666(4) 0.6614(8)
+O5 O 0.6515(13) 0.541(4) 0.8377(8)
+H1 H 0.0869 -0.0678 0.8144
+O8 O -0.0898(15) -0.056(4) 0.7473(9)
+H2 H 0.2847 0.3507 0.5001
+O2 O 0.2576(17) 0.180(3) 0.4201(7)
+Er2 Er 0.7500 0.74225(17) 0.7500
+Er2_2 Er -0.2500 -0.25775(17) 0.7500
+Er2_3 Er 0.2500 0.25775(17) 0.2500
+C6 C 0.329(2) -0.224(5) 0.441(2)
+H6A H 0.3993 -0.1550 0.4186
+H6B H 0.3203 -0.3086 0.3966
+H6C H 0.3618 -0.2554 0.5098
+N1 N 0.185(2) -0.150(6) 0.4394(12)
+H1A H 0.1931 -0.0429 0.4306
+H1B H 0.1142 -0.1899 0.3860
+C5 C 0.147(3) -0.188(5) 0.5407(16)
+H5A H 0.1438 -0.2941 0.5476
+H5B H 0.0528 -0.1462 0.5499
+H5C H 0.2204 -0.1478 0.5916
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Er1 O4 1_555 1_555
+Er1 O3 1_555 1_555
+Er1 O1 1_555 1_555
+Er1 O7 1_555 1_555
+Er1 O4_2 1_555 1_555
+Er1 O3_2 1_555 1_555
+Er1 O1_2 1_555 1_555
+Er1 O7_2 1_555 1_555
+Er2 O6 1_555 1_555
+Er2 O5 1_555 1_555
+O4 C4 1_555 1_555
+O3 C3 1_555 1_555
+O6 C4 1_555 1_555
+C3 C4 1_555 1_555
+C3 O5 1_555 1_555
+O1 C1 1_555 1_555
+C2 H2 1_555 1_555
+C2 O2 1_555 1_555
+C2 O7 1_555 1_555
+O2 Er2_3 1_555 1_555
+C1 H1 1_555 1_555
+C1 O8 1_555 1_555
+O8 Er2_2 1_555 1_555
+C6 H6A 1_555 1_555
+C6 H6B 1_555 1_555
+C6 H6C 1_555 1_555
+C6 N1 1_555 1_555
+N1 H1A 1_555 1_555
+N1 H1B 1_555 1_555
+N1 C5 1_555 1_555
+C5 H5A 1_555 1_555
+C5 H5B 1_555 1_555
+C5 H5C 1_555 1_555
+
+#END

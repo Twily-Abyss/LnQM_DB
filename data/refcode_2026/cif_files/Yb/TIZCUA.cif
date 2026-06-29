@@ -1,0 +1,113 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_TIZCUA
+_chemical_formula_moiety         'C20 H48 Li1 N4 Yb1'
+_chemical_name_systematic        
+bis(\m~2~-1-Dimethylaminopropane-C,C',N)-bis(1-dimethylaminopropane-C,N)-lithium-ytterbium
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'C 2/c'
+_symmetry_Int_Tables_number      15
+_space_group_name_Hall           '-C 2yc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,y,1/2-z
+3 1/2+x,1/2+y,z
+4 1/2-x,1/2+y,1/2-z
+5 -x,-y,-z
+6 x,-y,1/2+z
+7 1/2-x,1/2-y,-z
+8 1/2+x,1/2-y,1/2+z
+_cell_length_a                   27.854(8)
+_cell_length_b                   9.183(3)
+_cell_length_c                   20.125(8)
+_cell_angle_alpha                90
+_cell_angle_beta                 96.40
+_cell_angle_gamma                90
+_cell_volume                     5115.56
+_exptl_crystal_colour            'wine red'
+_chemical_melting_point          '92 deg.C'
+_cell_formula_units_Z            8
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Yb1 Yb 0.14362(2) 0.17554(4) 0.57890(2)
+Li1 Li 0.0950(5) 0.0760(22) 0.4482(7)
+C1 C 0.1803(4) 0.4067(11) 0.5626(5)
+C2 C 0.1716(4) 0.5331(13) 0.6101(6)
+C3 C 0.1213(5) 0.5278(13) 0.6296(6)
+N1 N 0.1115(3) 0.3806(11) 0.6628(4)
+C4 C 0.1383(4) 0.3604(14) 0.7275(6)
+C5 C 0.0587(4) 0.3799(18) 0.6728(6)
+C6 C 0.1259(4) -0.0024(12) 0.6620(5)
+C7 C 0.1686(4) -0.0634(12) 0.7055(6)
+C8 C 0.2145(6) -0.0618(25) 0.6721(13)
+N2 N 0.2264(3) 0.0693(9) 0.6410(4)
+C9 C 0.2482(7) 0.1695(16) 0.6893(10)
+C10 C 0.2620(6) 0.0228(24) 0.5985(8)
+C11 C 0.0579(3) 0.1796(12) 0.5245(5)
+C12 C 0.0378(4) 0.3195(12) 0.4862(6)
+C13 C 0.0597(5) 0.3473(12) 0.4202(6)
+N3 N 0.0582(3) 0.2154(9) 0.3775(4)
+C14 C 0.0811(6) 0.2457(19) 0.3176(6)
+C15 C 0.0078(5) 0.1724(14) 0.3545(7)
+C16 C 0.1736(3) 0.0796(11) 0.4742(5)
+C17 C 0.1876(4) -0.0767(14) 0.4536(7)
+C18 C 0.1489(4) -0.1439(13) 0.3992(6)
+N4 N 0.1004(3) -0.1405(9) 0.4198(4)
+C19 C 0.0955(7) -0.2304(16) 0.4782(8)
+C20 C 0.0663(5) -0.1985(14) 0.3655(7)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Yb1 C1 1_555 1_555
+Li1 C11 1_555 1_555
+C1 C2 1_555 1_555
+C2 C3 1_555 1_555
+C3 N1 1_555 1_555
+N1 Yb1 1_555 1_555
+C4 N1 1_555 1_555
+C5 N1 1_555 1_555
+C6 Yb1 1_555 1_555
+C7 C6 1_555 1_555
+C8 C7 1_555 1_555
+N2 Yb1 1_555 1_555
+C9 N2 1_555 1_555
+C10 N2 1_555 1_555
+C11 Yb1 1_555 1_555
+C12 C11 1_555 1_555
+C13 C12 1_555 1_555
+N3 Li1 1_555 1_555
+C14 N3 1_555 1_555
+C15 N3 1_555 1_555
+C16 Yb1 1_555 1_555
+C17 C16 1_555 1_555
+C18 C17 1_555 1_555
+N4 Li1 1_555 1_555
+C19 N4 1_555 1_555
+C20 N4 1_555 1_555
+Li1 C16 1_555 1_555
+C8 N2 1_555 1_555
+C13 N3 1_555 1_555
+C18 N4 1_555 1_555
+
+#END

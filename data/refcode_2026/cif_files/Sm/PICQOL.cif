@@ -1,0 +1,137 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_PICQOL
+_chemical_formula_moiety         '(C6 H6 Ag3 N6 O3 Sm1)n'
+_chemical_name_systematic        
+catena-(hexakis(\m-cyano)-triaqua-samarium-tri-silver)
+_symmetry_cell_setting           hexagonal
+_symmetry_space_group_name_H-M   'P 63/m c m'
+_symmetry_Int_Tables_number      193
+_space_group_name_Hall           '-P 6c 2'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 x-y,x,1/2+z
+3 -y,x-y,z
+4 -x,-y,1/2+z
+5 -x+y,-x,z
+6 y,-x+y,1/2+z
+7 -x+y,y,1/2+z
+8 y,x,z
+9 x,x-y,1/2+z
+10 x-y,-y,z
+11 -y,-x,1/2+z
+12 -x,-x+y,z
+13 -x,-y,-z
+14 -x+y,-x,1/2-z
+15 y,-x+y,-z
+16 x,y,1/2-z
+17 x-y,x,-z
+18 -y,x-y,1/2-z
+19 x-y,-y,1/2-z
+20 -y,-x,-z
+21 -x,-x+y,1/2-z
+22 -x+y,y,-z
+23 y,x,1/2-z
+24 x,x-y,-z
+_cell_length_a                   6.6484(5)
+_cell_length_b                   6.6484(5)
+_cell_length_c                   18.6378(7)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                120
+_cell_volume                     713.443
+_exptl_crystal_colour            'light green'
+_exptl_crystal_description       plate
+_cell_formula_units_Z            2
+_exptl_crystal_recrystallization_method 'Crystalized from water solution'
+_exptl_crystal_preparation       'Magnetic properties,Luminescent'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Sm1 Sm 0 0 0.75
+Ag1 Ag 0.5 0.5 0.5
+O1 O -0.3711(19) -0.3711(19) 0.75
+H1A H -0.451698 -0.4517 0.78691
+N1 N 0.2622(12) 0.2622(12) 0.6500(4)
+C1 C 0.3460(16) 0.3460(16) 0.5958(5)
+H2 H -0.451698 -0.4517 0.71309
+Ag2 Ag -0.5 0.0 0.5
+O2 O 0.3711(19) 0.0000(27) 0.75
+H3 H 0.4517 0.000002 0.78691
+N2 N -0.2622(12) 0.0000(17) 0.6500(4)
+C2 C -0.3460(16) 0.0000(23) 0.5958(5)
+H4 H 0.4517 0.000002 0.71309
+Ag3 Ag 0.0 -0.5 0.5
+O3 O 0.0000(27) 0.3711(19) 0.75
+H5 H -0.000002 0.451698 0.78691
+N3 N 0.0000(17) -0.2622(12) 0.6500(4)
+C3 C 0.0000(23) -0.3460(16) 0.5958(5)
+H6 H -0.000002 0.451698 0.71309
+N4 N 0.0000(17) -0.2622(12) 0.8500(4)
+C4 C 0.0000(23) -0.3460(16) 0.9042(5)
+N5 N 0.2622(12) 0.2622(12) 0.8500(4)
+C5 C 0.3460(16) 0.3460(16) 0.9042(5)
+N6 N -0.2622(12) 0.0000(17) 0.8500(4)
+C6 C -0.3460(16) 0.0000(23) 0.9042(5)
+Ag1_2 Ag 0.0 -0.5 1.0
+Ag1_3 Ag 0.5 0.5 1.0
+Ag1_4 Ag -0.5 0.0 1.0
+C1_2 C 0.6540(16) 0.6540(16) 0.4042(5)
+C1_3 C -0.6540(16) 0.0000(23) 0.4042(5)
+C1_4 C 0.0000(23) -0.6540(16) 0.4042(5)
+H1B? H -0.451698 -0.4517 0.78691
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Sm1 O1 1_555 1_555
+Sm1 N1 1_555 1_555
+Sm1 O2 1_555 1_555
+Sm1 N2 1_555 1_555
+Sm1 O3 1_555 1_555
+Sm1 N3 1_555 1_555
+Sm1 N4 1_555 1_555
+Sm1 N5 1_555 1_555
+Sm1 N6 1_555 1_555
+Ag1 C1 1_555 1_555
+Ag1 C1_2 1_555 1_555
+O1 H1A 1_555 1_555
+O1 H2 1_555 1_555
+N1 C1 1_555 1_555
+Ag2 C2 1_555 1_555
+Ag2 C1_3 1_555 1_555
+O2 H3 1_555 1_555
+O2 H4 1_555 1_555
+N2 C2 1_555 1_555
+Ag3 C3 1_555 1_555
+Ag3 C1_4 1_555 1_555
+O3 H5 1_555 1_555
+O3 H6 1_555 1_555
+N3 C3 1_555 1_555
+N4 C4 1_555 1_555
+C4 Ag1_2 1_555 1_555
+N5 C5 1_555 1_555
+C5 Ag1_3 1_555 1_555
+N6 C6 1_555 1_555
+C6 Ag1_4 1_555 1_555
+
+#END

@@ -1,0 +1,155 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_GAKMUC
+_chemical_formula_moiety         '(C8 H26 As1 N6 Nd1 Se4)n'
+_chemical_name_systematic        
+catena-[(\m~2~-Arsenotetraselenoato-Se,Se':Se'')-(N,N'-bis(2-aminoethyl)ethane-1,2-diamine-N,N',N'',N''')-(ethane-1,2-diamine-N,N')-neodymium(iii)]
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P 21 21 21'
+_symmetry_Int_Tables_number      19
+_space_group_name_Hall           'P 2ac 2ab'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2+x,1/2-y,-z
+3 -x,1/2+y,1/2-z
+4 1/2-x,-y,1/2+z
+_cell_length_a                   8.746(2)
+_cell_length_b                   11.277(3)
+_cell_length_c                   19.717(6)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     1944.66
+_exptl_crystal_colour            yellow
+_exptl_crystal_description       needle
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+As1 As 0.77584(18) 0.49908(14) 0.90777(12)
+Se1 Se 0.57357(17) 0.36651(14) 0.90816(13)
+Se2 Se 0.9280(2) 0.4630(2) 0.81396(10)
+Se3 Se 0.9322(2) 0.4629(2) 1.00056(10)
+Se4 Se 0.6896(2) 0.69145(14) 0.90769(13)
+Nd1 Nd 0.22176(10) 0.46583(7) 0.90771(6)
+N1 N 0.2816(16) 0.3602(12) 1.0208(8)
+H1 H 0.2044 0.3085 1.0298
+H2 H 0.3686 0.3169 1.0153
+N2 N 0.3661(16) 0.5969(13) 0.9962(9)
+H3 H 0.4446 0.6339 0.9745
+H4 H 0.3008 0.6542 1.0108
+N3 N 0.1509(19) 0.2391(13) 0.8994(9)
+H5 H 0.1815 0.2035 0.9385
+H6 H 0.0472 0.2333 0.8975
+N4 N 0.296(2) 0.3573(13) 0.7961(7)
+H7 H 0.3951 0.3326 0.8041
+N5 N 0.3598(19) 0.6026(14) 0.8158(9)
+H8 H 0.4477 0.6292 0.8365
+N6 N 0.1269(18) 0.6884(12) 0.9060(10)
+H9 H 0.0289 0.6898 0.8904
+H10 H 0.1258 0.7161 0.9493
+C1 C 0.303(3) 0.4424(18) 1.0833(15)
+H11 H 0.3385 0.3976 1.1228
+H12 H 0.2072 0.4830 1.0949
+C2 C 0.430(2) 0.5348(17) 1.0578(12)
+H13 H 0.4534 0.5925 1.0935
+H14 H 0.5249 0.4929 1.0460
+C3 C 0.213(2) 0.1708(16) 0.8428(10)
+H15 H 0.1513 0.0996 0.8357
+H16 H 0.3178 0.1457 0.8537
+C4 C 0.215(2) 0.2450(15) 0.7784(11)
+H17 H 0.2682 0.2030 0.7419
+H18 H 0.1100 0.2619 0.7635
+C5 C 0.312(2) 0.4350(13) 0.7365(8)
+H19 H 0.2109 0.4634 0.7223
+H20 H 0.3568 0.3904 0.6987
+C6 C 0.412(2) 0.5381(15) 0.7539(10)
+H21 H 0.5166 0.5097 0.7611
+H22 H 0.4136 0.5933 0.7156
+C7 C 0.273(3) 0.7075(16) 0.8004(10)
+H23 H 0.1849 0.6860 0.7724
+H24 H 0.3372 0.7623 0.7742
+C8 C 0.218(3) 0.7692(16) 0.8646(10)
+H25 H 0.3064 0.7968 0.8909
+H26 H 0.1564 0.8385 0.8524
+Se2_2 Se -0.0720(2) 0.4630(2) 0.81396(10)
+Se3_2 Se -0.0678(2) 0.4629(2) 1.00056(10)
+Nd1_2 Nd 1.22176(10) 0.46583(7) 0.90771(6)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+As1 Se1 1_555 1_555
+Se1 Nd1 1_555 1_555
+Se2 As1 1_555 1_555
+Se3 As1 1_555 1_555
+Se4 As1 1_555 1_555
+Nd1 N1 1_555 1_555
+N1 H1 1_555 1_555
+H2 N1 1_555 1_555
+N2 Nd1 1_555 1_555
+H3 N2 1_555 1_555
+H4 N2 1_555 1_555
+N3 Nd1 1_555 1_555
+H5 N3 1_555 1_555
+H6 N3 1_555 1_555
+N4 Nd1 1_555 1_555
+H7 N4 1_555 1_555
+N5 Nd1 1_555 1_555
+H8 N5 1_555 1_555
+N6 Nd1 1_555 1_555
+H9 N6 1_555 1_555
+H10 N6 1_555 1_555
+C1 N1 1_555 1_555
+H11 C1 1_555 1_555
+H12 C1 1_555 1_555
+C2 N2 1_555 1_555
+H13 C2 1_555 1_555
+H14 C2 1_555 1_555
+C3 N3 1_555 1_555
+H15 C3 1_555 1_555
+H16 C3 1_555 1_555
+C4 N4 1_555 1_555
+H17 C4 1_555 1_555
+H18 C4 1_555 1_555
+C5 N4 1_555 1_555
+H19 C5 1_555 1_555
+H20 C5 1_555 1_555
+C6 N5 1_555 1_555
+H21 C6 1_555 1_555
+H22 C6 1_555 1_555
+C7 N5 1_555 1_555
+H23 C7 1_555 1_555
+H24 C7 1_555 1_555
+C8 N6 1_555 1_555
+H25 C8 1_555 1_555
+H26 C8 1_555 1_555
+Se2_2 Nd1 1_555 1_555
+Se3_2 Nd1 1_555 1_555
+Nd1_2 Se2 1_555 1_555
+Se3 Nd1_2 1_555 1_555
+C1 C2 1_555 1_555
+C3 C4 1_555 1_555
+C5 C6 1_555 1_555
+C7 C8 1_555 1_555
+
+#END

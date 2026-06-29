@@ -1,0 +1,124 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_HAFWIU
+_chemical_formula_moiety         'C24 H28 Br1 Lu1 N2'
+_chemical_name_systematic        
+bis(\h^5^-Cyclopentadienyl)-bis(benzylamino)-bromo-lutetium
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'C 2/c'
+_symmetry_Int_Tables_number      15
+_space_group_name_Hall           '-C 2yc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2+x,1/2+y,z
+3 -x,y,1/2-z
+4 1/2-x,1/2+y,1/2-z
+5 -x,-y,-z
+6 1/2-x,1/2-y,-z
+7 x,-y,1/2+z
+8 1/2+x,1/2-y,1/2+z
+_cell_length_a                   17.234(3)
+_cell_length_b                   14.934(2)
+_cell_length_c                   9.168(2)
+_cell_angle_alpha                90
+_cell_angle_beta                 108.31(2)
+_cell_angle_gamma                90
+_cell_volume                     2240.13
+_exptl_crystal_colour            colorless
+_chemical_melting_point          206-207deg.C
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Lu1 Lu 0.0000 0.1752 0.2500
+Br1 Br 0.0000 -0.0101(1) 0.2500
+N1 N 0.1072(5) 0.1237(5) 0.1378(10)
+C1 C 0.163(1) 0.182(1) 0.089(2)
+C2 C 0.234(1) 0.136(1) 0.063(1)
+C3 C 0.308(1) 0.143(1) 0.170(1)
+C4 C 0.376(1) 0.094(1) 0.139(3)
+C5 C 0.368(1) 0.047(1) 0.022(3)
+C6 C 0.296(2) 0.048(1) -0.084(3)
+C7 C 0.225(1) 0.089(1) -0.075(2)
+C8 C 0.040(1) 0.301(1) 0.457(2)
+C9 C 0.107(1) 0.292(1) 0.397(1)
+C10 C 0.142(1) 0.216(1) 0.445(2)
+C11 C 0.098(2) 0.174(1) 0.538(2)
+C12 C 0.043(1) 0.223(2) 0.542(2)
+N1B N -0.1072(5) 0.1237(5) 0.3622(10)
+C8B C -0.040(1) 0.301(1) 0.043(2)
+C9B C -0.107(1) 0.292(1) 0.103(1)
+C10B C -0.142(1) 0.216(1) 0.055(2)
+C11B C -0.098(2) 0.174(1) -0.038(2)
+C12B C -0.043(1) 0.223(2) -0.042(2)
+C1B C -0.163(1) 0.182(1) 0.411(2)
+C2B C -0.234(1) 0.136(1) 0.437(1)
+C3B C -0.308(1) 0.143(1) 0.330(1)
+C7B C -0.225(1) 0.089(1) 0.575(2)
+C4B C -0.376(1) 0.094(1) 0.361(3)
+C6B C -0.296(2) 0.048(1) 0.584(3)
+C5B C -0.368(1) 0.047(1) 0.478(3)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Lu1 Br1 1_555 1_555
+N1 Lu1 1_555 1_555
+C1 N1 1_555 1_555
+C2 C1 1_555 1_555
+C3 C2 1_555 1_555
+C4 C3 1_555 1_555
+C5 C4 1_555 1_555
+C6 C5 1_555 1_555
+C7 C2 1_555 1_555
+C8 Lu1 1_555 1_555
+C9 Lu1 1_555 1_555
+C10 Lu1 1_555 1_555
+C11 Lu1 1_555 1_555
+C12 Lu1 1_555 1_555
+N1B Lu1 1_555 1_555
+C8B Lu1 1_555 1_555
+C9B Lu1 1_555 1_555
+C10B Lu1 1_555 1_555
+C11B Lu1 1_555 1_555
+C12B Lu1 1_555 1_555
+C1B N1B 1_555 1_555
+C2B C1B 1_555 1_555
+C3B C2B 1_555 1_555
+C7B C2B 1_555 1_555
+C4B C3B 1_555 1_555
+C6B C7B 1_555 1_555
+C5B C4B 1_555 1_555
+C6 C7 1_555 1_555
+C8 C9 1_555 1_555
+C8 C12 1_555 1_555
+C9 C10 1_555 1_555
+C10 C11 1_555 1_555
+C11 C12 1_555 1_555
+C8B C9B 1_555 1_555
+C8B C12B 1_555 1_555
+C9B C10B 1_555 1_555
+C10B C11B 1_555 1_555
+C11B C12B 1_555 1_555
+C6B C5B 1_555 1_555
+
+#END

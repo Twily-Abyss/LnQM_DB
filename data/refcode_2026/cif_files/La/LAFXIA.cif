@@ -1,0 +1,138 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_LAFXIA
+_chemical_formula_moiety         '10(La1 3+),C4 B4 12-,C8 B5 18-'
+_chemical_name_systematic        
+'Deca-lanthanum 2,4,5,7-tetraboraocta-3,5-diene-1,7-diyne 4,5,7,9,10-pentabora-trideca-3,5,7,10-tetraene-1,12-diyne clathrate'
+_symmetry_cell_setting           tetragonal
+_symmetry_space_group_name_H-M   'P 41 21 2'
+_symmetry_Int_Tables_number      92
+_space_group_name_Hall           'P 4abw 2nw'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-y,1/2+x,1/4+z
+3 1/2+x,1/2-y,3/4-z
+4 -x,-y,1/2+z
+5 y,x,-z
+6 1/2+y,1/2-x,3/4+z
+7 1/2-x,1/2+y,1/4-z
+8 -y,-x,1/2-z
+_cell_length_a                   8.6447(4)
+_cell_length_b                   8.6447(4)
+_cell_length_c                   25.787(2)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     1927.08
+_exptl_crystal_colour            'shiny black'
+_exptl_crystal_description       platelet
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_thermal_displace_type
+La1 La 0.48098(5) 0.40301(5) 0.311831(16) 0.0107 Uani
+La2 La 0.67841(5) 0.00638(5) 0.332226(15) 0.0097 Uani
+La3 La 0.39936(5) 0.09912(5) 0.209290(14) 0.0095 Uani
+La4 La 0.19824(5) 0.08701(6) 0.69554(2) 0.0147 Uani
+La5 La 0.28645(5) 0.79797(5) 0.320053(15) 0.0097 Uani
+C1 C 0.3848(9) 0.1051(8) 0.3130(3) 0.0123 Uani
+C2 C 0.2942(8) 0.1872(8) 0.4178(3) 0.0120 Uani
+B2 B 0.2785(9) 0.2101(9) 0.4741(3) 0.0097 Uani
+B3 B 0.3538(10) 0.1361(10) 0.3673(4) 0.0157 Uani
+B2D B 0.2101(9) 0.2785(9) 0.5259(3) 0.0097 Uani
+C2D C 0.1872(8) 0.2942(8) 0.5822(3) 0.0120 Uani
+B3D B 0.1361(10) 0.3538(10) 0.6327(4) 0.0157 Uani
+C1D C 0.1051(8) 0.3848(9) 0.6870(3) 0.0123 Uani
+C3 C 0.6852(9) 0.0069(9) 0.4344(4) 0.0163 Uani
+C4 C 0.9021(9) -0.0077(9) 0.7010(3) 0.0137 Uani
+B1 B 0.8076(9) 0.0856(9) 0.5959(3) 0.0113 Uani
+C5 C 0.7079(11) 0.0260(11) 0.4897(3) 0.0213 Uani
+C6 C 0.7865(9) 0.0814(9) 0.5376(3) 0.0143 Uani
+B4 B 0.8693(10) -0.0097(9) 0.6443(3) 0.0127 Uani
+B5 B 0.9260(8) 0.0740(8) 0.75000 0.0110 Uani
+C4G C 1.0077(9) 0.0979(9) 0.7990(3) 0.0137 Uani
+B4G B 1.0097(9) 0.1307(10) 0.8557(3) 0.0127 Uani
+B1G B 0.9144(9) 0.1924(9) 0.9041(3) 0.0113 Uani
+C6G C 0.9186(9) 0.2135(9) 0.9624(3) 0.0143 Uani
+C5G C 0.9740(11) 0.2921(11) 1.0103(3) 0.0213 Uani
+C3G C 0.9931(9) 0.3148(9) 1.0656(4) 0.0163 Uani
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_23
+_atom_site_aniso_U_13
+_atom_site_aniso_U_12
+La1 0.01092(16) 0.01005(16) 0.01114(16) -0.00064(12) 0.00093(12) 0.00029(13)
+La2 0.00997(16) 0.00951(15) 0.00974(16) -0.00012(12) -0.00063(11) 0.00024(11)
+La3 0.00924(16) 0.01076(16) 0.00857(15) -0.00057(12) -0.00005(11) 0.00021(12)
+La4 0.01099(17) 0.01042(17) 0.0227(2) -0.00110(15) 0.00023(15) 0.00120(13)
+La5 0.00912(15) 0.01133(16) 0.00853(15) 0.00142(12) -0.00026(11) 0.00038(11)
+C1 0.016(3) 0.010(3) 0.011(2) 0.003(2) 0.000(2) -0.0018(19)
+C2 0.01 0.007 0.019 0.001 -0.003 -0.0015
+B2 0.009 0.013 0.007 -0.001 -0.001 -0.002
+B3 0.011 0.014 0.022 0.008 0.009 -0.001
+B2D 0.013 0.009 0.007 0.001 0.001 -0.002
+C2D 0.007 0.01 0.019 0.003 -0.001 -0.0015
+B3D 0.014 0.011 0.022 -0.009 -0.008 -0.001
+C1D 0.01 0.016 0.011 0 -0.003 -0.0018
+C3 0.011 0.009 0.029 -0.004 -0.001 -0.003
+C4 0.017 0.01 0.014 -0.001 -0.003 -0.004
+B1 0.011 0.011 0.012 -0.006 -0.003 0.001
+C5 0.025 0.029 0.01 0.007 0.003 0.001
+C6 0.013 0.011 0.019 0.001 0.002 -0.002
+B4 0.017 0.008 0.013 0 0.006 0
+B5 0.014 0.014 0.005 0.002 0.002 0.011
+C4G 0.01 0.017 0.014 -0.003 -0.001 -0.004
+B4G 0.008 0.017 0.013 0.006 0 0
+B1G 0.011 0.011 0.012 -0.003 -0.006 0.001
+C6G 0.011 0.013 0.019 0.002 0.001 -0.002
+C5G 0.029 0.025 0.01 0.003 0.007 0.001
+C3G 0.009 0.011 0.029 -0.001 -0.004 -0.003
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+C1 B3 1_555 1_555
+C2 B2 1_555 1_555
+C3 C5 1_555 1_555
+C4 B4 1_555 1_555
+B1 C6 1_555 1_555
+C5 C6 1_555 1_555
+B2 B2D 1_555 1_555
+B3 C2 1_555 1_555
+B4 B1 1_555 1_555
+B5 C4 1_555 1_555
+B2D C2D 1_555 1_555
+C2D B3D 1_555 1_555
+B3D C1D 1_555 1_555
+C4G B5 1_555 1_555
+B4G C4G 1_555 1_555
+B1G B4G 1_555 1_555
+C6G B1G 1_555 1_555
+C5G C6G 1_555 1_555
+C3G C5G 1_555 1_555
+
+#END

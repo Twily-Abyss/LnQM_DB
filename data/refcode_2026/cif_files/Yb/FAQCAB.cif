@@ -1,0 +1,103 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_FAQCAB
+_chemical_formula_moiety         '(C9 H12 Al2 Cl8 Yb1)n'
+_chemical_name_systematic        
+catena-(pentakis(\m~2~-Chloro)-(\h^6^-mesitylene)-trichloro-di-aluminium-ytterbium(ii))
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P n a 21'
+_symmetry_Int_Tables_number      33
+_space_group_name_Hall           'P 2c -2n'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,1/2+z
+3 1/2-x,1/2+y,1/2+z
+4 1/2+x,1/2-y,z
+_cell_length_a                   15.141(5)
+_cell_length_b                   15.474(5)
+_cell_length_c                   8.993(3)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     2106.99
+_exptl_crystal_colour            yellow
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Yb1 Yb 0.19354(7) 0.05963(6) 0.0000
+Cl1 Cl 0.306(1) -0.040(1) 0.187(1)
+Cl2 Cl 0.305(1) -0.047(1) -0.181(2)
+Cl3 Cl 0.4044(6) -0.2186(5) 0.004(2)
+Cl4 Cl 0.5064(5) -0.0169(6) -0.002(2)
+Cl5 Cl 0.0896(5) -0.0969(5) 0.0314(9)
+Cl6 Cl 0.0838(9) 0.0768(8) 0.253(2)
+Cl7 Cl 0.108(1) 0.051(1) -0.284(2)
+Cl8 Cl 0.061(1) -0.1209(8) 0.416(1)
+Al1 Al 0.3864(5) -0.0853(4) 0.001(2)
+Al2 Al 0.0319(7) -0.0482(6) 0.231(1)
+C1 C 0.301(2) 0.196(1) -0.156(3)
+C2 C 0.348(1) 0.173(1) -0.028(3)
+C3 C 0.311(2) 0.187(2) 0.111(3)
+C4 C 0.228(2) 0.225(2) 0.123(3)
+C5 C 0.1814(9) 0.2476(9) -0.004(4)
+C6 C 0.218(2) 0.233(2) -0.144(3)
+C7 C 0.345(3) 0.169(2) -0.309(3)
+C8 C 0.365(3) 0.174(3) 0.234(6)
+C9 C 0.096(2) 0.299(2) 0.000(6)
+Al2A Al -0.0319(7) 0.0482(6) -0.269(1)
+Cl7A Cl -0.108(1) -0.051(1) 0.216(2)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Yb1 Cl1 1_555 1_555
+Cl1 Al1 1_555 1_555
+Cl2 Yb1 1_555 1_555
+Cl3 Al1 1_555 1_555
+Cl4 Al1 1_555 1_555
+Cl5 Yb1 1_555 1_555
+Cl6 Yb1 1_555 1_555
+Cl7 Yb1 1_555 1_555
+Cl8 Al2 1_555 1_555
+Al1 Cl2 1_555 1_555
+Al2 Cl5 1_555 1_555
+C1 Yb1 1_555 1_555
+C2 Yb1 1_555 1_555
+C3 Yb1 1_555 1_555
+C4 Yb1 1_555 1_555
+C5 Yb1 1_555 1_555
+C6 Yb1 1_555 1_555
+C7 C1 1_555 1_555
+C8 C3 1_555 1_555
+C9 C5 1_555 1_555
+Al2A Cl7 1_555 1_555
+Cl7A Al2 1_555 1_555
+Cl6 Al2 1_555 1_555
+C1 C2 1_555 1_555
+C1 C6 1_555 1_555
+C2 C3 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C5 C6 1_555 1_555
+
+#END

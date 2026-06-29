@@ -1,0 +1,144 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_KITGOJ
+_chemical_formula_moiety         'C8 H26 Ho1 O9 3+,3(Cl1 1-)'
+_chemical_name_systematic        
+'Tetraqua-(tetraethylene glycol)-holmium trichloride'
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   8.217(5)
+_cell_length_b                   8.389(4)
+_cell_length_c                   13.701(9)
+_cell_angle_alpha                82.46(5)
+_cell_angle_beta                 89.32(6)
+_cell_angle_gamma                71.60(4)
+_cell_volume                     887.972
+_exptl_crystal_colour            peach
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Ho1 Ho 0.22314(2) 0.21634(3) 0.23235(1)
+O1 O 0.0903(4) 0.3363(4) 0.0719(2)
+O2 O 0.3385(4) 0.0385(4) 0.1026(2)
+O3 O 0.3145(4) -0.0905(4) 0.2884(3)
+O4 O 0.1565(5) 0.1349(5) 0.4022(3)
+O5 O 0.2740(4) 0.3977(4) 0.3471(3)
+O6 O 0.3588(4) 0.4010(4) 0.1463(3)
+O7 O -0.0322(4) 0.4347(4) 0.2491(2)
+O8 O 0.5171(4) 0.1157(4) 0.2823(3)
+O9 O -0.0096(4) 0.1142(4) 0.2121(2)
+C1 C 0.1608(7) 0.2544(7) -0.0125(4)
+C2 C 0.2284(6) 0.0664(7) 0.0167(4)
+C3 C 0.4299(6) -0.1389(6) 0.1341(4)
+C4 C 0.3399(7) -0.2063(6) 0.2174(4)
+C5 C 0.2617(8) -0.1528(7) 0.3827(4)
+C6 C 0.2499(8) -0.0292(7) 0.4501(4)
+C7 C 0.1206(8) 0.2683(9) 0.4639(4)
+C8 C 0.2528(7) 0.3507(9) 0.4518(4)
+H1 H -0.042 0.381 0.062
+H2 H 0.397 0.428 0.341
+H3 H 0.479 0.372 0.144
+H4 H 0.306 0.489 0.095
+H5 H -0.142 0.420 0.256
+H6 H -0.051 0.555 0.255
+H7 H 0.572 0.183 0.307
+H8 H 0.624 0.017 0.290
+H9 H -0.055 0.024 0.229
+H10 H -0.125 0.160 0.205
+H11 H 0.074 0.280 -0.062
+H12 H 0.252 0.294 -0.037
+H13 H 0.292 0.013 -0.035
+H14 H 0.136 0.022 0.032
+H15 H 0.434 -0.201 0.080
+H16 H 0.543 -0.151 0.155
+H17 H 0.409 -0.316 0.245
+H18 H 0.233 -0.211 0.195
+H19 H 0.153 -0.168 0.375
+H20 H 0.344 -0.258 0.408
+H21 H 0.362 -0.031 0.468
+H22 H 0.192 -0.056 0.507
+H23 H 0.012 0.349 0.445
+H24 H 0.120 0.221 0.531
+H25 H 0.220 0.450 0.484
+H26 H 0.358 0.275 0.480
+Cl1 Cl 0.8523(2) -0.1829(2) 0.2693(1)
+Cl2 Cl 0.7208(2) 0.3531(2) 0.0554(1)
+Cl3 Cl 0.6458(2) 0.3862(2) 0.3574(1)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Ho1 O1 1_555 1_555
+O1 C1 1_555 1_555
+O2 Ho1 1_555 1_555
+O3 Ho1 1_555 1_555
+O4 Ho1 1_555 1_555
+O5 Ho1 1_555 1_555
+O6 Ho1 1_555 1_555
+O7 Ho1 1_555 1_555
+O8 Ho1 1_555 1_555
+O9 Ho1 1_555 1_555
+C1 C2 1_555 1_555
+C2 O2 1_555 1_555
+C3 O2 1_555 1_555
+C4 O3 1_555 1_555
+C5 O3 1_555 1_555
+C6 O4 1_555 1_555
+C7 O4 1_555 1_555
+C8 O5 1_555 1_555
+H1 O1 1_555 1_555
+H2 O5 1_555 1_555
+H3 O6 1_555 1_555
+H4 O6 1_555 1_555
+H5 O7 1_555 1_555
+H6 O7 1_555 1_555
+H7 O8 1_555 1_555
+H8 O8 1_555 1_555
+H9 O9 1_555 1_555
+H10 O9 1_555 1_555
+H11 C1 1_555 1_555
+H12 C1 1_555 1_555
+H13 C2 1_555 1_555
+H14 C2 1_555 1_555
+H15 C3 1_555 1_555
+H16 C3 1_555 1_555
+H17 C4 1_555 1_555
+H18 C4 1_555 1_555
+H19 C5 1_555 1_555
+H20 C5 1_555 1_555
+H21 C6 1_555 1_555
+H22 C6 1_555 1_555
+H23 C7 1_555 1_555
+H24 C7 1_555 1_555
+H25 C8 1_555 1_555
+H26 C8 1_555 1_555
+C3 C4 1_555 1_555
+C5 C6 1_555 1_555
+C7 C8 1_555 1_555
+
+#END

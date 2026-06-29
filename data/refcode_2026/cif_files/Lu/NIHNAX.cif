@@ -1,0 +1,139 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_NIHNAX
+_chemical_formula_moiety         '(C8 H8 Lu1 O12 1-)n,0.67(H2 O1),Tl1 1+'
+_chemical_name_systematic        
+'catena-[thallium bis(\m-squarato)-tetra-aqua-lutetium(iii) hydrate]'
+_symmetry_cell_setting           rhombohedral
+_symmetry_space_group_name_H-M   'R -3 c'
+_symmetry_Int_Tables_number      167
+_space_group_name_Hall           '-R 3 2"c'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -y,x-y,z
+3 -x+y,-x,z
+4 y,x,1/2-z
+5 x-y,-y,1/2-z
+6 -x,-x+y,1/2-z
+7 2/3+x,1/3+y,1/3+z
+8 2/3-y,1/3+x-y,1/3+z
+9 2/3-x+y,1/3-x,1/3+z
+10 2/3+y,1/3+x,5/6-z
+11 2/3+x-y,1/3-y,5/6-z
+12 2/3-x,1/3-x+y,5/6-z
+13 1/3+x,2/3+y,2/3+z
+14 1/3-y,2/3+x-y,2/3+z
+15 1/3-x+y,2/3-x,2/3+z
+16 1/3+y,2/3+x,1/6-z
+17 1/3+x-y,2/3-y,1/6-z
+18 1/3-x,2/3-x+y,1/6-z
+19 -x,-y,-z
+20 y,-x+y,-z
+21 x-y,x,-z
+22 -y,-x,1/2+z
+23 -x+y,y,1/2+z
+24 x,x-y,1/2+z
+25 2/3-x,1/3-y,1/3-z
+26 2/3+y,1/3-x+y,1/3-z
+27 2/3+x-y,1/3+x,1/3-z
+28 2/3-y,1/3-x,5/6+z
+29 2/3-x+y,1/3+y,5/6+z
+30 2/3+x,1/3+x-y,5/6+z
+31 1/3-x,2/3-y,2/3-z
+32 1/3+y,2/3-x+y,2/3-z
+33 1/3+x-y,2/3+x,2/3-z
+34 1/3-y,2/3-x,1/6+z
+35 1/3-x+y,2/3+y,1/6+z
+36 1/3+x,2/3+x-y,1/6+z
+_cell_length_a                   13.7518(3)
+_cell_length_b                   13.7518(3)
+_cell_length_c                   36.5725(10)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                120
+_cell_volume                     5989.69
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       'Hexagonal Prism'
+_cell_formula_units_Z            18
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Tl1 Tl 0.333333 0.666667 0.30193(2)
+Tl2 Tl 1.000000 1.000000 0.250000
+YB1 Lu 0.59854(3) 0.59854(3) 0.250000
+O1 O 0.7537(4) 0.7034(5) 0.28794(15)
+O2 O 0.4795(5) 0.6006(5) 0.20433(13)
+O3 O 0.9049(4) 0.4830(4) 0.22430(15)
+O4 O 0.9277(4) 0.8198(4) 0.19941(14)
+O5 O 1.1058(4) 0.7276(4) 0.19790(13)
+O6 O 0.7324(4) 0.5691(4) 0.22477(13)
+C1 C 0.8339(5) 0.6158(5) 0.21686(15)
+C2 C 1.0026(5) 0.6868(5) 0.20452(16)
+C3 C 0.9229(5) 0.7287(5) 0.20525(16)
+C4 C 0.9142(5) 0.5763(5) 0.21666(15)
+O7 O 0.5170(4) 0.4219(6) 0.22430(15)
+O8 O 0.1802(4) 0.1079(6) 0.19941(14)
+O9 O 0.2724(4) 0.3782(6) 0.19790(13)
+O10 O 0.4309(4) 0.1633(6) 0.22477(13)
+C5 C 0.3842(5) 0.2181(7) 0.21686(15)
+C6 C 0.3132(5) 0.3158(7) 0.20452(16)
+C7 C 0.2713(5) 0.1942(7) 0.20525(16)
+C8 C 0.4237(5) 0.3379(7) 0.21666(15)
+O11 O 0.7034(5) 0.7537(4) 0.21206(15)
+O12 O 0.6006(5) 0.4795(5) 0.29567(13)
+YB1_2 Lu 0.40146(3) 0.00000(4) 0.250000
+YB1_3 Lu 1.00000(4) 0.40146(3) 0.250000
+O3_2 O 0.4219(6) 0.5170(4) 0.27570(15)
+O6_2 O 0.5691(4) 0.7324(4) 0.27523(13)
+O1W O 0.333333 0.666667 0.2263(5)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+YB1 O1 1_555 1_555
+YB1 O2 1_555 1_555
+YB1 O6 1_555 1_555
+YB1 O7 1_555 1_555
+YB1 O11 1_555 1_555
+YB1 O12 1_555 1_555
+YB1 O3_2 1_555 1_555
+YB1 O6_2 1_555 1_555
+O3 C4 1_555 1_555
+O3 YB1_3 1_555 1_555
+O4 C3 1_555 1_555
+O5 C2 1_555 1_555
+O6 C1 1_555 1_555
+C1 C3 1_555 1_555
+C1 C4 1_555 1_555
+C2 C3 1_555 1_555
+C2 C4 1_555 1_555
+O7 C8 1_555 1_555
+O8 C7 1_555 1_555
+O9 C6 1_555 1_555
+O10 C5 1_555 1_555
+O10 YB1_2 1_555 1_555
+C5 C7 1_555 1_555
+C5 C8 1_555 1_555
+C6 C7 1_555 1_555
+C6 C8 1_555 1_555
+
+#END

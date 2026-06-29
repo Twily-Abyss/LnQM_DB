@@ -1,0 +1,90 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_BUCGEL
+_chemical_formula_moiety         '(C3 H7 O8 Yb1)n'
+_chemical_name_systematic        
+catena((\m~2~-Formato)-diaqua-diformato-ytterbium)
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   6.656(2)
+_cell_length_b                   9.568(7)
+_cell_length_c                   6.470(3)
+_cell_angle_alpha                86.47(5)
+_cell_angle_beta                 82.86(3)
+_cell_angle_gamma                71.29(5)
+_cell_volume                     387.135
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+C1 C 0.23600 0.24000 0.75600
+Yb1 Yb 0.26070 0.25330 0.24960
+O1 O 0.15500 0.22700 0.59900
+O2 O 0.17400 0.20900 0.94100
+O3 O 0.59400 0.15400 0.39100
+O4 O 0.60600 0.16300 0.05900
+O5 O 0.27400 0.47000 0.04500
+O6 O 0.30200 0.46900 0.38300
+O7 O -0.09100 0.37100 0.27300
+O8 O 0.25200 0.02000 0.27200
+C2 C 0.69800 0.12700 0.22300
+C3 C 0.28300 0.53700 0.20900
+H1 H 0.35600 0.29500 0.73900
+H2 H 0.86500 0.09200 0.20300
+H3 H 0.34000 0.62200 0.18400
+H4 H -0.15700 0.42100 0.37900
+H5 H 0.30100 -0.03500 0.37600
+H6 H 0.29800 -0.03900 0.16700
+O2_2 O 0.17400 0.20900 -0.05900
+Yb1_2 Yb 0.26070 0.25330 1.24960
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+C1 O1 1_555 1_555
+Yb1 O1 1_555 1_555
+O2 C1 1_555 1_555
+O3 Yb1 1_555 1_555
+O4 Yb1 1_555 1_555
+O5 Yb1 1_555 1_555
+O6 Yb1 1_555 1_555
+O7 Yb1 1_555 1_555
+O8 Yb1 1_555 1_555
+C2 O3 1_555 1_555
+C3 O5 1_555 1_555
+H1 C1 1_555 1_555
+H2 C2 1_555 1_555
+H3 C3 1_555 1_555
+H4 O7 1_555 1_555
+H5 O8 1_555 1_555
+H6 O8 1_555 1_555
+O2_2 Yb1 1_555 1_555
+Yb1_2 O2 1_555 1_555
+O4 C2 1_555 1_555
+O6 C3 1_555 1_555
+
+#END

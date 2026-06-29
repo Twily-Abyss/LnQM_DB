@@ -1,0 +1,137 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_QOGYOE
+_chemical_formula_moiety         '(C15 H7 Gd1 O7)n'
+_chemical_name_systematic        
+catena-((\m-5-(2-carboxylatophenoxy)isophthalato)-gadolinium)
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P b c a'
+_symmetry_Int_Tables_number      61
+_space_group_name_Hall           '-P 2ac 2ab'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2+x,1/2-y,-z
+3 -x,1/2+y,1/2-z
+4 1/2-x,-y,1/2+z
+5 -x,-y,-z
+6 1/2-x,1/2+y,z
+7 x,1/2-y,1/2+z
+8 1/2+x,y,1/2-z
+_cell_length_a                   15.135(2)
+_cell_length_b                   8.6449(11)
+_cell_length_c                   21.555(3)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     2820.27
+_exptl_crystal_description       block
+_cell_formula_units_Z            8
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+O6 O 0.7452(4) 0.4033(7) 0.4068(2)
+O5 O 0.6491(3) 0.2194(6) 0.3847(2)
+C15 C 0.6942(5) 0.3356(8) 0.3698(3)
+O1 O 0.2663(4) 0.3586(6) 0.4876(3)
+O3 O 0.4466(3) 0.8433(5) 0.4782(2)
+O4 O 0.5554(3) 0.8655(5) 0.4104(2)
+C5 C 0.4921(4) 0.7915(8) 0.4344(3)
+Gd1 Gd 0.34748(2) -0.03397(4) 0.539085(14)
+C1 C 0.3303(4) 0.2945(7) 0.4613(3)
+C3 C 0.4079(4) 0.5458(7) 0.4425(3)
+H3 H 0.3753(4) 0.5904(7) 0.4744(3)
+C12 C 0.7727(6) 0.4965(10) 0.2168(4)
+H12 H 0.8252(6) 0.5316(10) 0.1994(4)
+C2 C 0.3935(4) 0.3915(7) 0.4258(3)
+C13 C 0.7709(5) 0.4482(9) 0.2781(4)
+C7 C 0.4408(4) 0.3286(8) 0.3769(3)
+H7 H 0.4327(4) 0.2251(8) 0.3666(3)
+C4 C 0.4713(4) 0.6318(7) 0.4113(3)
+C6 C 0.5167(4) 0.5696(7) 0.3607(3)
+H6 H 0.5577(4) 0.6287(7) 0.3390(3)
+C8 C 0.4995(4) 0.4168(7) 0.3434(3)
+C14 C 0.6920(5) 0.3932(8) 0.3046(3)
+C11 C 0.6975(6) 0.4926(10) 0.1818(4)
+C9 C 0.6161(5) 0.3964(8) 0.2684(3)
+C10 C 0.6180(5) 0.4442(9) 0.2075(3)
+H10 H 0.5667(5) 0.4441(9) 0.1838(3)
+O7 O 0.5348(3) 0.3472(5) 0.2915(2)
+O2 O 0.3441(3) 0.1512(5) 0.4629(2)
+H11 H 0.6996(6) 0.5226(10) 0.1404(4)
+H13 H 0.8222(5) 0.4522(9) 0.3018(4)
+O6_2 O 0.2452(4) 0.0967(7) 0.5932(2)
+O5_2 O 0.3509(3) -0.2194(6) 0.6153(2)
+O1_2 O 0.2337(4) -0.1414(6) 0.4876(3)
+O3_2 O 0.4466(3) -0.1567(5) 0.4782(2)
+O4_2 O 0.4446(3) 0.1345(5) 0.5896(2)
+Gd1_2 Gd 0.34748(2) 0.96603(4) 0.539085(14)
+Gd1_3 Gd 0.84748(2) 0.53397(4) 0.460915(14)
+Gd1_4 Gd 0.65252(2) 0.03397(4) 0.460915(14)
+Gd1_5 Gd 0.65252(2) 1.03397(4) 0.460915(14)
+Gd1_6 Gd 0.15252(2) 0.46603(4) 0.539085(14)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+O6 C15 1_555 1_555
+O6 Gd1_3 1_555 1_555
+O5 C15 1_555 1_555
+O5 Gd1_4 1_555 1_555
+C15 C14 1_555 1_555
+O1 C1 1_555 1_555
+O1 Gd1_6 1_555 1_555
+O3 C5 1_555 1_555
+O3 Gd1_2 1_555 1_555
+O4 C5 1_555 1_555
+O4 Gd1_5 1_555 1_555
+C5 C4 1_555 1_555
+Gd1 O2 1_555 1_555
+Gd1 O6_2 1_555 1_555
+Gd1 O5_2 1_555 1_555
+Gd1 O1_2 1_555 1_555
+Gd1 O3_2 1_555 1_555
+Gd1 O4_2 1_555 1_555
+C1 C2 1_555 1_555
+C1 O2 1_555 1_555
+C3 H3 1_555 1_555
+C3 C2 1_555 1_555
+C3 C4 1_555 1_555
+C12 H12 1_555 1_555
+C12 C13 1_555 1_555
+C12 C11 1_555 1_555
+C2 C7 1_555 1_555
+C13 C14 1_555 1_555
+C13 H13 1_555 1_555
+C7 H7 1_555 1_555
+C7 C8 1_555 1_555
+C4 C6 1_555 1_555
+C6 H6 1_555 1_555
+C6 C8 1_555 1_555
+C8 O7 1_555 1_555
+C14 C9 1_555 1_555
+C11 C10 1_555 1_555
+C11 H11 1_555 1_555
+C9 C10 1_555 1_555
+C9 O7 1_555 1_555
+C10 H10 1_555 1_555
+
+#END

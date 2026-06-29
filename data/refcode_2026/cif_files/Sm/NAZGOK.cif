@@ -1,0 +1,142 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_NAZGOK
+_chemical_formula_moiety         'C38 H59 O1 Sm1'
+_chemical_name_systematic        
+bis(\h^5^-Pentamethyl-cyclopentadienyl)-(2,4,6-tri-t-butylphenoxo)-samarium(ii)
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P n m 21'
+_symmetry_Int_Tables_number      31
+_space_group_name_Hall           'P 2bc -2bc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2-y,1/2+z
+3 -x,1/2+y,1/2+z
+4 x,-y,z
+_cell_length_a                   12.256(7)
+_cell_length_b                   13.498(7)
+_cell_length_c                   10.541(6)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     1743.81
+_exptl_crystal_colour            orange-red
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Sm1 Sm 0.78211(2) 0.00000 0.06300
+O1 O 0.9127(3) 0.0000 -0.0723(4)
+C1 C 1.0085(5) 0.0000 -0.1303(6)
+C2 C 1.1086(5) 0.0000 -0.0637(6)
+C3 C 1.2075(5) 0.0000 -0.1321(7)
+C4 C 1.2139(6) 0.0000 -0.2639(6)
+C5 C 1.1123(6) 0.0000 -0.3276(7)
+C6 C 1.0120(5) 0.0000 -0.2688(6)
+C7 C 1.1225(5) 0.0000 0.0849(9)
+C8 C 1.1861(5) 0.0943(6) 0.1223(7)
+C9 C 1.0169(6) 0.0000 0.1604(8)
+C10 C 1.3231(7) 0.0000 -0.3332(8)
+C11 C 1.3119(8) 0.0000 -0.4764(10)
+C12 C 1.3867(5) 0.0922(5) -0.2947(8)
+C13 C 0.9022(8) 0.0000 -0.3490(9)
+C14 C 0.8413(6) 0.0949(6) -0.3208(6)
+C15 C 0.9332(8) 0.0000 -0.4921(11)
+C16 C 0.6882(4) 0.1461(4) 0.2193(5)
+C17 C 0.7934(5) 0.1830(3) 0.1839(5)
+C18 C 0.7922(4) 0.2027(3) 0.0515(13)
+C19 C 0.6880(4) 0.1773(4) 0.0074(6)
+C20 C 0.6240(4) 0.1429(4) 0.1095(5)
+C21 C 0.6487(6) 0.1344(5) 0.3529(6)
+C22 C 0.8810(5) 0.2171(4) 0.2760(6)
+C23 C 0.8837(5) 0.2482(4) -0.0204(6)
+C24 C 0.6415(5) 0.1980(5) -0.1262(6)
+C25 C 0.5005(4) 0.1259(5) 0.1057(7)
+C14C C 0.8413(6) -0.0949(6) -0.3208(6)
+C12C C 1.3867(5) -0.0922(5) -0.2947(8)
+C8C C 1.1861(5) -0.0943(6) 0.1223(7)
+C16C C 0.6882(4) -0.1461(4) 0.2193(5)
+C17C C 0.7934(5) -0.1830(3) 0.1839(5)
+C18C C 0.7922(4) -0.2027(3) 0.0515(13)
+C22C C 0.8810(5) -0.2171(4) 0.2760(6)
+C19C C 0.6880(4) -0.1773(4) 0.0074(6)
+C20C C 0.6240(4) -0.1429(4) 0.1095(5)
+C21C C 0.6487(6) -0.1344(5) 0.3529(6)
+C24C C 0.6415(5) -0.1980(5) -0.1262(6)
+C25C C 0.5005(4) -0.1259(5) 0.1057(7)
+C23C C 0.8837(5) -0.2482(4) -0.0204(6)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Sm1 O1 1_555 1_555
+O1 C1 1_555 1_555
+C1 C2 1_555 1_555
+C2 C3 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C5 C6 1_555 1_555
+C6 C1 1_555 1_555
+C7 C2 1_555 1_555
+C8 C7 1_555 1_555
+C9 C7 1_555 1_555
+C10 C4 1_555 1_555
+C11 C10 1_555 1_555
+C12 C10 1_555 1_555
+C13 C6 1_555 1_555
+C14 C13 1_555 1_555
+C15 C13 1_555 1_555
+C16 Sm1 1_555 1_555
+C17 Sm1 1_555 1_555
+C18 Sm1 1_555 1_555
+C19 Sm1 1_555 1_555
+C20 Sm1 1_555 1_555
+C21 C16 1_555 1_555
+C22 C17 1_555 1_555
+C23 C18 1_555 1_555
+C24 C19 1_555 1_555
+C25 C20 1_555 1_555
+C14C C13 1_555 1_555
+C12C C10 1_555 1_555
+C8C C7 1_555 1_555
+C16C Sm1 1_555 1_555
+C17C Sm1 1_555 1_555
+C18C Sm1 1_555 1_555
+C22C C17C 1_555 1_555
+C19C Sm1 1_555 1_555
+C20C Sm1 1_555 1_555
+C21C C16C 1_555 1_555
+C24C C19C 1_555 1_555
+C25C C20C 1_555 1_555
+C23C C18C 1_555 1_555
+C16 C17 1_555 1_555
+C16 C20 1_555 1_555
+C17 C18 1_555 1_555
+C18 C19 1_555 1_555
+C19 C20 1_555 1_555
+C16C C17C 1_555 1_555
+C16C C20C 1_555 1_555
+C17C C18C 1_555 1_555
+C18C C19C 1_555 1_555
+C19C C20C 1_555 1_555
+
+#END

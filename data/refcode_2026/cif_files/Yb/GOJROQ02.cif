@@ -1,0 +1,133 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_GOJROQ02
+_chemical_formula_moiety         '(C12 H12 I2 N6 Yb1)n'
+_chemical_name_systematic        
+catena-[bis(pyrazine)-pyrazine-diiodo-ytterbium(ii)]
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/c'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2ybc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,1/2-z
+3 -x,-y,-z
+4 x,1/2-y,1/2+z
+_cell_length_a                   8.9600(2)
+_cell_length_b                   7.94355(18)
+_cell_length_c                   25.6884(6)
+_cell_angle_alpha                90
+_cell_angle_beta                 92.367(2)
+_cell_angle_gamma                90
+_cell_volume                     1826.79
+_exptl_crystal_colour            'dark green'
+_exptl_crystal_description       needle
+_cell_formula_units_Z            4
+_chemical_properties_physical    Air-sensitive
+_exptl_crystal_recrystallization_method 'acetonitrile / pyrazine'
+_exptl_crystal_preparation       
+'An single crystal was taken directly from the reaction solution.,Magnetic properties'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Yb1 Yb 0.28953(3) 0.78533(4) 0.36215(2)
+I1 I -0.01148(4) 0.78432(6) 0.29809(2)
+I2 I 0.57684(5) 0.78475(6) 0.43179(2)
+N1 N 0.4252(7) 0.6000(8) 0.2925(2)
+N2 N 0.5757(7) 0.4608(7) 0.2096(2)
+N3 N 0.2502(7) 0.4631(7) 0.3805(2)
+N4 N 0.2569(7) 0.1079(7) 0.3794(2)
+N5 N 0.1451(7) 0.7851(8) 0.4470(2)
+N6 N -0.0067(8) 0.7567(9) 0.5397(3)
+C1 C 0.3532(8) 0.5601(10) 0.2480(3)
+H1 H 0.248579 0.578988 0.244193
+C2 C 0.4297(9) 0.4903(10) 0.2065(3)
+H2 H 0.375112 0.463273 0.175097
+C3 C 0.6470(9) 0.5002(10) 0.2548(3)
+H3 H 0.751272 0.479776 0.258759
+C4 C 0.5728(8) 0.5701(10) 0.2960(3)
+H4 H 0.627653 0.597292 0.327340
+C5 C 0.1591(8) 0.3702(9) 0.3493(3)
+H5 H 0.088694 0.426506 0.326787
+C6 C 0.1631(8) 0.1958(9) 0.3484(3)
+H6 H 0.096868 0.137178 0.324969
+C7 C 0.3440(8) 0.2000(9) 0.4121(3)
+H7 H 0.410069 0.143438 0.436111
+C8 C 0.3417(8) 0.3733(9) 0.4123(3)
+H8 H 0.407544 0.431458 0.436026
+C9 C 0.0149(9) 0.7057(10) 0.4485(3)
+H9 H -0.028189 0.658368 0.417446
+C10 C -0.0598(8) 0.6906(10) 0.4948(3)
+H10 H -0.151760 0.631021 0.494410
+C11 C 0.1202(11) 0.8404(13) 0.5373(3)
+H11 H 0.161202 0.892036 0.568039
+C12 C 0.1959(10) 0.8556(12) 0.4912(3)
+H12 H 0.286418 0.917946 0.491408
+Yb1_2 Yb 0.28953(3) -0.21467(4) 0.36215(2)
+Yb1_3 Yb 0.71047(3) 0.28533(4) 0.13785(2)
+N2_2 N 0.4243(7) 0.9608(7) 0.2904(2)
+N4_2 N 0.2569(7) 1.1079(7) 0.3794(2)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Yb1 I1 1_555 1_555
+Yb1 I2 1_555 1_555
+Yb1 N1 1_555 1_555
+Yb1 N3 1_555 1_555
+Yb1 N5 1_555 1_555
+Yb1 N2_2 1_555 1_555
+Yb1 N4_2 1_555 1_555
+N1 C1 1_555 1_555
+N1 C4 1_555 1_555
+N2 C2 1_555 1_555
+N2 C3 1_555 1_555
+N2 Yb1_3 1_555 1_555
+N3 C5 1_555 1_555
+N3 C8 1_555 1_555
+N4 C6 1_555 1_555
+N4 C7 1_555 1_555
+N4 Yb1_2 1_555 1_555
+N5 C9 1_555 1_555
+N5 C12 1_555 1_555
+N6 C10 1_555 1_555
+N6 C11 1_555 1_555
+C1 H1 1_555 1_555
+C1 C2 1_555 1_555
+C2 H2 1_555 1_555
+C3 H3 1_555 1_555
+C3 C4 1_555 1_555
+C4 H4 1_555 1_555
+C5 H5 1_555 1_555
+C5 C6 1_555 1_555
+C6 H6 1_555 1_555
+C7 H7 1_555 1_555
+C7 C8 1_555 1_555
+C8 H8 1_555 1_555
+C9 H9 1_555 1_555
+C9 C10 1_555 1_555
+C10 H10 1_555 1_555
+C11 H11 1_555 1_555
+C11 C12 1_555 1_555
+C12 H12 1_555 1_555
+
+#END

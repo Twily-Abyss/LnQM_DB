@@ -1,0 +1,131 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_OSUGAM
+_chemical_formula_moiety         '(H5 B5 La1 N1 O14)n'
+_chemical_name_systematic        
+'catena-[(\m-hydrogen pentaborato)-diaqua-nitrato-lanthanum]'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/n'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2yn'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2-z
+3 -x,-y,-z
+4 1/2+x,1/2-y,1/2+z
+_cell_length_a                   6.5396(12)
+_cell_length_b                   15.550(3)
+_cell_length_c                   10.6719(19)
+_cell_angle_alpha                90.00
+_cell_angle_beta                 90.440(3)
+_cell_angle_gamma                90.00
+_cell_volume                     1085.2
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       prism
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+La1 La 0.34705(7) 0.20166(3) 0.15569(4)
+B1 B 0.2359(15) 0.4640(6) 0.4114(8)
+B2 B 0.0107(13) 0.3404(6) 0.3752(8)
+B3 B 0.3467(13) 0.3206(6) 0.4761(8)
+B4 B 0.6496(14) 0.2965(6) 0.3352(9)
+B5 B 0.8989(15) 0.2621(6) 0.1828(9)
+N1 N 0.3194(14) 0.4161(6) 0.0632(9)
+O1 O 0.2812(9) 0.5500(4) 0.3994(6)
+O2 O 0.0564(9) 0.4332(4) 0.3642(6)
+O3 O 0.3773(9) 0.4137(4) 0.4737(5)
+O4 O 0.1293(10) 0.3005(3) 0.4757(6)
+O5 O 0.0503(10) 0.2980(3) 0.2540(6)
+O6 O 0.4453(9) 0.2831(4) 0.3630(6)
+O7 O 0.7921(8) 0.3292(4) 0.4139(5)
+O8 O 0.6948(9) 0.2679(4) 0.2163(6)
+O9 O 0.9626(9) 0.2130(4) 0.0850(6)
+O11 O 0.3282(15) 0.3388(5) 0.0270(8)
+O12 O 0.3936(18) 0.4379(9) 0.1617(9)
+O13 O 0.2467(19) 0.4708(6) -0.0045(12)
+O14 O 0.5878(11) 0.0853(4) 0.2435(7)
+O15 O 0.1571(11) 0.1311(5) 0.3364(7)
+La1_2 La 1.34705(7) 0.20166(3) 0.15569(4)
+La1_3 La 0.15295(7) 0.70166(3) 0.34431(4)
+La1_4 La -0.15295(7) 0.29834(3) 0.65569(4)
+La1_5 La 0.84705(7) 0.29834(3) 0.65569(4)
+B2_2 B 1.0107(13) 0.3404(6) 0.3752(8)
+B3_2 B 0.8467(13) 0.1794(6) -0.0239(8)
+B5_2 B -0.1011(15) 0.2621(6) 0.1828(9)
+O1_2 O 0.2188(9) 0.0500(4) 0.1006(6)
+O4_2 O 0.6293(10) 0.1995(3) -0.0243(6)
+O5_2 O 1.0503(10) 0.2980(3) 0.2540(6)
+O7_2 O -0.2079(8) 0.3292(4) 0.4139(5)
+O7_3 O 0.2921(8) 0.1708(4) -0.0861(5)
+O9_2 O -0.0374(9) 0.2130(4) 0.0850(6)
+O9_3 O 0.4626(9) 0.2870(4) 0.5850(6)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+La1 O5 1_555 1_555
+La1 O6 1_555 1_555
+La1 O8 1_555 1_555
+La1 O11 1_555 1_555
+La1 O14 1_555 1_555
+La1 O15 1_555 1_555
+La1 O1_2 1_555 1_555
+La1 O4_2 1_555 1_555
+La1 O7_3 1_555 1_555
+La1 O9_2 1_555 1_555
+B1 O1 1_555 1_555
+B1 O2 1_555 1_555
+B1 O3 1_555 1_555
+B2 O2 1_555 1_555
+B2 O4 1_555 1_555
+B2 O5 1_555 1_555
+B2 O7_2 1_555 1_555
+B3 O3 1_555 1_555
+B3 O4 1_555 1_555
+B3 O6 1_555 1_555
+B3 O9_3 1_555 1_555
+B4 O6 1_555 1_555
+B4 O7 1_555 1_555
+B4 O8 1_555 1_555
+B5 O8 1_555 1_555
+B5 O9 1_555 1_555
+B5 O5_2 1_555 1_555
+N1 O11 1_555 1_555
+N1 O12 1_555 1_555
+N1 O13 1_555 1_555
+O1 La1_3 1_555 1_555
+O4 La1_4 1_555 1_555
+O5 B5_2 1_555 1_555
+O7 La1_5 1_555 1_555
+O7 B2_2 1_555 1_555
+O9 La1_2 1_555 1_555
+O9 B3_2 1_555 1_555
+La1_2 O5_2 1_555 1_555
+La1_4 O7_2 1_555 1_555
+La1_5 O9_3 1_555 1_555
+B2_2 O5_2 1_555 1_555
+B3_2 O4_2 1_555 1_555
+B5_2 O9_2 1_555 1_555
+
+#END

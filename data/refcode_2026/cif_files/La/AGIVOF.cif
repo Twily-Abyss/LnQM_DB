@@ -1,0 +1,131 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_AGIVOF
+_chemical_formula_moiety         '(C6 H14 La1 N3 O11)n'
+_chemical_name_systematic        
+catena-[(\m-N,N-bis(2-hydroxyethyl)glycinato)-dinitrato-aqua-lanthanum(iii)]
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/n'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2yn'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2-z
+3 -x,-y,-z
+4 1/2+x,1/2-y,1/2+z
+_cell_length_a                   12.542(7)
+_cell_length_b                   7.136(4)
+_cell_length_c                   15.478(8)
+_cell_angle_alpha                90
+_cell_angle_beta                 100.678(6)
+_cell_angle_gamma                90
+_cell_volume                     1361.29
+_exptl_crystal_colour            'metallic light colorless'
+_exptl_crystal_description       block
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+La01 La 0.61321(2) 0.34345(2) 0.34268(2)
+O002 O 0.42198(13) 0.1716(2) 0.32910(9)
+O003 O 0.49851(12) 0.2293(2) 0.46281(9)
+O004 O 0.59002(14) 0.1605(2) 0.19782(11)
+H004 H 0.6427(15) 0.099(3) 0.1840(12)
+O005 O 0.68576(12) 0.7815(2) 0.14493(12)
+N006 N 0.46731(12) 0.4952(2) 0.19981(10)
+O007 O 0.48612(13) 0.6045(2) 0.37236(10)
+H007 H 0.492(2) 0.659(3) 0.4216(9)
+N008 N 0.41931(14) 0.1592(2) 0.40980(11)
+O009 O 0.34464(13) 0.0804(3) 0.43604(12)
+O00A O 0.73244(14) 0.6141(2) 0.42735(13)
+O00B O 0.68751(12) 0.5559(3) 0.24177(12)
+O00C O 0.70551(16) 0.3804(3) 0.50808(11)
+O00D O 0.64647(15) -0.0050(2) 0.38450(13)
+H00A H 0.6573 -0.0163 0.4402
+H00B H 0.7056 -0.0409 0.3703
+C00E C 0.43462(17) 0.3386(3) 0.13717(14)
+H00C H 0.3925 0.3883 0.0831
+H00D H 0.3887 0.2526 0.1622
+C00F C 0.63926(15) 0.6628(3) 0.18342(13)
+N00G N 0.75562(15) 0.5304(3) 0.50094(14)
+C00H C 0.37078(15) 0.5648(3) 0.23353(14)
+H00E H 0.3314 0.4590 0.2514
+H00F H 0.3228 0.6301 0.1868
+C00I C 0.51748(16) 0.6496(3) 0.15750(15)
+H00G H 0.4862 0.7672 0.1720
+H00H H 0.4989 0.6339 0.0943
+C00J C 0.40281(19) 0.6951(3) 0.31052(16)
+H00I H 0.4296 0.8124 0.2911
+H00J H 0.3406 0.7218 0.3376
+O00K O 0.8238(2) 0.5900(4) 0.56055(17)
+C00L C 0.5304(2) 0.2338(4) 0.11649(14)
+H00K H 0.5063 0.1323 0.0758
+H00L H 0.5760 0.3171 0.0896
+La01_2 La 0.88679(2) 0.84345(2) 0.15732(2)
+O005_2 O 0.81424(12) 0.2815(2) 0.35507(12)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+La01 O002 1_555 1_555
+La01 O003 1_555 1_555
+La01 O004 1_555 1_555
+La01 N006 1_555 1_555
+La01 O007 1_555 1_555
+La01 O00A 1_555 1_555
+La01 O00B 1_555 1_555
+La01 O00C 1_555 1_555
+La01 O00D 1_555 1_555
+La01 O005_2 1_555 1_555
+O002 N008 1_555 1_555
+O003 N008 1_555 1_555
+O004 H004 1_555 1_555
+O004 C00L 1_555 1_555
+O005 C00F 1_555 1_555
+O005 La01_2 1_555 1_555
+N006 C00E 1_555 1_555
+N006 C00H 1_555 1_555
+N006 C00I 1_555 1_555
+O007 H007 1_555 1_555
+O007 C00J 1_555 1_555
+N008 O009 1_555 1_555
+O00A N00G 1_555 1_555
+O00B C00F 1_555 1_555
+O00C N00G 1_555 1_555
+O00D H00A 1_555 1_555
+O00D H00B 1_555 1_555
+C00E H00C 1_555 1_555
+C00E H00D 1_555 1_555
+C00E C00L 1_555 1_555
+C00F C00I 1_555 1_555
+N00G O00K 1_555 1_555
+C00H H00E 1_555 1_555
+C00H H00F 1_555 1_555
+C00H C00J 1_555 1_555
+C00I H00G 1_555 1_555
+C00I H00H 1_555 1_555
+C00J H00I 1_555 1_555
+C00J H00J 1_555 1_555
+C00L H00K 1_555 1_555
+C00L H00L 1_555 1_555
+
+#END

@@ -1,0 +1,161 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_YAVJUE
+_chemical_formula_moiety         '(C8 H14 N2 Nd1 O9 1+)n,Cl1 O4 1-,H2 O1'
+_chemical_name_systematic        
+"catena-[bis(\m-2,2'-azaniumyldiacetato)-aqua-neodymium(iii) perchlorate monohydrate]"
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/c'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2ybc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,1/2-z
+3 -x,-y,-z
+4 x,1/2-y,1/2+z
+_cell_length_a                   8.326(4)
+_cell_length_b                   21.231(11)
+_cell_length_c                   9.660(5)
+_cell_angle_alpha                90
+_cell_angle_beta                 108.113(9)
+_cell_angle_gamma                90
+_cell_volume                     1622.97
+_exptl_crystal_colour            'light colorless'
+_exptl_crystal_description       needle
+_cell_formula_units_Z            4
+_exptl_crystal_recrystallization_method 
+'Slow evaporation of water from the reaction mixture at room temperature'
+_exptl_crystal_preparation       'In water'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Nd1 Nd 0.41975(2) 0.23396(2) 0.01280(2)
+O3 O 0.3041(2) 0.14503(7) -0.15274(17)
+O5 O 0.1805(2) 0.28123(9) -0.17267(18)
+O9 O 0.5394(3) 0.33297(10) -0.0636(2)
+O1 O 0.5523(2) 0.13852(7) 0.15868(18)
+O4 O 0.3134(2) 0.31498(8) 0.1355(2)
+O6 O 0.2278(2) 0.18597(8) 0.12290(19)
+O7 O 0.6760(2) 0.26787(8) 0.20005(19)
+O8 O 0.6297(2) 0.20208(9) -0.09426(18)
+C5 C 0.1370(2) 0.30554(9) -0.2970(2)
+H9A H 0.499457 0.337249 -0.155930
+H9B H 0.633(6) 0.336(2) -0.035(5)
+C4 C 0.3202(3) 0.35928(9) 0.2226(2)
+O6_2 O 0.2278(2) 0.31403(8) -0.37710(19)
+C6 C -0.0452(3) 0.32698(12) -0.3537(2)
+O3_2 O 0.3041(2) 0.35497(7) 0.34726(17)
+C3 C 0.3496(3) 0.42399(10) 0.1695(2)
+Nd1_2 Nd 0.41975(2) 0.26604(2) -0.48720(2)
+N2 N -0.0829(2) 0.36225(9) -0.49354(18)
+H6A H -0.118555 0.290450 -0.368029
+H6B H -0.069733 0.353705 -0.281369
+Nd1_3 Nd 0.41975(2) 0.26604(2) 0.51280(2)
+N1 N 0.3693(3) 0.47179(8) 0.2856(2)
+H3A H 0.254895 0.435296 0.085450
+H3B H 0.450640 0.423259 0.139665
+H2C H 0.001731 0.388927 -0.486632
+H2D H -0.175615 0.385119 -0.504612
+C7 C -0.1084(3) 0.32328(11) -0.6276(2)
+H1B H 0.274839 0.472953 0.310167
+C2 C 0.4058(3) 0.53602(10) 0.2433(3)
+H1A H 0.452874 0.459912 0.363840
+H7A H -0.023628 0.290316 -0.607865
+H7B H -0.093680 0.349574 -0.704884
+C8 C -0.2825(2) 0.29377(9) -0.6776(2)
+C1 C 0.4059(3) 0.58340(9) 0.3619(2)
+H2A H 0.515135 0.536366 0.227213
+H2B H 0.321031 0.547943 0.152945
+O7_2 O -0.3240(2) 0.26787(8) -0.79995(19)
+O8_2 O -0.3703(2) 0.29792(9) -0.59426(18)
+O1_2 O 0.4477(2) 0.63852(7) 0.34132(18)
+O2 O 0.3613(2) 0.56386(8) 0.46714(18)
+Nd1_4 Nd -0.58025(2) 0.23396(2) -0.98720(2)
+Nd1_5 Nd -0.58025(2) 0.26604(2) -0.48720(2)
+Nd1_6 Nd 0.58025(2) 0.73396(2) 0.48720(2)
+Cl1 Cl -0.10597(11) 0.00359(4) -0.27059(9)
+O11B O -0.0195(9) -0.0378(4) -0.3522(7)
+O12B O -0.1620(9) -0.0424(4) -0.1848(9)
+O13B O -0.2370(7) 0.0361(3) -0.3641(7)
+O14B O 0.0347(18) 0.0410(5) -0.171(2)
+O10 O -0.0855(4) 0.1565(2) -0.5005(4)
+H10A H -0.095617 0.119320 -0.471747
+H10B H 0.016835 0.163027 -0.495803
+O11A? O -0.0746(18) 0.0216(8) -0.3984(14)
+O12A? O -0.1630(19) -0.0529(7) -0.2771(17)
+O13A? O -0.2507(14) 0.0486(6) -0.2617(14)
+O14A? O 0.018(4) 0.0245(11) -0.164(5)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Nd1 O3 1_555 1_555
+Nd1 O5 1_555 1_555
+Nd1 O9 1_555 1_555
+Nd1 O1 1_555 1_555
+Nd1 O4 1_555 1_555
+Nd1 O6 1_555 1_555
+Nd1 O7 1_555 1_555
+Nd1 O8 1_555 1_555
+O5 C5 1_555 1_555
+O6_2 C5 1_555 1_555
+O6_2 Nd1_2 1_555 1_555
+O7_2 C8 1_555 1_555
+O7_2 Nd1_4 1_555 1_555
+O8_2 C8 1_555 1_555
+O8_2 Nd1_5 1_555 1_555
+O9 H9A 1_555 1_555
+O9 H9B 1_555 1_555
+N2 H2C 1_555 1_555
+N2 H2D 1_555 1_555
+N2 C6 1_555 1_555
+N2 C7 1_555 1_555
+C5 C6 1_555 1_555
+C6 H6A 1_555 1_555
+C6 H6B 1_555 1_555
+C7 H7A 1_555 1_555
+C7 H7B 1_555 1_555
+C7 C8 1_555 1_555
+Cl1 O11B 1_555 1_555
+Cl1 O12B 1_555 1_555
+Cl1 O13B 1_555 1_555
+Cl1 O14B 1_555 1_555
+O10 H10A 1_555 1_555
+O10 H10B 1_555 1_555
+Nd1_3 O3_2 1_555 1_555
+O1_2 C1 1_555 1_555
+O1_2 Nd1_6 1_555 1_555
+N1 H1B 1_555 1_555
+C1 C2 1_555 1_555
+N1 H1A 1_555 1_555
+C2 H2A 1_555 1_555
+C2 H2B 1_555 1_555
+N1 C2 1_555 1_555
+C3 H3A 1_555 1_555
+O2 C1 1_555 1_555
+C3 H3B 1_555 1_555
+N1 C3 1_555 1_555
+O3_2 C4 1_555 1_555
+O4 C4 1_555 1_555
+C3 C4 1_555 1_555
+
+#END

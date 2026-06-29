@@ -1,0 +1,223 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_FOGHEQ
+_chemical_formula_moiety         
+'(C21 H22 Eu1 Mn2 N3 O22)n,0.33n(C2 H6 O1),n(H2 O1)'
+_chemical_name_systematic        
+'catena-[(\m~3~-4-oxidopyridine-2,6-dicarboxylato)-(\m~3~-4-hydroxypyridine-2,6-dicarboxylato)-(\m~2~-4-hydroxypyridine-2,6-dicarboxylato)-hepta-aqua-di-manganese-europium ethanol solvate monohydrate]'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/n'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2yn'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2-z
+3 -x,-y,-z
+4 1/2+x,1/2-y,1/2+z
+_cell_length_a                   9.0190(11)
+_cell_length_b                   24.563(5)
+_cell_length_c                   17.339(2)
+_cell_angle_alpha                90
+_cell_angle_beta                 99.422(12)
+_cell_angle_gamma                90
+_cell_volume                     3789.35
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       rhomboidal
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Eu1 Eu 0.04004(9) 0.18495(3) 0.57814(5)
+Mn2 Mn 0.4991(2) 0.08970(10) 0.42247(15)
+Mn3 Mn -0.4764(3) 0.33220(12) 0.51706(16)
+O1 O -0.1006(11) 0.1782(4) 0.6877(6)
+O0AA O -0.1601(11) 0.2492(4) 0.5396(6)
+O1AA O 0.2750(11) 0.1283(4) 0.3811(6)
+O2AA O 0.0960(12) -0.0797(4) 0.6438(7)
+H2AA H 0.1458 -0.0911 0.6116
+O3AA O -0.1729(11) 0.1305(4) 0.5232(6)
+O4AA O -0.2943(10) 0.0525(5) 0.4936(6)
+O5AA O 0.2589(10) 0.1566(4) 0.6697(6)
+O6AA O 0.2170(11) 0.2570(4) 0.5545(6)
+O7AA O 0.1906(10) 0.1391(4) 0.4930(6)
+O8AA O 0.1207(11) 0.3903(5) 0.8300(7)
+O9AA O 0.3362(12) 0.3347(5) 0.5853(7)
+C2BA C 0.1690(16) 0.3028(6) 0.6663(9)
+O9BA O -0.1571(13) 0.2056(5) 0.7990(7)
+O0BA O 0.3920(12) 0.0576(5) 0.5196(7)
+H0BA H 0.4101 0.0790 0.5594
+H0BB H 0.4273 0.0257 0.5332
+O1BA O 0.4362(16) 0.0118(5) 0.3662(9)
+H1BA H 0.4277 0.0149 0.3150
+H1BB H 0.3490 0.0004 0.3767
+O2BA O -0.6011(11) 0.2638(5) 0.4533(6)
+H2BA H -0.5478 0.2329 0.4574
+H2BB H -0.6248 0.2712 0.4023
+N1 N 0.0782(13) 0.2601(5) 0.6744(7)
+N0AA N -0.0097(13) 0.2102(5) 0.4348(7)
+O3BA O 0.5435(12) 0.1645(5) 0.4863(7)
+H3BA H 0.5937 0.1586 0.5336
+H3BB H 0.4589 0.1809 0.4916
+N1AA N 0.0497(12) 0.0861(6) 0.6120(8)
+O4BA O -0.3751(13) 0.2812(6) 0.6138(8)
+H4BA H -0.3370 0.3007 0.6563
+H4BB H -0.2993 0.2612 0.6012
+C2CA C 0.0773(16) 0.1917(6) 0.3847(9)
+C3CA C 0.1849(15) 0.1491(6) 0.4193(9)
+C4CA C -0.1224(17) 0.2746(7) 0.3369(10)
+H4CA H -0.1919 0.3022 0.3218
+C5CA C 0.1729(17) 0.0662(7) 0.6586(10)
+C6CA C 0.0830(16) -0.0261(7) 0.6375(9)
+C7CA C 0.0110(17) 0.3018(7) 0.7903(10)
+H7CA H -0.0445 0.2997 0.8309
+C8CA C 0.0677(16) 0.2109(6) 0.3099(9)
+H8CA H 0.1263 0.1958 0.2761
+C9CA C 0.0024(16) 0.2593(6) 0.7347(9)
+C0DA C -0.0291(16) 0.2527(6) 0.2856(8)
+C1DA C -0.1961(17) 0.2711(7) 0.4703(9)
+C2DA C -0.1017(15) 0.2520(6) 0.4099(9)
+C3DA C 0.2854(17) 0.1080(7) 0.6900(10)
+O5BA O 0.4011(14) 0.0924(6) 0.7391(9)
+C5DA C 0.1925(16) 0.0108(6) 0.6706(9)
+H5DA H 0.2800 -0.0019 0.7012
+C6DA C 0.1875(17) 0.3466(7) 0.7174(9)
+H6DA H 0.2517 0.3750 0.7097
+C7DA C 0.1042(16) 0.3479(7) 0.7842(10)
+C8DA C -0.1879(16) 0.0796(7) 0.5270(10)
+C1EA C -0.0568(16) 0.0509(6) 0.5815(9)
+C2EA C -0.0475(15) -0.0051(6) 0.5934(9)
+H2EA H -0.1262 -0.0279 0.5724
+C3EA C -0.0916(16) 0.2123(7) 0.7420(10)
+C4EA C 0.2462(17) 0.2996(7) 0.5977(9)
+O6BA O -0.5831(19) 0.3852(7) 0.4221(10)
+H6BA H -0.5281 0.4190 0.4149
+H6BB H -0.6859 0.3994 0.4254
+O7BA O -0.3620(18) 0.4028(7) 0.5729(11)
+H7BA H -0.2987 0.4033 0.6211
+H7BB H -0.3672 0.4382 0.5531
+O8BA O -0.2968(12) 0.3065(5) 0.4531(7)
+O0CA O -0.0348(12) 0.2722(5) 0.2119(6)
+H0CA H -0.1146 0.2882 0.1984
+Mn2_2 Mn -0.5009(2) 0.08970(10) 0.42247(15)
+Mn5 Mn -0.0009(2) 0.41030(10) 0.92247(15)
+Mn3_2 Mn 0.5236(3) 0.33220(12) 0.51706(16)
+O4AA_2 O 0.7057(10) 0.0525(5) 0.4936(6)
+O24 O 0.6207(11) 0.1097(5) 0.3300(7)
+O9AA_2 O -0.6638(12) 0.3347(5) 0.5853(7)
+O7EA O -0.798(3) 0.4108(10) 0.1983(16)
+C29 C -0.887(8) 0.416(2) 0.389(4)
+C44 C -0.994(8) 0.407(3) 0.445(4)
+O4 O -0.847(5) 0.377(2) 0.345(3)
+O10 O -0.314(6) 0.427(2) 0.719(4)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Eu1 O1 1_555 1_555
+Eu1 O0AA 1_555 1_555
+Eu1 O3AA 1_555 1_555
+Eu1 O5AA 1_555 1_555
+Eu1 O6AA 1_555 1_555
+Eu1 O7AA 1_555 1_555
+Eu1 N1 1_555 1_555
+Eu1 N0AA 1_555 1_555
+Eu1 N1AA 1_555 1_555
+Mn2 O1AA 1_555 1_555
+Mn2 O0BA 1_555 1_555
+Mn2 O1BA 1_555 1_555
+Mn2 O3BA 1_555 1_555
+Mn2 O4AA_2 1_555 1_555
+Mn2 O24 1_555 1_555
+Mn3 O2BA 1_555 1_555
+Mn3 O4BA 1_555 1_555
+Mn3 O6BA 1_555 1_555
+Mn3 O7BA 1_555 1_555
+Mn3 O8BA 1_555 1_555
+Mn3 O9AA_2 1_555 1_555
+O1 C3EA 1_555 1_555
+O0AA C1DA 1_555 1_555
+O1AA C3CA 1_555 1_555
+O2AA H2AA 1_555 1_555
+O2AA C6CA 1_555 1_555
+O3AA C8DA 1_555 1_555
+O4AA C8DA 1_555 1_555
+O4AA Mn2_2 1_555 1_555
+O5AA C3DA 1_555 1_555
+O6AA C4EA 1_555 1_555
+O7AA C3CA 1_555 1_555
+O8AA C7DA 1_555 1_555
+O8AA Mn5 1_555 1_555
+O9AA C4EA 1_555 1_555
+O9AA Mn3_2 1_555 1_555
+C2BA N1 1_555 1_555
+C2BA C6DA 1_555 1_555
+C2BA C4EA 1_555 1_555
+O9BA C3EA 1_555 1_555
+O0BA H0BA 1_555 1_555
+O0BA H0BB 1_555 1_555
+O1BA H1BA 1_555 1_555
+O1BA H1BB 1_555 1_555
+O2BA H2BA 1_555 1_555
+O2BA H2BB 1_555 1_555
+N1 C9CA 1_555 1_555
+N0AA C2CA 1_555 1_555
+N0AA C2DA 1_555 1_555
+O3BA H3BA 1_555 1_555
+O3BA H3BB 1_555 1_555
+N1AA C5CA 1_555 1_555
+N1AA C1EA 1_555 1_555
+O4BA H4BA 1_555 1_555
+O4BA H4BB 1_555 1_555
+C2CA C3CA 1_555 1_555
+C2CA C8CA 1_555 1_555
+C4CA H4CA 1_555 1_555
+C4CA C0DA 1_555 1_555
+C4CA C2DA 1_555 1_555
+C5CA C3DA 1_555 1_555
+C5CA C5DA 1_555 1_555
+C6CA C5DA 1_555 1_555
+C6CA C2EA 1_555 1_555
+C7CA H7CA 1_555 1_555
+C7CA C9CA 1_555 1_555
+C7CA C7DA 1_555 1_555
+C8CA H8CA 1_555 1_555
+C8CA C0DA 1_555 1_555
+C9CA C3EA 1_555 1_555
+C0DA O0CA 1_555 1_555
+C1DA C2DA 1_555 1_555
+C1DA O8BA 1_555 1_555
+C3DA O5BA 1_555 1_555
+C5DA H5DA 1_555 1_555
+C6DA H6DA 1_555 1_555
+C6DA C7DA 1_555 1_555
+C8DA C1EA 1_555 1_555
+C1EA C2EA 1_555 1_555
+C2EA H2EA 1_555 1_555
+O6BA H6BA 1_555 1_555
+O6BA H6BB 1_555 1_555
+O7BA H7BA 1_555 1_555
+O7BA H7BB 1_555 1_555
+O0CA H0CA 1_555 1_555
+C29 C44 1_555 1_555
+C29 O4 1_555 1_555
+
+#END

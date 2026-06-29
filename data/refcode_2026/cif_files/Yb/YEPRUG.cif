@@ -1,0 +1,102 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_YEPRUG
+_chemical_formula_moiety         'C18 H32 O2 Yb1'
+_chemical_name_systematic        
+bis(\h^5^-2,4-Dimethylpentadienyl)-(1,2-dimethoxyethane)-ytterbium(ii)
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/n'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2yn'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2-z
+3 -x,-y,-z
+4 1/2+x,1/2-y,1/2+z
+_cell_length_a                   8.671(1)
+_cell_length_b                   14.721(1)
+_cell_length_c                   15.204(2)
+_cell_angle_alpha                90
+_cell_angle_beta                 97.74(1)
+_cell_angle_gamma                90
+_cell_volume                     1923.05
+_exptl_crystal_colour            'dark red'
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Yb1 Yb 0.00874(2) 0.18376(1) 0.20028(1)
+C1 C 0.1606(6) 0.2936(4) 0.3306(4)
+C2 C 0.0221(6) 0.3367(3) 0.3048(3)
+C3 C -0.0431(6) 0.3636(3) 0.2175(3)
+C4 C 0.0218(6) 0.3587(3) 0.1372(3)
+C5 C 0.1634(7) 0.3257(4) 0.1226(4)
+C6 C -0.0795(7) 0.3561(4) 0.3770(4)
+C7 C -0.0892(9) 0.3881(5) 0.0557(4)
+C8 C -0.2791(7) 0.1316(5) 0.1146(4)
+C9 C -0.3070(6) 0.1697(4) 0.1939(4)
+C10 C -0.2406(6) 0.1470(4) 0.2804(4)
+C11 C -0.1337(6) 0.0747(4) 0.3099(4)
+C12 C -0.0717(8) 0.0115(4) 0.2599(5)
+C13 C -0.4200(7) 0.2490(5) 0.1879(6)
+C14 C -0.079(1) 0.0780(6) 0.4091(5)
+C15 C 0.0220(8) 0.1318(5) -0.0203(4)
+O1 O 0.0852(4) 0.1036(3) 0.0673(2)
+C16 C 0.2489(6) 0.0858(4) 0.0732(4)
+C17 C 0.3024(6) 0.0459(4) 0.1629(4)
+O2 O 0.2659(4) 0.1098(2) 0.2284(2)
+C18 C 0.3351(7) 0.0833(4) 0.3162(4)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Yb1 C1 1_555 1_555
+C1 C2 1_555 1_555
+C2 Yb1 1_555 1_555
+C3 Yb1 1_555 1_555
+C4 Yb1 1_555 1_555
+C5 Yb1 1_555 1_555
+C6 C2 1_555 1_555
+C7 C4 1_555 1_555
+C8 Yb1 1_555 1_555
+C9 Yb1 1_555 1_555
+C10 Yb1 1_555 1_555
+C11 Yb1 1_555 1_555
+C12 Yb1 1_555 1_555
+C13 C9 1_555 1_555
+C14 C11 1_555 1_555
+C15 O1 1_555 1_555
+O1 Yb1 1_555 1_555
+C16 O1 1_555 1_555
+C17 C16 1_555 1_555
+O2 Yb1 1_555 1_555
+C18 O2 1_555 1_555
+C2 C3 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C8 C9 1_555 1_555
+C9 C10 1_555 1_555
+C10 C11 1_555 1_555
+C11 C12 1_555 1_555
+C17 O2 1_555 1_555
+
+#END

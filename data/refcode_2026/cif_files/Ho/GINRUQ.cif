@@ -1,0 +1,127 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_GINRUQ
+_chemical_formula_moiety         'C8 H20 Cl2 Ho1 O6 1+,Cl1 1-'
+_chemical_name_systematic        
+"(12-Crown-4-O,O',O'',O''')-diaqua-dichloro-holmium chloride"
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/m'
+_symmetry_Int_Tables_number      11
+_space_group_name_Hall           '-P 2yb'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,-z
+3 -x,-y,-z
+4 x,1/2-y,z
+_cell_length_a                   7.401(4)
+_cell_length_b                   8.708(2)
+_cell_length_c                   11.798(4)
+_cell_angle_alpha                90
+_cell_angle_beta                 95.51(5)
+_cell_angle_gamma                90
+_cell_volume                     756.843
+_exptl_crystal_colour            peach
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Ho1 Ho -0.00005(5) 0.2500 0.21495(3)
+Cl1 Cl 0.2835(3) 0.2500 0.3629(2)
+Cl2 Cl 0.0480(3) 0.2500 -0.0076(2)
+O1 O -0.1269(5) 0.0980(4) 0.3613(3)
+O2 O -0.2686(5) 0.0958(4) 0.1461(3)
+O3 O 0.1202(5) 0.0099(4) 0.1795(3)
+C1 C -0.114(2) 0.192(1) 0.4708(9)
+C2 C -0.276(2) 0.009(1) 0.3496(9)
+C3 C -0.283(2) -0.041(1) 0.2254(8)
+C4 C -0.434(2) 0.155(1) 0.117(1)
+H1 H 0.180 -0.082 0.214
+H2 H 0.062 -0.054 0.111
+H4 H -0.171 0.136 0.527
+H5 H -0.263 -0.078 0.399
+H6 H -0.381 0.065 0.364
+H7 H -0.395 -0.091 0.205
+H8 H -0.186 -0.110 0.217
+H9 H -0.548 0.106 0.063
+H10 H -0.534 0.191 0.179
+O1C O -0.1269(5) 0.4020(4) 0.3613(3)
+O2C O -0.2686(5) 0.4042(4) 0.1461(3)
+O3C O 0.1202(5) 0.4901(4) 0.1795(3)
+C1C C -0.114(2) 0.308(1) 0.4708(9)
+C4C C -0.434(2) 0.345(1) 0.117(1)
+C2C C -0.276(2) 0.491(1) 0.3496(9)
+C3C C -0.283(2) 0.541(1) 0.2254(8)
+H1C H 0.180 0.582 0.214
+H2C H 0.062 0.554 0.111
+H4C H -0.171 0.364 0.527
+H9C H -0.548 0.394 0.063
+H10C H -0.534 0.309 0.179
+H5C H -0.263 0.578 0.399
+H6C H -0.381 0.435 0.364
+H7C H -0.395 0.591 0.205
+H8C H -0.186 0.610 0.217
+Cl3 Cl 0.3361(3) 0.7500 0.2901(2)
+H3? H 0.009 0.210 0.497
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Ho1 Cl1 1_555 1_555
+Cl2 Ho1 1_555 1_555
+O1 Ho1 1_555 1_555
+O2 Ho1 1_555 1_555
+O3 Ho1 1_555 1_555
+C1 O1 1_555 1_555
+C2 O1 1_555 1_555
+C3 O2 1_555 1_555
+C4 O2 1_555 1_555
+H1 O3 1_555 1_555
+H2 O3 1_555 1_555
+H4 C1 1_555 1_555
+H5 C2 1_555 1_555
+H6 C2 1_555 1_555
+H7 C3 1_555 1_555
+H8 C3 1_555 1_555
+H9 C4 1_555 1_555
+H10 C4 1_555 1_555
+O1C Ho1 1_555 1_555
+O2C Ho1 1_555 1_555
+O3C Ho1 1_555 1_555
+C1C C1 1_555 1_555
+C4C C4 1_555 1_555
+C2C O1C 1_555 1_555
+C3C O2C 1_555 1_555
+H1C O3C 1_555 1_555
+H2C O3C 1_555 1_555
+H4C C1C 1_555 1_555
+H9C C4C 1_555 1_555
+H10C C4C 1_555 1_555
+H5C C2C 1_555 1_555
+H6C C2C 1_555 1_555
+H7C C3C 1_555 1_555
+H8C C3C 1_555 1_555
+C2 C3 1_555 1_555
+O1C C1C 1_555 1_555
+O2C C4C 1_555 1_555
+C2C C3C 1_555 1_555
+
+#END

@@ -1,0 +1,137 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_FAKKAG
+_chemical_formula_moiety         '(C10 H12 Gd1 N1 O11)n'
+_chemical_name_systematic        
+catena-((\m-2,2'-(1,2-phenylenebis(oxy))diacetato)-diaqua-nitrato-gadolinium)
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/c'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2ybc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,1/2-z
+3 -x,-y,-z
+4 x,1/2-y,1/2+z
+_cell_length_a                   15.3506(2)
+_cell_length_b                   6.0766(1)
+_cell_length_c                   16.5527(2)
+_cell_angle_alpha                90
+_cell_angle_beta                 115.057(2)
+_cell_angle_gamma                90
+_cell_volume                     1398.71
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       block
+_cell_formula_units_Z            4
+_exptl_crystal_recrystallization_method 'solvothermal conditions'
+_exptl_crystal_preparation       ', Magnetic properties'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Gd1 Gd 0.15030(2) 0.95415(2) 0.40418(2)
+O1 O 0.06745(9) 1.1980(2) 0.28489(9)
+O2 O 0.01520(9) 1.3387(2) 0.14809(9)
+O3 O 0.23301(9) 1.0994(2) 0.29562(9)
+O4 O 0.31127(8) 0.8011(2) 0.41464(9)
+O5 O 0.17988(10) 0.5705(2) 0.43966(10)
+O6 O 0.26213(9) 0.2574(2) 0.45982(9)
+O7 O 0.25410(10) 0.9125(2) 0.56757(9)
+O8 O 0.10907(9) 0.8062(2) 0.53442(9)
+O9 O 0.22132(11) 0.7544(3) 0.66874(9)
+N1 N 0.19479(11) 0.8230(3) 0.59179(11)
+C1 C 0.07881(12) 1.2582(3) 0.21719(12)
+C2 C 0.17886(12) 1.2358(3) 0.22101(12)
+H2A H 0.1755 1.1683 0.1653
+H2B H 0.2095 1.3823 0.2281
+C3 C 0.32888(12) 1.0673(3) 0.31855(12)
+C4 C 0.38345(13) 1.1812(3) 0.28374(13)
+H4 H 0.3547 1.2919 0.2399
+C5 C 0.48110(13) 1.1318(3) 0.31377(14)
+H5 H 0.5190 1.2101 0.2905
+C6 C 0.52301(13) 0.9694(3) 0.37717(14)
+H6 H 0.5893 0.9358 0.3969
+C7 C 0.46791(12) 0.8552(3) 0.41212(13)
+H7 H 0.4965 0.7438 0.4557
+C8 C 0.37152(12) 0.9047(3) 0.38306(12)
+C9 C 0.33963(13) 0.5831(3) 0.45001(14)
+H9A H 0.3902 0.5923 0.5118
+H9B H 0.3662 0.5025 0.4135
+C10 C 0.25289(13) 0.4612(3) 0.44910(12)
+O10W O 0.07492(10) 1.2295(2) 0.45969(10)
+O11W O 0.11821(10) 0.7412(2) 0.27009(10)
+H110 H 0.090(2) 1.355(5) 0.4519(19)
+H111 H 0.062(2) 0.718(5) 0.2421(19)
+H210 H 0.023(2) 1.226(5) 0.4607(19)
+H211 H 0.143(2) 0.760(5) 0.2317(19)
+Gd1_2 Gd 0.15030(2) -0.04585(2) 0.40418(2)
+Gd1_3 Gd -0.15030(2) 1.45415(2) 0.09582(2)
+O2_2 O -0.01520(9) 0.8387(2) 0.35191(9)
+O6_2 O 0.26213(9) 1.2574(2) 0.45982(9)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Gd1 O1 1_555 1_555
+Gd1 O3 1_555 1_555
+Gd1 O4 1_555 1_555
+Gd1 O5 1_555 1_555
+Gd1 O7 1_555 1_555
+Gd1 O8 1_555 1_555
+Gd1 O10W 1_555 1_555
+Gd1 O11W 1_555 1_555
+Gd1 O2_2 1_555 1_555
+Gd1 O6_2 1_555 1_555
+O1 C1 1_555 1_555
+O2 C1 1_555 1_555
+O2 Gd1_3 1_555 1_555
+O3 C2 1_555 1_555
+O3 C3 1_555 1_555
+O4 C8 1_555 1_555
+O4 C9 1_555 1_555
+O5 C10 1_555 1_555
+O6 C10 1_555 1_555
+O6 Gd1_2 1_555 1_555
+O7 N1 1_555 1_555
+O8 N1 1_555 1_555
+O9 N1 1_555 1_555
+C1 C2 1_555 1_555
+C2 H2A 1_555 1_555
+C2 H2B 1_555 1_555
+C3 C4 1_555 1_555
+C3 C8 1_555 1_555
+C4 H4 1_555 1_555
+C4 C5 1_555 1_555
+C5 H5 1_555 1_555
+C5 C6 1_555 1_555
+C6 H6 1_555 1_555
+C6 C7 1_555 1_555
+C7 H7 1_555 1_555
+C7 C8 1_555 1_555
+C9 H9A 1_555 1_555
+C9 H9B 1_555 1_555
+C9 C10 1_555 1_555
+O10W H110 1_555 1_555
+O10W H210 1_555 1_555
+O11W H111 1_555 1_555
+O11W H211 1_555 1_555
+
+#END

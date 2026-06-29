@@ -1,0 +1,117 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_YODRIS
+_chemical_formula_moiety         'C12 H30 Li1 O6,C42 H46 N2 Nd1,0.5(C4 H10 O2)'
+_chemical_name_systematic        
+"tris(1,2-Dimethoxyethane-O,O')-lithium bis(\h^5^-t-butyl-cyclopentadienyl)-bis(diphenylamino)-neodymium dimethoxyethane solvate"
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   12.735
+_cell_length_b                   13.344
+_cell_length_c                   16.864
+_cell_angle_alpha                94.73
+_cell_angle_beta                 90.94
+_cell_angle_gamma                92.13
+_cell_volume                     2853.52
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Nd1 Nd 0.2065(1) 0.2599(1) 0.2100(1)
+N1 N 0.3962(3) 0.2329(3) 0.2287(2)
+C1 C 0.2110(3) 0.4449(3) 0.2375(2)
+C2 C 0.4624(4) 0.2799(4) 0.1755(3)
+C3 C 0.5552(4) 0.2366(4) 0.1484(3)
+C4 C 0.6125(5) 0.2809(5) 0.0902(4)
+C5 C 0.5803(5) 0.3662(5) 0.0594(3)
+C6 C 0.4920(4) 0.4101(4) 0.0872(3)
+C7 C 0.4345(4) 0.3693(4) 0.1462(3)
+C8 C 0.4438(4) 0.1874(4) 0.2914(3)
+C9 C 0.4097(4) 0.0949(4) 0.3126(4)
+C10 C 0.4510(5) 0.0554(5) 0.3799(4)
+C11 C 0.5287(5) 0.1067(6) 0.4266(4)
+C12 C 0.5655(5) 0.1956(5) 0.4043(4)
+C13 C 0.5254(4) 0.2364(4) 0.3382(3)
+C14 C 0.2014(4) 0.1277(4) 0.0664(3)
+C15 C 0.0983(4) 0.1581(4) 0.0784(3)
+C16 C 0.0943(4) 0.2611(4) 0.0693(3)
+C17 C 0.1967(4) 0.2948(4) 0.0521(3)
+C18 C 0.2610(4) 0.2135(4) 0.0502(3)
+C19 C 0.2364(5) 0.0198(4) 0.0591(3)
+C20 C 0.3524(6) 0.0145(6) 0.0714(6)
+C21 C 0.2049(8) -0.0289(6) -0.0222(5)
+C22 C 0.1862(10) -0.0391(6) 0.1217(6)
+Li1 Li 0.7264(8) 0.7466(8) 0.2630(6)
+O1 O 0.7124(3) 0.5985(3) 0.2085(3)
+O2 O 0.6005(4) 0.6784(4) 0.3250(3)
+O3 O 0.6259(3) 0.8080(3) 0.1710(3)
+O4 O 0.6973(4) 0.8964(3) 0.3101(3)
+O5 O 0.8721(3) 0.7763(3) 0.2095(2)
+O6 O 0.8437(4) 0.7224(4) 0.3543(2)
+O7 O 0.0985(10) 0.9218(9) 0.4684(7)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Nd1 N1 1_555 1_555
+N1 C2 1_555 1_555
+C1 Nd1 1_555 1_555
+C2 C3 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C5 C6 1_555 1_555
+C6 C7 1_555 1_555
+C7 C2 1_555 1_555
+C8 N1 1_555 1_555
+C9 C8 1_555 1_555
+C10 C9 1_555 1_555
+C11 C10 1_555 1_555
+C12 C11 1_555 1_555
+C13 C8 1_555 1_555
+C14 Nd1 1_555 1_555
+C15 Nd1 1_555 1_555
+C16 Nd1 1_555 1_555
+C17 Nd1 1_555 1_555
+C18 Nd1 1_555 1_555
+C19 C14 1_555 1_555
+C20 C19 1_555 1_555
+C21 C19 1_555 1_555
+C22 C19 1_555 1_555
+Li1 O1 1_555 1_555
+O2 Li1 1_555 1_555
+O3 Li1 1_555 1_555
+O4 Li1 1_555 1_555
+O5 Li1 1_555 1_555
+O6 Li1 1_555 1_555
+C12 C13 1_555 1_555
+C14 C15 1_555 1_555
+C14 C18 1_555 1_555
+C15 C16 1_555 1_555
+C16 C17 1_555 1_555
+C17 C18 1_555 1_555
+
+#END

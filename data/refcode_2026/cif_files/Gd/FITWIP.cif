@@ -1,0 +1,138 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_FITWIP
+_chemical_formula_moiety         '(C1 H6 N1 1+)n,n(C8 H4 Cl8 Gd1 O8 1-)'
+_chemical_name_systematic        
+"catena-[Methylammonium (\m~2~-dichloroacetato-O,O,O')-bis(\m~2~-dichloroacetato-O,O')-(dichloroacetato-O)-gadolinium(iii)]"
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   8.115(3)
+_cell_length_b                   12.284(4)
+_cell_length_c                   12.289(5)
+_cell_angle_alpha                62.43(4)
+_cell_angle_beta                 87.67(4)
+_cell_angle_gamma                84.48(4)
+_cell_volume                     1080.87
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       cubic
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Gd1 Gd 0.22975(4) 0.56866(3) 0.48839(3)
+O1 O 0.0047(7) 0.5451(5) 0.3762(5)
+O2 O -0.1026(8) 0.4158(5) 0.3291(5)
+C1 C -0.0015(10) 0.4942(7) 0.3064(7)
+C2 C 0.1121(13) 0.5323(8) 0.1968(7)
+H1 H 0.2199 0.5438 0.2212
+Cl1 Cl 0.0269(4) 0.6760(3) 0.0817(2)
+Cl2 Cl 0.1408(4) 0.4232(3) 0.1423(3)
+O3 O 0.4287(7) 0.6786(5) 0.5195(6)
+O4 O 0.6928(8) 0.5981(5) 0.5534(6)
+C3 C 0.5813(11) 0.6841(7) 0.5150(7)
+C4 C 0.6497(12) 0.8114(8) 0.4537(9)
+H2 H 0.7597 0.8059 0.4200
+Cl3 Cl 0.5177(4) 0.9192(2) 0.3310(3)
+Cl4 Cl 0.6688(5) 0.8620(3) 0.5648(4)
+O5 O 0.3565(7) 0.6595(5) 0.2938(5)
+O6 O 0.6227(8) 0.5868(5) 0.3424(6)
+C5 C 0.5038(11) 0.6451(7) 0.2697(7)
+C6 C 0.5602(14) 0.7052(10) 0.1330(8)
+H3 H 0.6761 0.7226 0.1297
+Cl5 Cl 0.5450(6) 0.5946(4) 0.0811(4)
+Cl6 Cl 0.4404(5) 0.8418(3) 0.0422(3)
+O7 O 0.0905(8) 0.7609(4) 0.4056(6)
+O8 O 0.0609(12) 0.9439(6) 0.3999(6)
+C7 C 0.0842(11) 0.8759(7) 0.3514(8)
+C8 C 0.0964(13) 0.9314(9) 0.2123(8)
+H4 H 0.1670 0.8752 0.1905
+Cl7 Cl 0.1788(5) 1.0769(3) 0.1474(3)
+Cl8 Cl -0.1074(5) 0.9493(4) 0.1542(3)
+Gd1A Gd -0.22975(4) 0.43134(3) 0.51161(3)
+Gd1A_2 Gd 0.77025(4) 0.43134(3) 0.51161(3)
+O1A O -0.0047(7) 0.4549(5) 0.6238(5)
+O2A O 0.1026(8) 0.5842(5) 0.6709(5)
+O4A O 0.3072(8) 0.4019(5) 0.4466(6)
+O6A O 0.3773(8) 0.4132(5) 0.6576(6)
+N1 N 0.8976(15) 0.1787(8) 0.3400(8)
+H5 H 0.9591 0.1160 0.3351
+H6 H 0.9486 0.2465 0.3169
+H7 H 0.8622 0.1499 0.4237
+C9 C 0.7518(18) 0.2085(13) 0.2642(15)
+H8 H 0.7048 0.1339 0.2796
+H9 H 0.7817 0.2515 0.1793
+H10 H 0.6720 0.2599 0.2835
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Gd1 O1 1_555 1_555
+O1 C1 1_555 1_555
+O2 C1 1_555 1_555
+C1 C2 1_555 1_555
+C2 H1 1_555 1_555
+Cl1 C2 1_555 1_555
+Cl2 C2 1_555 1_555
+O3 Gd1 1_555 1_555
+O4 C3 1_555 1_555
+C3 O3 1_555 1_555
+C4 C3 1_555 1_555
+H2 C4 1_555 1_555
+Cl3 C4 1_555 1_555
+Cl4 C4 1_555 1_555
+O5 Gd1 1_555 1_555
+O6 C5 1_555 1_555
+C5 O5 1_555 1_555
+C6 C5 1_555 1_555
+H3 C6 1_555 1_555
+Cl5 C6 1_555 1_555
+Cl6 C6 1_555 1_555
+O7 Gd1 1_555 1_555
+O8 C7 1_555 1_555
+C7 O7 1_555 1_555
+C8 C7 1_555 1_555
+H4 C8 1_555 1_555
+Cl7 C8 1_555 1_555
+Cl8 C8 1_555 1_555
+N1 H5 1_555 1_555
+H6 N1 1_555 1_555
+H7 N1 1_555 1_555
+C9 N1 1_555 1_555
+H8 C9 1_555 1_555
+H9 C9 1_555 1_555
+H10 C9 1_555 1_555
+Gd1A O1 1_555 1_555
+Gd1A_2 O4 1_555 1_555
+O1A Gd1 1_555 1_555
+O2A Gd1 1_555 1_555
+O4A Gd1 1_555 1_555
+O6A Gd1 1_555 1_555
+O2 Gd1A 1_555 1_555
+O6 Gd1A_2 1_555 1_555
+Gd1A O1A 1_555 1_555
+
+#END

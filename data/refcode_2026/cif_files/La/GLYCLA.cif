@@ -1,0 +1,97 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_GLYCLA
+_chemical_name_common            catena(tris(Glycollato)-lanthanum(iii))
+_chemical_formula_moiety         '(C6 H9 La1 O9)n'
+_chemical_name_systematic        catena(tris(Hydroxyacetato)-lanthanum(iii))
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P n 21 a'
+_symmetry_Int_Tables_number      33
+_space_group_name_Hall           'P -2ac -2n'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2+z
+3 1/2+x,y,1/2-z
+4 -x,1/2+y,-z
+_cell_length_a                   10.384(5)
+_cell_length_b                   11.564(4)
+_cell_length_c                   7.975(2)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     957.643
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+C1 C 0.27220 0.21830 0.20830
+C2 C 0.40440 0.23210 0.25930
+C3 C 0.46720 0.00560 0.85270
+C4 C 0.33760 0.02440 0.92770
+C5 C 0.25600 -0.21940 0.20280
+C6 C 0.40460 -0.22390 0.22720
+La1 La 0.29120 0.00000 0.49310
+O1 O 0.19970 0.13640 0.27500
+O2 O 0.20920 0.29960 0.12710
+O3 O 0.45400 0.13140 0.34280
+O4 O 0.47840 0.00720 0.69500
+O5 O 0.55990 0.01350 0.95380
+O6 O 0.24120 0.01580 0.81070
+O7 O 0.20410 -0.12730 0.25040
+O8 O 0.21800 -0.28950 0.09960
+O9 O 0.44870 -0.12220 0.31480
+O2A O 0.29080 -0.20040 0.62710
+La1A La 0.20880 0.50000 -0.00690
+O5B O 0.05990 0.01350 0.54620
+O8A O 0.28200 0.21050 0.59960
+La1B La 0.79120 0.00000 1.00690
+La1A_2 La 0.20880 -0.50000 -0.00690
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+C1 C2 1_555 1_555
+C2 O3 1_555 1_555
+C3 C4 1_555 1_555
+C4 O6 1_555 1_555
+C5 C6 1_555 1_555
+C6 O9 1_555 1_555
+La1 O1 1_555 1_555
+O1 C1 1_555 1_555
+O2 C1 1_555 1_555
+O3 La1 1_555 1_555
+O4 C3 1_555 1_555
+O5 C3 1_555 1_555
+O6 La1 1_555 1_555
+O7 C5 1_555 1_555
+O8 C5 1_555 1_555
+O9 La1 1_555 1_555
+O2A La1 1_555 1_555
+La1A O2 1_555 1_555
+O5B La1 1_555 1_555
+O8A La1 1_555 1_555
+La1B O5 1_555 1_555
+La1A_2 O8 1_555 1_555
+La1 O4 1_555 1_555
+La1 O7 1_555 1_555
+
+#END

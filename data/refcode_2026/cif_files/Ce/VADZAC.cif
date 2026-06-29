@@ -1,0 +1,103 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_VADZAC
+_chemical_formula_moiety         '(C2 H10 N2 2+)0.5n,n(H3 Ce1 O9 P1 S1 1-)'
+_chemical_name_systematic        
+'catena-(hemikis(Ethylenediammonium) (\m~4~-phosphato)-(\m~2~-hydrogensulfato)-aqua-cerium(iii))'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/a'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2yab'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2+x,1/2-y,z
+3 -x,-y,-z
+4 1/2-x,1/2+y,-z
+_cell_length_a                   12.999(5)
+_cell_length_b                   7.150(4)
+_cell_length_c                   9.212(5)
+_cell_angle_alpha                90
+_cell_angle_beta                 95.33(4)
+_cell_angle_gamma                90
+_cell_volume                     852.488
+_exptl_crystal_description       prismatic
+_cell_formula_units_Z            3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Ce1 Ce 0.33074(1) 0.24622(2) 0.45320(2)
+S1 S 0.28571(6) 0.07490(10) 0.82576(8)
+P1 P 0.08032(6) 0.23998(9) 0.4671(1)
+O(1) O 0.1508(2) 0.4088(3) 0.4815(3)
+O(2) O 0.1533(2) 0.0773(3) 0.4562(3)
+O(3) O 0.0057(3) 0.2564(4) 0.3309(5)
+O(4) O 0.0131(2) 0.2220(4) 0.5870(4)
+O(5) O 0.3044(2) 0.2212(3) 0.7152(3)
+O(6) O 0.2454(2) 0.1696(4) 0.9503(3)
+O(7) O 0.3822(2) -0.0218(4) 0.8708(4)
+O(8) O 0.2078(2) -0.0585(4) 0.7597(3)
+O(9) O 0.3061(3) 0.0503(4) 0.2274(3)
+Ce Ce -0.16926(1) 0.25378(2) 0.45320(2)
+Ce_2 Ce 0.16926(1) -0.25378(2) 0.54680(2)
+Ce_3 Ce 0.16926(1) 0.74622(2) 0.54680(2)
+O(1)_2 O 0.3492(2) -0.0912(3) 0.5185(3)
+O(2)_2 O 0.3467(2) 0.5773(3) 0.5438(3)
+O(3)_2 O 0.5057(3) 0.2436(4) 0.3309(5)
+O(4)_2 O 0.5131(2) 0.2780(4) 0.5870(4)
+O(8)_2 O 0.2922(2) 0.4415(4) 0.2403(3)
+N1 N -0.0300(4) -0.2233(6) 1.1015(7)
+C1 C 0.0315(4) -0.0819(8) 1.0232(7)
+N2 N 0.0300(4) 0.2233(6) 0.8985(7)
+C2 C -0.0315(4) 0.0819(8) 0.9768(7)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Ce1 O(1) 1_555 1_555
+Ce1 O(2) 1_555 1_555
+Ce1 O(5) 1_555 1_555
+Ce1 O(9) 1_555 1_555
+Ce1 O(1)_2 1_555 1_555
+Ce1 O(2)_2 1_555 1_555
+Ce1 O(3)_2 1_555 1_555
+Ce1 O(4)_2 1_555 1_555
+Ce1 O(8)_2 1_555 1_555
+S1 O(5) 1_555 1_555
+S1 O(6) 1_555 1_555
+S1 O(7) 1_555 1_555
+S1 O(8) 1_555 1_555
+P1 O(1) 1_555 1_555
+P1 O(2) 1_555 1_555
+P1 O(3) 1_555 1_555
+P1 O(4) 1_555 1_555
+O(1) Ce_3 1_555 1_555
+O(2) Ce_2 1_555 1_555
+O(3) Ce 1_555 1_555
+O(4) Ce 1_555 1_555
+O(8) Ce_2 1_555 1_555
+Ce_2 O(1)_2 1_555 1_555
+Ce_3 O(2)_2 1_555 1_555
+N1 C1 1_555 1_555
+C1 C2 1_555 1_555
+N2 C2 1_555 1_555
+
+#END

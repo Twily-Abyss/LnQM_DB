@@ -1,0 +1,101 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_MOPWUJ
+_chemical_formula_moiety         '(C6 H19 N3 O8 Yb1 3+)n,3n(Cl1 1-),n(H2 O1)'
+_chemical_name_systematic        
+'catena-(tris(\m~2~-Glycinato)-diaqua-ytterbium trichloride monohydrate)'
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P 21 21 21'
+_symmetry_Int_Tables_number      19
+_space_group_name_Hall           'P 2ac 2ab'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,-y,1/2+z
+3 1/2+x,1/2-y,-z
+4 -x,1/2+y,1/2-z
+_cell_length_a                   4.7492(9)
+_cell_length_b                   11.917(2)
+_cell_length_c                   30.716(6)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     1738.41
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Yb1 Yb 0.5240(1) 0.6634(1) 0.8773(1)
+O1 O 0.4373(3) 0.6798(1) 0.9552(1)
+O2 O 0.6007(3) 0.5081(1) 0.8280(1)
+O4 O 0.2711(2) 0.6783(1) 0.8112(1)
+O5 O -0.1794(2) 0.7297(1) 0.8253(1)
+O6 O 0.8537(2) 0.7817(1) 0.9116(1)
+O7 O 1.2703(3) 0.8303(1) 0.8849(1)
+O8 O 0.7224(2) 0.5068(1) 0.9136(1)
+O9 O 1.1311(3) 0.5626(1) 0.8893(1)
+N1 N -0.3261(3) 0.7551(1) 0.7438(1)
+N2 N 1.1036(4) 1.0371(1) 0.8635(1)
+N3 N 0.9145(3) 0.3050(1) 0.9420(1)
+C1 C 0.0351(3) 0.7129(1) 0.8016(1)
+C2 C -0.0330(4) 0.7306(2) 0.7522(1)
+C3 C 1.0198(3) 0.8502(1) 0.8938(1)
+C4 C 0.8963(4) 0.9615(1) 0.8820(1)
+C5 C 0.9981(3) 0.4884(1) 0.9094(1)
+C6 C 1.1201(4) 0.3872(1) 0.9257(1)
+O5_2 O 0.8206(2) 0.7297(1) 0.8253(1)
+O7_2 O 0.2703(3) 0.8303(1) 0.8849(1)
+O9_2 O 0.1311(3) 0.5626(1) 0.8893(1)
+Yb1_2 Yb -0.4760(1) 0.6634(1) 0.8773(1)
+Yb1_3 Yb 1.5240(1) 0.6634(1) 0.8773(1)
+Cl1 Cl -0.4564(2) 0.4911(1) 0.7248(1)
+Cl2 Cl 1.3544(1) 0.1185(1) 0.9587(1)
+Cl3 Cl -0.6499 0.7452(1) 0.6500(1)
+O3 O -0.0517(3) 0.6187(1) 0.9990(1)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Yb1 O1 1_555 1_555
+O2 Yb1 1_555 1_555
+O4 Yb1 1_555 1_555
+O5 C1 1_555 1_555
+O6 Yb1 1_555 1_555
+O7 C3 1_555 1_555
+O8 Yb1 1_555 1_555
+O9 C5 1_555 1_555
+N1 C2 1_555 1_555
+N2 C4 1_555 1_555
+N3 C6 1_555 1_555
+C1 O4 1_555 1_555
+C2 C1 1_555 1_555
+C3 O6 1_555 1_555
+C4 C3 1_555 1_555
+C5 O8 1_555 1_555
+C6 C5 1_555 1_555
+O5_2 Yb1 1_555 1_555
+O7_2 Yb1 1_555 1_555
+O9_2 Yb1 1_555 1_555
+Yb1_2 O5 1_555 1_555
+Yb1_3 O7 1_555 1_555
+O9 Yb1_3 1_555 1_555
+
+#END

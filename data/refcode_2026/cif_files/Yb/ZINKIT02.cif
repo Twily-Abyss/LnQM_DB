@@ -1,0 +1,75 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_ZINKIT02
+_chemical_formula_moiety         '2(H4 B1 1-),Yb1 2+'
+_chemical_name_systematic        'ytterbium bis(tetrahydridoborate)'
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P b c a'
+_symmetry_Int_Tables_number      61
+_space_group_name_Hall           '-P 2ac 2ab'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2+x,1/2-y,-z
+3 -x,1/2+y,1/2-z
+4 1/2-x,-y,1/2+z
+5 -x,-y,-z
+6 1/2-x,1/2+y,z
+7 x,1/2-y,1/2+z
+8 1/2+x,y,1/2-z
+_cell_length_a                   7.5114(6)
+_cell_length_b                   13.2247(12)
+_cell_length_c                   8.3950(7)
+_cell_angle_alpha                90.00000
+_cell_angle_beta                 90.00000
+_cell_angle_gamma                90.00000
+_cell_volume                     833.926
+_cell_formula_units_Z            8
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_thermal_displace_type
+Yb1 Yb 0.86340 0.12750 0.12400 0.0319 Uiso
+B2 B 0.52210 0.22960 0.10090 0.0345 Uiso
+H5 H 0.52000 0.22300 -0.03100 0.0367 Uiso
+H6 H 0.64800 0.26000 0.14100 0.0367 Uiso
+H7 H 0.41500 0.28100 0.14200 0.0367 Uiso
+H8 H 0.50500 0.15200 0.15200 0.0367 Uiso
+B1 B 1.17400 -0.00330 0.15720 0.0345 Uiso
+H1 H 1.21800 -0.00600 0.28000 0.0367 Uiso
+H2 H 1.26700 -0.04500 0.08600 0.0367 Uiso
+H3 H 1.17000 0.07800 0.11400 0.0367 Uiso
+H4 H 1.03900 -0.03900 0.14900 0.0367 Uiso
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+B2 H5 1_555 1_555
+B2 H6 1_555 1_555
+B2 H7 1_555 1_555
+B2 H8 1_555 1_555
+B1 H1 1_555 1_555
+B1 H2 1_555 1_555
+B1 H3 1_555 1_555
+B1 H4 1_555 1_555
+
+#END

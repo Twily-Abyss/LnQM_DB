@@ -1,0 +1,146 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_FIHDIJ
+_chemical_formula_moiety         'C12 H28 Cl1 O8 Sm1 2+,2(Cl1 1-),2(H2 O1)'
+_chemical_name_systematic        
+'Chloro-diaqua-(18-crown-6)-samarium dichloride dihydrate'
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P 21 21 21'
+_symmetry_Int_Tables_number      19
+_space_group_name_Hall           'P 2ac 2ab'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2+x,1/2-y,-z
+3 -x,1/2+y,1/2-z
+4 1/2-x,-y,1/2+z
+_cell_length_a                   7.421(1)
+_cell_length_b                   15.942(3)
+_cell_length_c                   18.929(5)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     2239.41
+_exptl_crystal_colour            colorless
+_chemical_melting_point          66-68deg.C
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Sm1 Sm -1.08190(7) -0.43135(3) -0.36332(3)
+Cl1 Cl -0.8995(5) -0.3400(2) -0.4581(2)
+O1 O -0.878(1) -0.5230(5) -0.2864(4)
+O2 O -0.893(1) -0.5411(5) -0.4256(5)
+O3 O -1.190(1) -0.4891(1) -0.4810(5)
+O4 O -1.374(1) -0.3739(5) -0.4090(4)
+O5 O -1.143(1) -0.2793(5) -0.3294(4)
+O6 O -0.858(1) -0.3575(5) -0.2794(4)
+O7 O -1.245(1) -0.4227(5) -0.2526(4)
+O8 O -1.254(1) -0.5615(5) -0.3429(4)
+C1 C -0.748(2) -0.573(1) -0.3190(8)
+C2 C -0.814(2) -0.605(1) -0.3882(8)
+C3 C -0.905(4) -0.548(1) -0.503(1)
+C4 C -1.101(4) -0.558(2) -0.514(1)
+C5 C -1.360(3) -0.472(1) -0.506(1)
+C6 C -1.410(3) -0.393(1) -0.4827(8)
+C7 C -1.433(2) -0.2960(7) -0.3793(7)
+C8 C -1.278(2) -0.2365(7) -0.3726(7)
+C9 C -0.985(2) -0.2264(7) -0.3132(6)
+C10 C -0.876(2) -0.2702(7) -0.2571(6)
+C11 C -0.747(2) -0.4023(8) -0.2315(8)
+C12 C -0.828(2) -0.4862(9) -0.2208(7)
+H1 H -0.708 -0.617 -0.288
+H2 H -0.649 -0.537 -0.330
+H3 H -0.718 -0.628 -0.415
+H4 H -0.901 -0.647 -0.378
+H5 H -1.448 -0.512 -0.491
+H6 H -1.351 -0.472 -0.556
+H7 H -1.535 -0.387 -0.490
+H8 H -1.348 -0.351 -0.509
+H9 H -1.483 -0.306 -0.334
+H10 H -1.521 -0.272 -0.409
+H11 H -1.231 -0.223 -0.418
+H12 H -1.315 -0.187 -0.349
+H13 H -1.023 -0.174 -0.296
+H14 H -0.915 -0.218 -0.355
+H15 H -0.761 -0.245 -0.253
+H16 H -0.936 -0.267 -0.213
+H17 H -0.739 -0.373 -0.188
+H18 H -0.629 -0.409 -0.251
+H19 H -0.744 -0.522 -0.198
+H20 H -0.932 -0.480 -0.192
+Cl2 Cl -1.3646(4) -0.5840(2) -0.1882(2)
+Cl3 Cl -1.3593(5) -0.7271(2) -0.4127(2)
+O9 O -1.287(1) -0.3017(5) -0.1579(4)
+O10 O -1.492(1) -0.6782(6) -0.5635(5)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Sm1 Cl1 1_555 1_555
+O1 Sm1 1_555 1_555
+O2 Sm1 1_555 1_555
+O3 Sm1 1_555 1_555
+O4 Sm1 1_555 1_555
+O5 Sm1 1_555 1_555
+O6 Sm1 1_555 1_555
+O7 Sm1 1_555 1_555
+O8 Sm1 1_555 1_555
+C1 O1 1_555 1_555
+C2 O2 1_555 1_555
+C3 O2 1_555 1_555
+C4 O3 1_555 1_555
+C5 O3 1_555 1_555
+C6 O4 1_555 1_555
+C7 O4 1_555 1_555
+C8 O5 1_555 1_555
+C9 O5 1_555 1_555
+C10 O6 1_555 1_555
+C11 O6 1_555 1_555
+C12 O1 1_555 1_555
+H1 C1 1_555 1_555
+H2 C1 1_555 1_555
+H3 C2 1_555 1_555
+H4 C2 1_555 1_555
+H5 C5 1_555 1_555
+H6 C5 1_555 1_555
+H7 C6 1_555 1_555
+H8 C6 1_555 1_555
+H9 C7 1_555 1_555
+H10 C7 1_555 1_555
+H11 C8 1_555 1_555
+H12 C8 1_555 1_555
+H13 C9 1_555 1_555
+H14 C9 1_555 1_555
+H15 C10 1_555 1_555
+H16 C10 1_555 1_555
+H17 C11 1_555 1_555
+H18 C11 1_555 1_555
+H19 C12 1_555 1_555
+H20 C12 1_555 1_555
+C1 C2 1_555 1_555
+C3 C4 1_555 1_555
+C5 C6 1_555 1_555
+C7 C8 1_555 1_555
+C9 C10 1_555 1_555
+C11 C12 1_555 1_555
+
+#END

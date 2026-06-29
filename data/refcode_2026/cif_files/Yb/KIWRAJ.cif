@@ -1,0 +1,100 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_KIWRAJ
+_chemical_formula_moiety         'C20 H28 B2 N4 Yb1,2(C5 H5 N1)'
+_chemical_name_systematic        
+'Tetrapyridyl-diborohydride-ytterbium pyridine solvate'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'C 2/m'
+_symmetry_Int_Tables_number      12
+_space_group_name_Hall           '-C 2y'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2+x,1/2+y,z
+3 -x,y,-z
+4 1/2-x,1/2+y,-z
+5 -x,-y,-z
+6 1/2-x,1/2-y,-z
+7 x,-y,z
+8 1/2+x,1/2-y,z
+_cell_length_a                   15.511(2)
+_cell_length_b                   11.594(1)
+_cell_length_c                   11.649(2)
+_cell_angle_alpha                90
+_cell_angle_beta                 131.73(1)
+_cell_angle_gamma                90
+_cell_volume                     1563.4
+_exptl_crystal_colour            violet
+_cell_formula_units_Z            2
+_chemical_properties_physical    'Air- and moisture-sensitive'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Yb1 Yb 0.0000 0.00000 0.0000
+B1 B 0.0000 0.23322(4) 0.0000
+N1 N 0.1653(3) 0.00000 -0.0002(3)
+N2 N -0.1482(3) 0.00000 -0.2966(4)
+B1D B 0.0000 -0.23322(4) 0.0000
+N1D N -0.1653(3) 0.00000 0.0002(3)
+N2D N 0.1482(3) 0.00000 0.2966(4)
+C1? C 0.2493(4) 0.0785(6) 0.0769(6)
+C2? C 0.3389(5) 0.0815(6) 0.0800(7)
+C3? C 0.3442(3) 0.00000 0.0001(4)
+C4? C 0.2586(5) -0.0813(6) -0.0802(6)
+C5? C 0.1725(5) -0.0784(6) -0.0770(5)
+C6? C -0.1529(6) 0.0842(8) -0.3771(8)
+C7? C -0.2309(7) 0.086(1) -0.5367(8)
+C8? C -0.3084(6) 0.00000 -0.6162(6)
+C9? C -0.3062(7) -0.085(1) -0.537(1)
+C10? C -0.2246(6) -0.0844(8) -0.3771(8)
+H1? H 0.2468 0.1357 0.1329
+H2? H 0.3966 0.1394 0.1368
+H3? H 0.4056 0.000 0.000
+H4? H 0.2593 -0.1391 -0.1374
+H5? H 0.1139 -0.1357 -0.1330
+H6? H -0.1002 0.1466 -0.3299
+H7? H -0.2295 0.1473 -0.5895
+H8? H -0.3632 0.000 -0.7253
+H9? H -0.6303 -0.1468 -0.5899
+H10? H -0.2235 -0.1466 -0.3231
+N3? N 0.1037(8) 0.250(1) 0.7076(9)
+C11? C 0.0281(8) 0.333(1) 0.6361(8)
+C12? C -0.0486(7) 0.3312(8) 0.4785(9)
+C13? C -0.0490(6) 0.2499(6) 0.4025(5)
+C14? C 0.0276(7) 0.1690(7) 0.4788(8)
+C15? C 0.1096(9) 0.166(1) 0.6358(9)
+H11? H 0.0264 0.3927 0.6907
+H12? H -0.1037 0.3916 0.4233
+H13? H 0.0274 0.1087 0.4233
+H14? H 0.1653 0.1070 0.6900
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Yb1 B1 1_555 1_555
+N1 Yb1 1_555 1_555
+N2 Yb1 1_555 1_555
+B1D Yb1 1_555 1_555
+N1D Yb1 1_555 1_555
+N2D Yb1 1_555 1_555
+
+#END

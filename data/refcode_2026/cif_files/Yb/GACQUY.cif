@@ -1,0 +1,134 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_GACQUY
+_chemical_formula_moiety         '(C22 H26 O6 Ru2 Yb1)n'
+_chemical_name_systematic        
+catena-(bis(\m~2~-carbonyl)-dicarbonyl-bis(\h^5^-cyclopentadienyl)-bis(tetrahydrofuran)-di-ruthenium-ytterbium)
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/n'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2yn'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2-z
+3 -x,-y,-z
+4 1/2+x,1/2-y,1/2+z
+_cell_length_a                   11.186(2)
+_cell_length_b                   10.212(2)
+_cell_length_c                   20.574(4)
+_cell_angle_alpha                90
+_cell_angle_beta                 102.47(3)
+_cell_angle_gamma                90
+_cell_volume                     2294.75
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_thermal_displace_type
+Yb1 Yb 0.02665(7) 0.75554(8) 0.43234(4) 0.0273 Uiso
+Ru1 Ru -0.09126(12) 0.99195(13) 0.64391(6) 0.0248 Uiso
+Ru2 Ru -0.26808(16) 0.36409(18) 0.48151(8) 0.0433 Uiso
+O1 O 0.1667(15) 1.0185(17) 0.7209(8) 0.0580 Uiso
+C1 C -0.2990(19) 0.996(2) 0.6166(10) 0.0460 Uiso
+C2 C -0.1962(18) 1.0643(19) 0.7195(9) 0.0380 Uiso
+C3 C -0.2026(18) 0.926(2) 0.7179(10) 0.0410 Uiso
+C4 C -0.2632(19) 0.886(2) 0.6567(10) 0.0460 Uiso
+C5 C -0.2582(19) 1.110(2) 0.6555(10) 0.0440 Uiso
+C6 C 0.0643(17) 1.011(2) 0.6879(9) 0.0380 Uiso
+O2 O 0.0046(11) 0.6000(13) 0.3437(6) 0.0360 Uiso
+C7 C -0.264(2) 0.234(3) 0.3916(13) 0.0670 Uiso
+C8 C 0.011(2) 0.634(2) 0.2756(11) 0.0530 Uiso
+C9 C -0.362(2) 0.319(3) 0.3727(13) 0.0640 Uiso
+C10 C -0.003(2) 0.457(3) 0.3500(13) 0.0630 Uiso
+C11 C -0.286(3) 0.154(3) 0.4440(16) 0.0830 Uiso
+O3 O -0.3051(16) 0.4657(18) 0.6125(9) 0.0670 Uiso
+C12 C -0.2910(19) 0.425(2) 0.5592(10) 0.0460 Uiso
+C13 C -0.0197(18) 0.511(2) 0.2367(10) 0.0430 Uiso
+C14 C -0.445(3) 0.303(3) 0.4118(15) 0.0790 Uiso
+C15 C 0.008(3) 0.405(4) 0.2854(18) 0.1000 Uiso
+C16 C -0.396(3) 0.192(4) 0.4583(17) 0.0920 Uiso
+O4 O -0.201(2) 0.786(2) 0.3925(12) 0.1010 Uiso
+C17 C -0.276(3) 0.707(3) 0.3455(15) 0.0790 Uiso
+C18 C -0.399(2) 0.699(3) 0.3725(12) 0.0590 Uiso
+C19 C -0.391(4) 0.792(5) 0.422(2) 0.1260 Uiso
+O5 O -0.0973(14) 0.5862(16) 0.4783(7) 0.0550 Uiso
+C20 C -0.1629(18) 0.497(2) 0.4808(10) 0.0430 Uiso
+O6 O -0.0072(13) 0.8678(15) 0.5301(7) 0.0500 Uiso
+C21 C -0.0420(17) 0.9230(19) 0.5736(9) 0.0360 Uiso
+C22 C -0.277(7) 0.813(8) 0.446(4) 0.2200 Uiso
+Yb1B Yb -0.02665(7) 1.24446(8) 0.56766(4) 0.0273 Uiso
+Yb1B_2 Yb -0.02665(7) 0.24446(8) 0.56766(4) 0.0273 Uiso
+Ru1B Ru 0.09126(12) 1.00805(13) 0.35609(6) 0.0248 Uiso
+Ru2B Ru 0.26808(16) 0.63591(18) 0.51849(8) 0.0433 Uiso
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Yb1 O2 1_555 1_555
+Ru1 C1 1_555 1_555
+Ru2 C7 1_555 1_555
+O1 C6 1_555 1_555
+C1 C4 1_555 1_555
+C2 Ru1 1_555 1_555
+C3 Ru1 1_555 1_555
+C4 Ru1 1_555 1_555
+C5 Ru1 1_555 1_555
+C6 Ru1 1_555 1_555
+O2 C8 1_555 1_555
+C7 C9 1_555 1_555
+C8 C13 1_555 1_555
+C9 Ru2 1_555 1_555
+C10 O2 1_555 1_555
+C11 Ru2 1_555 1_555
+O3 C12 1_555 1_555
+C12 Ru2 1_555 1_555
+C13 C15 1_555 1_555
+C14 Ru2 1_555 1_555
+C15 C10 1_555 1_555
+C16 Ru2 1_555 1_555
+O4 Yb1 1_555 1_555
+C17 O4 1_555 1_555
+C18 C17 1_555 1_555
+C19 C18 1_555 1_555
+O5 Yb1 1_555 1_555
+C20 Ru2 1_555 1_555
+O6 Yb1 1_555 1_555
+C21 Ru1 1_555 1_555
+C22 O4 1_555 1_555
+Yb1B Ru1 1_555 1_555
+Yb1B_2 Ru2 1_555 1_555
+Ru1B Yb1 1_555 1_555
+Ru2B Yb1 1_555 1_555
+C1 C5 1_555 1_555
+C2 C3 1_555 1_555
+C2 C5 1_555 1_555
+C3 C4 1_555 1_555
+C7 C11 1_555 1_555
+C9 C14 1_555 1_555
+C11 C16 1_555 1_555
+C14 C16 1_555 1_555
+C19 C22 1_555 1_555
+O5 C20 1_555 1_555
+O6 C21 1_555 1_555
+
+#END

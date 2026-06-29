@@ -1,0 +1,132 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_BAWLAM
+_chemical_formula_moiety         'C20 H30 Cl2 Yb1 1-,C8 H20 Li1 O2 1+'
+_chemical_name_systematic        
+'Dichloro-bis(\h^5^-pentamethyl-cyclopentadienyl)-ytterbium bis(diethyl ether)-lithium'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'C 2/c'
+_symmetry_Int_Tables_number      15
+_space_group_name_Hall           '-C 2yc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2+x,1/2+y,z
+3 -x,y,1/2-z
+4 1/2-x,1/2+y,1/2-z
+5 -x,-y,-z
+6 1/2-x,1/2-y,-z
+7 x,-y,1/2+z
+8 1/2+x,1/2-y,1/2+z
+_cell_length_a                   16.170(2)
+_cell_length_b                   13.774(2)
+_cell_length_c                   13.998(2)
+_cell_angle_alpha                90
+_cell_angle_beta                 90.91(1)
+_cell_angle_gamma                90
+_cell_volume                     3117.32
+_exptl_crystal_colour            black
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Yb1 Yb 0.00000 0.23281 0.25000
+Cl1 Cl -0.01088 0.37053 0.12418
+C1 C 0.15750 0.24970 0.20630
+C2 C 0.12500 0.17480 0.14760
+C3 C 0.10510 0.09430 0.20540
+C4 C 0.12420 0.12080 0.30260
+C5 C 0.15750 0.21620 0.30210
+C6 C 0.19410 0.34380 0.17270
+C7 C 0.11810 0.17680 0.03910
+C8 C 0.08610 -0.00730 0.16860
+C9 C 0.12320 0.05310 0.38810
+C10 C 0.19630 0.26770 0.38640
+Cl1B Cl 0.01088 0.37053 0.37582
+C1B C -0.15750 0.24970 0.29370
+C2B C -0.12500 0.17480 0.35240
+C3B C -0.10510 0.09430 0.29460
+C4B C -0.12420 0.12080 0.19740
+C5B C -0.15750 0.21620 0.19790
+C6B C -0.19410 0.34380 0.32730
+C7B C -0.11810 0.17680 0.46090
+C8B C -0.08610 -0.00730 0.33140
+C9B C -0.12320 0.05310 0.11190
+C10B C -0.19630 0.26770 0.11360
+O1 O 0.09380 0.57480 0.23130
+C11 C 0.16210 0.60890 0.28700
+C12 C 0.15730 0.57040 0.38700
+C13 C 0.09400 0.61290 0.13450
+C14 C 0.06300 0.71780 0.13010
+Li1 Li 0.00000 0.48730 0.25000
+O1B O -0.09380 0.57480 0.26870
+C11B C -0.16210 0.60890 0.21300
+C13B C -0.09400 0.61290 0.36550
+C12B C -0.15730 0.57040 0.11300
+C14B C -0.06300 0.71780 0.36990
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Yb1 Cl1 1_555 1_555
+O1 C11 1_555 1_555
+C1 Yb1 1_555 1_555
+C2 Yb1 1_555 1_555
+C3 Yb1 1_555 1_555
+C4 Yb1 1_555 1_555
+C5 Yb1 1_555 1_555
+C6 C1 1_555 1_555
+C7 C2 1_555 1_555
+C8 C3 1_555 1_555
+C9 C4 1_555 1_555
+C10 C5 1_555 1_555
+C11 C12 1_555 1_555
+C13 O1 1_555 1_555
+C14 C13 1_555 1_555
+Li1 O1 1_555 1_555
+Cl1B Yb1 1_555 1_555
+C1B Yb1 1_555 1_555
+C2B Yb1 1_555 1_555
+C3B Yb1 1_555 1_555
+C4B Yb1 1_555 1_555
+C5B Yb1 1_555 1_555
+C6B C1B 1_555 1_555
+C7B C2B 1_555 1_555
+C8B C3B 1_555 1_555
+C9B C4B 1_555 1_555
+C10B C5B 1_555 1_555
+O1B Li1 1_555 1_555
+C11B O1B 1_555 1_555
+C13B O1B 1_555 1_555
+C12B C11B 1_555 1_555
+C14B C13B 1_555 1_555
+C1 C2 1_555 1_555
+C1 C5 1_555 1_555
+C2 C3 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C1B C2B 1_555 1_555
+C1B C5B 1_555 1_555
+C2B C3B 1_555 1_555
+C3B C4B 1_555 1_555
+C4B C5B 1_555 1_555
+
+#END

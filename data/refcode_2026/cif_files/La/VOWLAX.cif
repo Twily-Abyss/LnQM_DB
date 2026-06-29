@@ -1,0 +1,153 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_VOWLAX
+_chemical_name_common            IISERP-MOF25
+_chemical_formula_moiety         
+'(C11 H12 La1 N1 O8)n,3n(C3 H7 N1 O1),4n(H2 O1)'
+_chemical_name_systematic        
+"catena-((\m-2,2'-((4-carboxylatophenyl)azanediyl)diacetato)-diaqua-lanthanum dimethylformamide solvate tetrahydrate)"
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'C 2/c'
+_symmetry_Int_Tables_number      15
+_space_group_name_Hall           '-C 2yc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,y,1/2-z
+3 1/2+x,1/2+y,z
+4 1/2-x,1/2+y,1/2-z
+5 -x,-y,-z
+6 x,-y,1/2+z
+7 1/2-x,1/2-y,-z
+8 1/2+x,1/2-y,1/2+z
+_cell_length_a                   9.9422(7)
+_cell_length_b                   20.9667(14)
+_cell_length_c                   8.9413(6)
+_cell_angle_alpha                90
+_cell_angle_beta                 115.090(3)
+_cell_angle_gamma                90
+_cell_volume                     1687.99
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       Plate
+_cell_formula_units_Z            4
+_exptl_crystal_recrystallization_method Solvothermal
+_exptl_crystal_preparation       Luminescent
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+La1 La 0.000000 0.48632(2) 0.250000
+O2 O 0.1449(4) 0.51502(17) 0.5534(5)
+O1 O 0.6089(4) 0.90087(17) 0.7449(5)
+O3 O 0.2725(5) 0.5447(2) 0.8117(5)
+N1 N 0.500000 0.6005(3) 0.750000
+O100 O -0.0603(7) 0.3846(2) 0.0780(6)
+H10A H -0.024939 0.345518 0.128662
+H10B H -0.117730 0.386536 -0.035392
+C1 C 0.500000 0.8719(3) 0.750000
+C7 C 0.2581(6) 0.5395(3) 0.6651(8)
+C5 C 0.500000 0.6654(3) 0.750000
+C4 C 0.6327(6) 0.7004(3) 0.8014(8)
+H4 H 0.722854 0.678845 0.839204
+C2 C 0.500000 0.8003(4) 0.750000
+C3 C 0.6317(6) 0.7660(3) 0.7969(7)
+H3 H 0.720622 0.787877 0.825587
+C6 C 0.3805(7) 0.5648(3) 0.6216(8)
+H6A H 0.424245 0.528903 0.589949
+H6B H 0.335189 0.592149 0.525592
+O5 O 0.8551(4) 0.51502(17) 0.9466(5)
+O6 O 0.3911(4) 0.90087(17) 0.7551(5)
+O7 O 0.7275(5) 0.5447(2) 0.6883(5)
+C8 C 0.7419(6) 0.5395(3) 0.8349(8)
+C9 C 0.3673(6) 0.7004(3) 0.6986(8)
+H7 H 0.277146 0.678845 0.660796
+C10 C 0.3683(6) 0.7660(3) 0.7031(7)
+H8 H 0.279378 0.787877 0.674413
+C11 C 0.6195(7) 0.5648(3) 0.8784(8)
+H9 H 0.575755 0.528903 0.910051
+H10 H 0.664811 0.592149 0.974408
+O8 O 0.0603(7) 0.3846(2) 0.4220(6)
+H11 H 0.024939 0.345518 0.371338
+H12 H 0.117730 0.386536 0.535392
+La1_2 La 1.000000 0.48632(2) 1.250000
+La1_3 La 0.000000 0.51368(2) 0.750000
+La1_4 La 1.000000 0.51368(2) 0.750000
+La1_5 La 0.500000 1.01368(2) 0.750000
+O5_2 O -0.1449(4) 0.51502(17) -0.0534(5)
+O2_2 O -0.1449(4) 0.48498(17) 0.4466(5)
+O2_3 O 0.1449(4) 0.48498(17) 0.0534(5)
+O1_2 O -0.1089(4) 0.59913(17) 0.2551(5)
+O1_3 O 0.1089(4) 0.59913(17) 0.2449(5)
+O3_2 O -0.2725(5) 0.4553(2) 0.1883(5)
+O3_3 O 0.2725(5) 0.4553(2) 0.3117(5)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+La1 O2 1_555 1_555
+La1 O100 1_555 1_555
+La1 O8 1_555 1_555
+La1 O5_2 1_555 1_555
+La1 O2_2 1_555 1_555
+La1 O2_3 1_555 1_555
+La1 O1_2 1_555 1_555
+La1 O1_3 1_555 1_555
+La1 O3_2 1_555 1_555
+La1 O3_3 1_555 1_555
+O2 C7 1_555 1_555
+O2 La1_3 1_555 1_555
+O1 C1 1_555 1_555
+O1 La1_5 1_555 1_555
+O3 C7 1_555 1_555
+O3 La1_3 1_555 1_555
+N1 C5 1_555 1_555
+N1 C6 1_555 1_555
+N1 C11 1_555 1_555
+O100 H10A 1_555 1_555
+O100 H10B 1_555 1_555
+C1 C2 1_555 1_555
+C1 O6 1_555 1_555
+C7 C6 1_555 1_555
+C5 C4 1_555 1_555
+C5 C9 1_555 1_555
+C4 H4 1_555 1_555
+C4 C3 1_555 1_555
+C2 C3 1_555 1_555
+C2 C10 1_555 1_555
+C3 H3 1_555 1_555
+C6 H6A 1_555 1_555
+C6 H6B 1_555 1_555
+O5 C8 1_555 1_555
+O5 La1_2 1_555 1_555
+O5 La1_4 1_555 1_555
+O6 La1_5 1_555 1_555
+O7 C8 1_555 1_555
+O7 La1_4 1_555 1_555
+C8 C11 1_555 1_555
+C9 H7 1_555 1_555
+C9 C10 1_555 1_555
+C10 H8 1_555 1_555
+C11 H9 1_555 1_555
+C11 H10 1_555 1_555
+O8 H11 1_555 1_555
+O8 H12 1_555 1_555
+La1_3 O2_2 1_555 1_555
+
+#END

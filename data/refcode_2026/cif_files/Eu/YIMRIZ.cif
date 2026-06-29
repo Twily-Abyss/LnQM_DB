@@ -1,0 +1,126 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_YIMRIZ
+_chemical_formula_moiety         '(C9 H5 Eu1 O7)n'
+_chemical_name_systematic        
+'catena-[(\m-benzene-1,3,5-tricarboxylato)-aqua-europium(iii) unknown solvate]'
+_symmetry_cell_setting           tetragonal
+_symmetry_space_group_name_H-M   'P 43 2 2'
+_symmetry_Int_Tables_number      95
+_space_group_name_Hall           'P 4cw 2c'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,1/2+z
+3 -y,x,3/4+z
+4 y,-x,1/4+z
+5 -x,y,-z
+6 x,-y,1/2-z
+7 y,x,1/4-z
+8 -y,-x,3/4-z
+_cell_length_a                   10.3017(4)
+_cell_length_b                   10.3017(4)
+_cell_length_c                   14.1981(8)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     1506.77
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       needle
+_cell_formula_units_Z            4
+_exptl_crystal_preparation       'Magnetic properties; desolvated MOF.'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Eu1 Eu -0.36330(6) 0.63670(6) 0.125000
+O10 O 0.4161(10) 0.4075(12) 0.4180(5)
+C12 C 0.2917(16) 0.500000 0.250000
+H12 H 0.381955 0.500002 0.250000
+C5 C 0.2278(13) 0.4728(14) 0.3315(7)
+C6 C 0.0953(14) 0.4671(16) 0.3321(8)
+H6 H 0.050637 0.441938 0.386012
+O7 O -0.1758(10) 0.5709(13) 0.1919(8)
+C8 C -0.1159(16) 0.500000 0.250000
+C9 C 0.0283(18) 0.500000 0.250000
+C10 C 0.3021(17) 0.4334(17) 0.4176(9)
+O9 O 0.2411(14) 0.4296(15) 0.4931(8)
+O8 O -0.1878(19) 0.8122(19) 0.125000
+H8B H -0.079260 0.800450 0.108800
+O5 O 0.4161(10) 0.5925(12) 0.0820(5)
+C7 C 0.2278(13) 0.5272(14) 0.1685(7)
+C11 C 0.0953(14) 0.5329(16) 0.1679(8)
+H4 H 0.050637 0.558062 0.113988
+O6 O -0.1758(10) 0.4291(13) 0.3081(8)
+C13 C 0.3021(17) 0.5666(17) 0.0824(9)
+O11 O 0.2411(14) 0.5704(15) 0.0069(8)
+H5 H -0.199550 0.920740 0.141200
+Eu1_2 Eu 0.63670(6) 0.63670(6) 0.125000
+Eu1_3 Eu 0.36330(6) 0.36330(6) 0.625000
+Eu1_4 Eu 0.36330(6) 0.63670(6) -0.125000
+Eu1_5 Eu -0.36330(6) 0.36330(6) 0.375000
+Eu1_6 Eu 0.63670(6) 0.36330(6) 0.375000
+O10_2 O -0.4075(12) 0.4161(10) 0.1680(5)
+O5_2 O -0.5839(10) 0.5925(12) 0.0820(5)
+O7_2 O -0.4291(13) 0.8242(10) 0.0581(8)
+O9_2 O -0.2411(14) 0.5704(15) -0.0069(8)
+O9_3 O -0.4296(15) 0.7589(14) 0.2569(8)
+H8A? H -0.080480 0.802560 0.109290
+O3? O -0.192(4) 0.776(4) 0.046(3)
+H3A? H -0.150620 0.851230 0.061400
+H3B? H -0.159720 0.754990 -0.030200
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Eu1 O7 1_555 1_555
+Eu1 O8 1_555 1_555
+Eu1 O10_2 1_555 1_555
+Eu1 O5_2 1_555 1_555
+Eu1 O7_2 1_555 1_555
+Eu1 O9_2 1_555 1_555
+Eu1 O9_3 1_555 1_555
+O10 C10 1_555 1_555
+O10 Eu1_6 1_555 1_555
+C12 H12 1_555 1_555
+C12 C5 1_555 1_555
+C12 C7 1_555 1_555
+C5 C6 1_555 1_555
+C5 C10 1_555 1_555
+C6 H6 1_555 1_555
+C6 C9 1_555 1_555
+O7 C8 1_555 1_555
+C8 C9 1_555 1_555
+C8 O6 1_555 1_555
+C9 C11 1_555 1_555
+C10 O9 1_555 1_555
+O9 Eu1_3 1_555 1_555
+O8 H8B 1_555 1_555
+O8 H5 1_555 1_555
+O5 C13 1_555 1_555
+O5 Eu1_2 1_555 1_555
+C7 C11 1_555 1_555
+C7 C13 1_555 1_555
+C11 H4 1_555 1_555
+O6 Eu1_5 1_555 1_555
+C13 O11 1_555 1_555
+O11 Eu1_4 1_555 1_555
+
+#END

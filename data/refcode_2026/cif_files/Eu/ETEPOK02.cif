@@ -1,0 +1,75 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_ETEPOK02
+_chemical_formula_moiety         '2(H4 B1 1-),Eu1 2+'
+_chemical_name_systematic        'europium bis(tetrahydridoborate)'
+_symmetry_cell_setting           tetragonal
+_symmetry_space_group_name_H-M   'P 41 21 2'
+_symmetry_Int_Tables_number      92
+_space_group_name_Hall           'P 4abw 2nw'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-y,1/2+x,1/4+z
+3 -x,-y,1/2+z
+4 1/2+y,1/2-x,3/4+z
+5 y,x,-z
+6 1/2+x,1/2-y,3/4-z
+7 -y,-x,1/2-z
+8 1/2-x,1/2+y,1/4-z
+_cell_length_a                   5.4091(6)
+_cell_length_b                   5.4091(6)
+_cell_length_c                   11.6201(17)
+_cell_angle_alpha                90.00000
+_cell_angle_beta                 90.00000
+_cell_angle_gamma                90.00000
+_cell_volume                     339.985
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_thermal_displace_type
+B2 B 0.94010 0.42490 0.36480 0.0633 Uiso
+H3 H 1.09980 0.41640 0.41990 0.0633 Uiso
+H4 H 0.95900 0.58450 0.31010 0.0633 Uiso
+H5 H 0.93110 0.25500 0.31590 0.0633 Uiso
+H6 H 0.77050 0.44360 0.41330 0.0633 Uiso
+Eu1 Eu 0.9373(16) -0.0624(16) 0.50000 0.0260 Uiso
+B3 B 1.42490 -0.05990 0.63520 0.0633 Uiso
+H7 H 1.41640 0.09980 0.58010 0.0633 Uiso
+H8 H 1.58450 -0.04100 0.68990 0.0633 Uiso
+H9 H 1.25500 -0.06890 0.68410 0.0633 Uiso
+H10 H 1.44360 -0.22950 0.58670 0.0633 Uiso
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+B2 H3 1_555 1_555
+B2 H4 1_555 1_555
+B2 H5 1_555 1_555
+B2 H6 1_555 1_555
+B3 H7 1_555 1_555
+B3 H8 1_555 1_555
+B3 H9 1_555 1_555
+B3 H10 1_555 1_555
+
+#END

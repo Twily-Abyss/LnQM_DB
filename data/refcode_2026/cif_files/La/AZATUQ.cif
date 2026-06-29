@@ -1,0 +1,135 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_AZATUQ
+_chemical_formula_moiety         'C14 H42 La1 N1 O10 S7 2+,Hg1 I4 2-'
+_chemical_name_systematic        
+"heptakis(Dimethyl sulfoxide)-(nitrato-O,O')-lanthanium(iii) tetraiodo-mercurate(ii)"
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/c'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2ybc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,1/2-z
+3 -x,-y,-z
+4 x,1/2-y,1/2+z
+_cell_length_a                   17.823(3)
+_cell_length_b                   13.898(2)
+_cell_length_c                   18.971(3)
+_cell_angle_alpha                90
+_cell_angle_beta                 112.37(1)
+_cell_angle_gamma                90
+_cell_volume                     4345.56
+_exptl_crystal_colour            'light yellow'
+_exptl_crystal_description       needle
+_cell_formula_units_Z            4
+_exptl_crystal_recrystallization_method 'water/ dimethyl sulfoxide'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Hg1 Hg -0.1799(1) 0.7162(1) 0.1182(1)
+I1 I -0.0829(1) 0.5524(1) 0.1652(1)
+I2 I -0.1556(1) 0.8342(1) 0.2424(1)
+I3 I -0.1347(1) 0.7999(1) 0.0073(1)
+I4 I -0.3453(1) 0.6770(1) 0.0523(1)
+La1 La 0.2972(1) 0.7777(1) 0.1315(1)
+S1 S 0.1880(5) 0.5522(5) 0.0528(5)
+O1 O 0.2137(7) 0.6286(7) 0.1093(7)
+C1 C 0.2545(14) 0.4571(16) 0.0777(18)
+C2 C 0.1048(12) 0.4916(16) 0.0674(13)
+S3 S 0.1197(5) 0.8166(7) -0.0554(5)
+O2 O 0.1692(9) 0.8196(13) 0.0220(10)
+C3 C 0.0543(17) 0.9214(19) -0.0709(19)
+C4 C 0.0467(17) 0.7299(19) -0.0730(19)
+S5 S 0.4941(5) 0.8981(7) 0.2114(6)
+O3 O 0.4459(8) 0.8116(11) 0.1836(11)
+C5 C 0.5911(15) 0.8653(19) 0.2040(20)
+C6 C 0.5160(20) 0.9180(30) 0.3090(17)
+S7 S 0.3078(11) 0.9904(6) 0.0197(6)
+C7 C 0.2950(20) 1.0000(20) -0.0690(19)
+C8 C 0.3920(40) 1.0660(40) 0.0570(30)
+O4 O 0.3343(10) 0.8915(8) 0.0467(9)
+S9 S 0.2699(7) 1.0024(6) 0.2297(5)
+O5 O 0.3058(8) 0.9395(8) 0.1871(8)
+C9 C 0.1680(20) 1.0270(30) 0.1620(30)
+C10 C 0.3160(20) 1.1167(18) 0.2320(30)
+S11 S 0.3280(4) 0.7142(5) -0.0437(4)
+O6 O 0.3258(10) 0.6856(9) 0.0339(8)
+C11 C 0.2990(20) 0.6150(20) -0.1021(19)
+C12 C 0.4220(40) 0.7010(40) -0.0080(30)
+S13 S 0.1160(3) 0.7357(3) 0.1781(3)
+O7 O 0.1875(6) 0.7977(8) 0.1842(7)
+C13 C 0.0576(14) 0.8087(18) 0.2174(18)
+C14 C 0.0726(16) 0.6130(17) 0.1594(14)
+N1 N 0.3903(11) 0.6555(13) 0.2770(12)
+O8 O 0.4252(12) 0.6107(15) 0.3324(10)
+O9 O 0.3523(9) 0.7311(11) 0.2767(8)
+O10 O 0.3846(8) 0.6282(8) 0.2123(10)
+S2? S 0.2097(6) 0.5285(7) 0.1219(7)
+S4? S 0.0884(6) 0.8264(11) -0.0065(7)
+S6? S 0.5237(8) 0.8039(13) 0.2298(11)
+S8? S 0.3575(15) 0.9590(20) 0.0154(15)
+S10? S 0.2645(17) 1.0260(20) 0.1581(17)
+S12? S 0.3660(30) 0.6380(40) 0.0020(30)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Hg1 I1 1_555 1_555
+I2 Hg1 1_555 1_555
+I3 Hg1 1_555 1_555
+I4 Hg1 1_555 1_555
+La1 O1 1_555 1_555
+S1 O1 1_555 1_555
+C1 S1 1_555 1_555
+C2 S1 1_555 1_555
+S3 O2 1_555 1_555
+O2 La1 1_555 1_555
+C3 S3 1_555 1_555
+C4 S3 1_555 1_555
+S5 O3 1_555 1_555
+O3 La1 1_555 1_555
+C5 S5 1_555 1_555
+C6 S5 1_555 1_555
+S7 C7 1_555 1_555
+C8 S7 1_555 1_555
+O4 La1 1_555 1_555
+S9 O5 1_555 1_555
+O5 La1 1_555 1_555
+C9 S9 1_555 1_555
+C10 S9 1_555 1_555
+S11 O6 1_555 1_555
+O6 La1 1_555 1_555
+C11 S11 1_555 1_555
+C12 S11 1_555 1_555
+S13 O7 1_555 1_555
+O7 La1 1_555 1_555
+C13 S13 1_555 1_555
+C14 S13 1_555 1_555
+N1 O8 1_555 1_555
+O9 La1 1_555 1_555
+O10 La1 1_555 1_555
+S7 O4 1_555 1_555
+N1 O9 1_555 1_555
+N1 O10 1_555 1_555
+
+#END

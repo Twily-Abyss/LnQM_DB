@@ -1,0 +1,103 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_ANUCOC
+_chemical_formula_moiety         '(C3 H4 Eu1 N4 O3)n'
+_chemical_name_systematic        
+catena-(bis(\m~3~-cyanato)-(\m~2~-urea)-europium)
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/c'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2ybc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,1/2-z
+3 -x,-y,-z
+4 x,1/2-y,1/2+z
+_cell_length_a                   7.8266(16)
+_cell_length_b                   7.1301(14)
+_cell_length_c                   12.916(3)
+_cell_angle_alpha                90
+_cell_angle_beta                 99.76(3)
+_cell_angle_gamma                90
+_cell_volume                     710.338
+_exptl_crystal_colour            yellow
+_exptl_crystal_description       platelet
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Eu1 Eu -0.00693(5) 0.23206(5) 0.81006(4)
+C1 C 0.1582(12) 0.3638(12) 1.0792(8)
+O1 O -0.2133(10) 0.1807(9) 0.9507(6)
+O2 O -0.2155(9) -0.0252(9) 0.7292(6)
+O3 O 0.1780(9) 0.2970(10) 0.9957(6)
+C2 C -0.1823(10) 0.1346(11) 1.0420(8)
+N1 N 0.1437(10) 0.4353(9) 1.1600(6)
+C3 C -0.3777(11) -0.0451(10) 0.7121(8)
+N2 N -0.4607(10) -0.0920(11) 0.6165(7)
+H1 H -0.4033 -0.1087 0.5661
+H2 H -0.5715 -0.1054 0.6054
+N3 N -0.1505(10) 0.0917(9) 1.1326(6)
+N4 N -0.4721(10) -0.0256(12) 0.7886(8)
+H3 H -0.4222 0.0012 0.8514
+H4 H -0.5828 -0.0399 0.7750
+Eu1A Eu 0.00693(5) -0.26794(5) 0.68994(4)
+Eu1C Eu -0.00693(5) 0.26794(5) 1.31006(4)
+Eu1B Eu 0.00693(5) 0.76794(5) 1.18994(4)
+Eu1B_2 Eu 0.00693(5) -0.23206(5) 1.18994(4)
+O2A O 0.2155(9) 0.4748(9) 0.7708(6)
+N1C N 0.1437(10) 0.0647(9) 0.6600(6)
+N1B N -0.1437(10) 0.5647(9) 0.8400(6)
+N3C N -0.1505(10) 0.4083(9) 0.6326(6)
+N3B N 0.1505(10) -0.0917(9) 0.8674(6)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Eu1 O1 1_555 1_555
+C1 O3 1_555 1_555
+O1 C2 1_555 1_555
+O2 Eu1 1_555 1_555
+O3 Eu1 1_555 1_555
+C2 N3 1_555 1_555
+N1 C1 1_555 1_555
+C3 O2 1_555 1_555
+N2 C3 1_555 1_555
+H1 N2 1_555 1_555
+H2 N2 1_555 1_555
+N3 Eu1C 1_555 1_555
+N4 C3 1_555 1_555
+H3 N4 1_555 1_555
+H4 N4 1_555 1_555
+Eu1A O2 1_555 1_555
+Eu1C N1 1_555 1_555
+Eu1B N1 1_555 1_555
+Eu1B_2 N3 1_555 1_555
+O2A Eu1 1_555 1_555
+N1C Eu1 1_555 1_555
+N1B Eu1 1_555 1_555
+N3C Eu1 1_555 1_555
+N3B Eu1 1_555 1_555
+Eu1A N1C 1_555 1_555
+Eu1A N3B 1_555 1_555
+
+#END

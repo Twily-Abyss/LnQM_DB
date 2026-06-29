@@ -1,0 +1,138 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_XAQPIO
+_chemical_formula_moiety         '(C8 H8 Na1 Nd1 O8 S2)n'
+_chemical_name_systematic        
+catena-(bis(\m~5~-Thioglycolato)-sodium-neodymium(iii))
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P c'
+_symmetry_Int_Tables_number      7
+_space_group_name_Hall           'P -2yc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 x,-y,1/2+z
+_cell_length_a                   9.5058(4)
+_cell_length_b                   7.323(1)
+_cell_length_c                   9.402(4)
+_cell_angle_alpha                90
+_cell_angle_beta                 97.71(2)
+_cell_angle_gamma                90
+_cell_volume                     648.566
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Nd1 Nd 0.0000 0.22255(6) 0.0000
+Na1 Na 0.0756(6) -0.2712(6) 0.0946(5)
+S1 S -0.3357(5) 0.2477(5) 0.0999(4)
+C1 C -0.312(1) 0.035(2) 0.196(2)
+C2 C -0.182(2) -0.070(3) 0.176(2)
+O1 O -0.124(1) -0.049(2) 0.066(1)
+O2 O -0.141(1) -0.189(1) 0.270(1)
+C3 C -0.287(2) 0.404(2) 0.246(2)
+C4 C -0.129(1) 0.417(2) 0.299(1)
+O3 O -0.0414(9) 0.370(1) 0.2188(9)
+O4 O -0.096(1) 0.477(1) 0.4214(9)
+S2 S 0.4083(4) 0.7355(5) -0.0087(4)
+C5 C 0.358(1) 0.537(2) -0.121(1)
+C6 C 0.238(1) 0.428(2) -0.079(1)
+O5 O 0.180(1) 0.313(1) -0.1644(9)
+O6 O 0.198(1) 0.456(1) 0.0420(9)
+C7 C 0.352(2) 0.925(2) -0.124(2)
+C8 C 0.197(2) 0.925(3) -0.182(2)
+O7 O 0.108(1) 0.948(2) -0.098(1)
+O8 O 0.168(1) 0.914(2) -0.312(1)
+H1 H -0.3082 0.0599 0.3014
+H2 H -0.3916 -0.0408 0.1713
+H3 H -0.3180 0.5233 0.2207
+H4 H -0.3316 0.3672 0.3296
+H5 H 0.3308 0.5797 -0.2151
+H6 H 0.4402 0.4599 -0.1196
+H7 H 0.3805 1.0381 -0.0703
+H8 H 0.4078 0.9229 -0.2023
+O4A O -0.096(1) -0.477(1) -0.0786(9)
+Nd1A Nd 0.0000 0.77745(6) -0.5000
+Na1A Na 0.0756(6) 0.2712(6) -0.4054(5)
+O6_2 O 0.198(1) -0.544(1) 0.0420(9)
+O5A O 0.180(1) -0.313(1) 0.3356(9)
+O2A O -0.141(1) 0.189(1) -0.230(1)
+O4A_2 O -0.096(1) 0.523(1) -0.0786(9)
+Na1_2 Na 0.0756(6) 0.7288(6) 0.0946(5)
+O7_2 O 0.108(1) -0.052(2) -0.098(1)
+O8A O 0.168(1) 0.086(2) 0.188(1)
+Nd1_2 Nd 0.0000 1.22255(6) 0.0000
+Nd1A_2 Nd 0.0000 -0.22255(6) 0.5000
+Nd1A_3 Nd 0.0000 0.77745(6) 0.5000
+Na1A_2 Na 0.0756(6) 0.2712(6) 0.5946(5)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Nd1 O1 1_555 1_555
+Na1 O1 1_555 1_555
+S1 C1 1_555 1_555
+C1 C2 1_555 1_555
+C2 O1 1_555 1_555
+O2 C2 1_555 1_555
+C3 S1 1_555 1_555
+C4 C3 1_555 1_555
+O3 Nd1 1_555 1_555
+O4 C4 1_555 1_555
+S2 C5 1_555 1_555
+C5 C6 1_555 1_555
+C6 O5 1_555 1_555
+O5 Nd1 1_555 1_555
+O6 Nd1 1_555 1_555
+C7 S2 1_555 1_555
+C8 C7 1_555 1_555
+O7 C8 1_555 1_555
+O8 C8 1_555 1_555
+H1 C1 1_555 1_555
+H2 C1 1_555 1_555
+H3 C3 1_555 1_555
+H4 C3 1_555 1_555
+H5 C5 1_555 1_555
+H6 C5 1_555 1_555
+H7 C7 1_555 1_555
+H8 C7 1_555 1_555
+O4A Na1 1_555 1_555
+Nd1A O8 1_555 1_555
+Na1A O5 1_555 1_555
+O6_2 Na1 1_555 1_555
+O5A Na1 1_555 1_555
+O2A Nd1 1_555 1_555
+O4A_2 Nd1 1_555 1_555
+Na1_2 O6 1_555 1_555
+O7_2 Nd1 1_555 1_555
+O8A Nd1 1_555 1_555
+Nd1_2 O7 1_555 1_555
+Nd1A_2 O2 1_555 1_555
+Nd1A_3 O4 1_555 1_555
+Na1A_2 O4 1_555 1_555
+Na1 O7_2 1_555 1_555
+C4 O3 1_555 1_555
+C6 O6 1_555 1_555
+O7 Na1_2 1_555 1_555
+O5A Nd1A_2 1_555 1_555
+O4A_2 Na1_2 1_555 1_555
+
+#END

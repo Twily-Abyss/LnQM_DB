@@ -1,0 +1,149 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_MTXPVE
+_chemical_formula_moiety         'C38 H67 Eu1 O7 S1'
+_chemical_name_systematic        
+'(3,3-Dimethylthietane 1-oxide)-tris(dipivalomethanato)-europium(iii)'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/n'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2yn'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2-z
+3 -x,-y,-z
+4 1/2+x,1/2-y,1/2+z
+_cell_length_a                   14.412(6)
+_cell_length_b                   20.23(1)
+_cell_length_c                   15.660(8)
+_cell_angle_alpha                90
+_cell_angle_beta                 98.55(3)
+_cell_angle_gamma                90
+_cell_volume                     4515.01
+_chemical_melting_point          141-2deg.C
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+C1 C 0.19470 0.00010 0.05350
+C2 C 0.71000 -0.15550 0.24780
+C3 C 0.52360 0.32220 0.06920
+C4 C 0.21830 0.18530 0.37840
+C5 C 0.34180 0.02450 0.00800
+C6 C 0.54510 -0.14730 0.25300
+C7 C 0.56150 0.20730 0.02910
+C8 C 0.86100 0.13840 0.32860
+C9 C 0.49090 0.29480 0.46700
+C10 C 0.67150 -0.00050 0.54790
+C11 C 0.21750 0.18520 0.28710
+C12 C 0.83070 0.08740 0.25520
+C13 C 0.55170 0.30730 0.40870
+C14 C 0.75670 0.04710 0.57130
+C15 C 0.28790 0.13140 0.26830
+C16 C 0.74110 0.05460 0.27530
+C17 C 0.54000 0.25530 0.33720
+C18 C 0.70830 0.10520 0.51700
+C19 C 0.26380 0.09240 0.18930
+C20 C 0.73150 -0.01450 0.27390
+C21 C 0.52510 0.27260 0.24420
+C22 C 0.78160 0.06380 0.66720
+C23 C 0.32690 0.04280 0.16030
+C24 C 0.64670 -0.04810 0.28960
+C25 C 0.51430 0.22610 0.17190
+C26 C 0.84340 0.01990 0.53420
+C27 C 0.30060 -0.00330 0.07870
+C28 C 0.63900 -0.12610 0.28910
+C29 C 0.49640 0.24890 0.07300
+C30 C 0.32210 -0.07310 0.10340
+C31 C 0.66060 -0.14840 0.37710
+C32 C 0.39730 0.23510 0.04560
+C33 C 0.12050 0.16760 0.24750
+C34 C 0.90430 0.03800 0.24590
+C35 C 0.53740 0.37660 0.36910
+C36 C 0.24780 0.24790 0.25440
+C37 C 0.80320 0.13030 0.17130
+C38 C 0.65240 0.29880 0.45280
+Eu1 Eu 0.51510 0.09000 0.29850
+O1 O 0.52780 0.06630 0.45020
+O2 O 0.36540 0.12650 0.31440
+O3 O 0.67440 0.09360 0.28890
+O4 O 0.54690 0.19420 0.36190
+O5 O 0.40960 0.03210 0.19920
+O6 O 0.57220 -0.01930 0.30650
+O7 O 0.50940 0.16280 0.18350
+S1 S 0.59290 0.07250 0.53240
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+C1 C27 1_555 1_555
+C2 C28 1_555 1_555
+C3 C29 1_555 1_555
+C4 C11 1_555 1_555
+C5 C27 1_555 1_555
+C6 C28 1_555 1_555
+C7 C29 1_555 1_555
+C8 C12 1_555 1_555
+C9 C13 1_555 1_555
+C10 C14 1_555 1_555
+C11 C15 1_555 1_555
+C12 C16 1_555 1_555
+C13 C17 1_555 1_555
+C14 C18 1_555 1_555
+C15 C19 1_555 1_555
+C16 C20 1_555 1_555
+C17 C21 1_555 1_555
+C18 S1 1_555 1_555
+C19 C23 1_555 1_555
+C20 C24 1_555 1_555
+C21 C25 1_555 1_555
+C22 C14 1_555 1_555
+C23 C27 1_555 1_555
+C24 C28 1_555 1_555
+C25 C29 1_555 1_555
+C26 C14 1_555 1_555
+C27 C30 1_555 1_555
+C28 C31 1_555 1_555
+C29 C32 1_555 1_555
+C33 C11 1_555 1_555
+C34 C12 1_555 1_555
+C35 C13 1_555 1_555
+C36 C11 1_555 1_555
+C37 C12 1_555 1_555
+C38 C13 1_555 1_555
+Eu1 O1 1_555 1_555
+O1 S1 1_555 1_555
+O2 C15 1_555 1_555
+O3 C16 1_555 1_555
+O4 C17 1_555 1_555
+O5 C23 1_555 1_555
+O6 C24 1_555 1_555
+O7 C25 1_555 1_555
+S1 C10 1_555 1_555
+Eu1 O2 1_555 1_555
+Eu1 O3 1_555 1_555
+Eu1 O4 1_555 1_555
+Eu1 O5 1_555 1_555
+Eu1 O6 1_555 1_555
+Eu1 O7 1_555 1_555
+
+#END

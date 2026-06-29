@@ -1,0 +1,167 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_HAMZIE
+_chemical_formula_moiety         
+'C12 H26 Cl2 Gd1 O7 1+,C12 H28 Cl1 Gd1 O8 2+,Cl6 Gd1 3-,2(C1 H4 O1)'
+_chemical_name_systematic        
+'Aqua-(18-crown-6)-dichloro-gadolinium diaqua-chloro-(18-crown-6)-gadolinium hexachloro-gadolinium methanol solvate'
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   9.016(2)
+_cell_length_b                   9.034(3)
+_cell_length_c                   14.812(5)
+_cell_angle_alpha                76.81(3)
+_cell_angle_beta                 83.43(3)
+_cell_angle_gamma                83.15(3)
+_cell_volume                     1161.48
+_exptl_crystal_colour            colorless
+_cell_formula_units_Z            1
+_chemical_properties_physical    Deliquescent
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Gd2 Gd 0.5000 0.0000 0.0000
+Cl3 Cl 0.1991(4) 0.0255(4) 0.0166(3)
+Cl4 Cl 0.4895(4) 0.2933(4) 0.0107(3)
+Cl5 Cl 0.5024(4) 0.0835(5) -0.1848(3)
+Cl3A Cl 0.8009(4) -0.0255(4) -0.0166(3)
+Cl4A Cl 0.5105(4) -0.2933(4) -0.0107(3)
+Cl5A Cl 0.4976(4) -0.0835(5) 0.1848(3)
+O9 O -0.306(4) 0.549(4) 0.497(2)
+C13 C -0.414(3) 0.656(3) 0.435(2)
+Gd1 Gd 0.06156(8) 0.31972(9) 0.28084(5)
+Cl1 Cl -0.2047(4) 0.2925(4) 0.3840(3)
+Cl2 Cl 0.0928(8) 0.4792(9) 0.4142(5)
+O1 O -0.051(1) 0.585(1) 0.2094(7)
+O2 O -0.128(1) 0.343(1) 0.1622(7)
+O3 O -0.022(1) 0.071(1) 0.2518(7)
+O4 O 0.130(1) 0.076(1) 0.3983(8)
+O5 O 0.337(1) 0.261(1) 0.3193(8)
+O6 O 0.246(1) 0.515(1) 0.2040(8)
+O7 O 0.193(1) 0.251(1) 0.1450(8)
+C1 C -0.200(2) 0.592(2) 0.179(1)
+C2 C -0.197(2) 0.486(2) 0.116(1)
+C3 C -0.144(2) 0.212(2) 0.123(1)
+C4 C -0.154(2) 0.082(2) 0.202(1)
+C5 C -0.024(2) -0.058(2) 0.330(1)
+C6 C 0.119(2) -0.069(2) 0.374(1)
+C7 C 0.259(2) 0.078(2) 0.447(1)
+C8 C 0.393(2) 0.120(2) 0.377(1)
+C9 C 0.453(2) 0.336(2) 0.258(1)
+C10 C 0.395(2) 0.503(2) 0.237(1)
+C11 C 0.189(2) 0.671(2) 0.179(1)
+C12 C 0.043(2) 0.679(2) 0.137(1)
+H1 H -0.270 0.564 0.232
+H2 H -0.229 0.693 0.147
+H3 H -0.142 0.523 0.059
+H4 H -0.297 0.475 0.106
+H5 H -0.234 0.229 0.093
+H6 H -0.061 0.195 0.080
+H7 H -0.155 -0.008 0.179
+H8 H -0.241 0.095 0.242
+H9 H -0.106 -0.042 0.374
+H10 H -0.031 -0.149 0.310
+H11 H 0.202 -0.088 0.331
+H12 H 0.122 -0.149 0.428
+H13 H 0.238 0.151 0.485
+H14 H 0.282 -0.020 0.485
+H15 H 0.421 0.045 0.341
+H16 H 0.476 0.133 0.407
+H17 H 0.545 0.321 0.286
+H18 H 0.469 0.298 0.202
+H19 H 0.461 0.559 0.191
+H20 H 0.388 0.541 0.292
+H21 H 0.172 0.712 0.234
+H22 H 0.259 0.727 0.136
+H23 H 0.060 0.638 0.082
+H24 H -0.001 0.782 0.121
+O8? O 0.086(2) 0.426(2) 0.396(1)
+O10? O -0.375(5) 0.795(5) 0.383(3)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Gd1 Cl1 1_555 1_555
+Gd2 Cl3 1_555 1_555
+Cl2 Gd1 1_555 1_555
+Cl4 Gd2 1_555 1_555
+Cl5 Gd2 1_555 1_555
+O1 Gd1 1_555 1_555
+O2 Gd1 1_555 1_555
+O3 Gd1 1_555 1_555
+O4 Gd1 1_555 1_555
+O5 Gd1 1_555 1_555
+O6 Gd1 1_555 1_555
+O7 Gd1 1_555 1_555
+C1 O1 1_555 1_555
+C2 O2 1_555 1_555
+C3 O2 1_555 1_555
+C4 O3 1_555 1_555
+C5 O3 1_555 1_555
+C6 O4 1_555 1_555
+C7 O4 1_555 1_555
+C8 O5 1_555 1_555
+C9 O5 1_555 1_555
+C10 O6 1_555 1_555
+C11 O6 1_555 1_555
+C12 O1 1_555 1_555
+O9 C13 1_555 1_555
+H1 C1 1_555 1_555
+H2 C1 1_555 1_555
+H3 C2 1_555 1_555
+H4 C2 1_555 1_555
+H5 C3 1_555 1_555
+H6 C3 1_555 1_555
+H7 C4 1_555 1_555
+H8 C4 1_555 1_555
+H9 C5 1_555 1_555
+H10 C5 1_555 1_555
+H11 C6 1_555 1_555
+H12 C6 1_555 1_555
+H13 C7 1_555 1_555
+H14 C7 1_555 1_555
+H15 C8 1_555 1_555
+H16 C8 1_555 1_555
+H17 C9 1_555 1_555
+H18 C9 1_555 1_555
+H19 C10 1_555 1_555
+H20 C10 1_555 1_555
+H21 C11 1_555 1_555
+H22 C11 1_555 1_555
+H23 C12 1_555 1_555
+H24 C12 1_555 1_555
+Cl3A Gd2 1_555 1_555
+Cl4A Gd2 1_555 1_555
+Cl5A Gd2 1_555 1_555
+C1 C2 1_555 1_555
+C3 C4 1_555 1_555
+C5 C6 1_555 1_555
+C7 C8 1_555 1_555
+C9 C10 1_555 1_555
+C11 C12 1_555 1_555
+
+#END

@@ -1,0 +1,121 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_NEZTAR
+_chemical_formula_moiety         '(C6 H15 Cl2 O4 Pr1)n'
+_chemical_name_systematic        
+catena-[(\m-2-methoxyethan-1-olato)-(\m-chloro)-(2-methoxyethan-1-ol)-chloro-praseodymium(iii)]
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   6.694(2)
+_cell_length_b                   9.337(2)
+_cell_length_c                   10.331(2)
+_cell_angle_alpha                108.15(3)
+_cell_angle_beta                 107.26(3)
+_cell_angle_gamma                99.34(3)
+_cell_volume                     562.392
+_exptl_crystal_colour            'blue green'
+_exptl_crystal_description       block
+_cell_formula_units_Z            2
+_chemical_properties_physical    Air-sensitive,Moisture-sensitive,Hygroscopic
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Pr1 Pr 0.30106(3) 0.60473(2) 0.63702(2)
+Cl1 Cl 0.48405(12) 0.34904(8) 0.55911(8)
+Cl2 Cl 0.70935(12) 0.74165(8) 0.87104(8)
+O1A O 0.0101(3) 0.6117(2) 0.4502(2)
+C1A C 0.0046(5) 0.7145(3) 0.3736(3)
+H1A H 0.1476 0.7942 0.4154
+H1C H -0.1076 0.7696 0.3841
+C2A C -0.0473(5) 0.6216(4) 0.2144(3)
+H2A H -0.0660 0.6901 0.1579
+H2B H 0.0721 0.5755 0.2020
+O2A O -0.2472(3) 0.4991(2) 0.1636(2)
+C3A C -0.3082(6) 0.4033(4) 0.0114(3)
+H3A H -0.1955 0.3511 -0.0011
+H3B H -0.3233 0.4694 -0.0463
+H3C H -0.4473 0.3239 -0.0223
+O1B O 0.1111(4) 0.7627(2) 0.7832(2)
+H1B H 0.0009 0.7195 0.7947
+C1B C 0.0870(5) 0.9068(4) 0.7653(4)
+H1D H 0.0282 0.9648 0.8364
+H1E H -0.0148 0.8841 0.6650
+C2B C 0.3066(5) 1.0022(3) 0.7914(3)
+H2C H 0.2963 1.1016 0.7781
+H2D H 0.4062 1.0281 0.8930
+O2B O 0.3896(3) 0.9140(2) 0.6896(2)
+C3B C 0.5877(5) 1.0109(4) 0.7011(4)
+H3D H 0.6973 1.0427 0.7997
+H3E H 0.5608 1.1045 0.6834
+H3F H 0.6408 0.9520 0.6282
+Pr1_2 Pr -0.30106(3) 0.39527(2) 0.36298(2)
+Pr1_3 Pr 0.69894(3) 0.39527(2) 0.36298(2)
+Cl1_2 Cl 0.51595(12) 0.65096(8) 0.44089(8)
+O1A_2 O -0.0101(3) 0.3883(2) 0.5498(2)
+O2A_2 O 0.2472(3) 0.5009(2) 0.8364(2)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Pr1 Cl1 1_555 1_555
+Pr1 Cl2 1_555 1_555
+Pr1 O1A 1_555 1_555
+Pr1 O1B 1_555 1_555
+Pr1 O2B 1_555 1_555
+Pr1 Cl1_2 1_555 1_555
+Pr1 O1A_2 1_555 1_555
+Pr1 O2A_2 1_555 1_555
+Cl1 Pr1_3 1_555 1_555
+O1A C1A 1_555 1_555
+O1A Pr1_2 1_555 1_555
+C1A H1A 1_555 1_555
+C1A H1C 1_555 1_555
+C1A C2A 1_555 1_555
+C2A H2A 1_555 1_555
+C2A H2B 1_555 1_555
+C2A O2A 1_555 1_555
+O2A C3A 1_555 1_555
+O2A Pr1_2 1_555 1_555
+C3A H3A 1_555 1_555
+C3A H3B 1_555 1_555
+C3A H3C 1_555 1_555
+O1B H1B 1_555 1_555
+O1B C1B 1_555 1_555
+C1B H1D 1_555 1_555
+C1B H1E 1_555 1_555
+C1B C2B 1_555 1_555
+C2B H2C 1_555 1_555
+C2B H2D 1_555 1_555
+C2B O2B 1_555 1_555
+O2B C3B 1_555 1_555
+C3B H3D 1_555 1_555
+C3B H3E 1_555 1_555
+C3B H3F 1_555 1_555
+Pr1_2 O1A_2 1_555 1_555
+Pr1_3 Cl1_2 1_555 1_555
+
+#END

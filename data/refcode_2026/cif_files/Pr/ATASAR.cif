@@ -1,0 +1,138 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_ATASAR
+_chemical_formula_moiety         
+'(C3 H14 N1 O11 P3 Pr1 1+)n,2n(H2 O1),n(Cl1 1-)'
+_chemical_name_systematic        
+'catena-((\m-tetrahydrogen nitrilotris(methylene)triphosphonato)-diaqua-praseodymium chloride dihydrate)'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'C c'
+_symmetry_Int_Tables_number      9
+_space_group_name_Hall           'C -2yc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 x,-y,1/2+z
+3 1/2+x,1/2+y,z
+4 1/2+x,1/2-y,1/2+z
+_cell_length_a                   11.2998(8)
+_cell_length_b                   17.7086(12)
+_cell_length_c                   8.6894(6)
+_cell_angle_alpha                90.00
+_cell_angle_beta                 115.830(2)
+_cell_angle_gamma                90.00
+_cell_volume                     1565.06
+_exptl_crystal_colour            'pale green'
+_exptl_crystal_description       block
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Pr1 Pr 0.51998(6) 0.70529(2) 0.37754(6)
+P2 P 0.8248(3) 0.77979(18) 0.3788(4)
+P3 P 1.1714(3) 0.71082(15) 0.3225(5)
+P4 P 0.8649(3) 0.61673(16) 0.6584(4)
+O6 O 0.4997(11) 0.5972(6) 0.5688(16)
+O8 O 1.0764(8) 0.7396(5) 0.1523(10)
+N9 N 1.0031(9) 0.6606(5) 0.4607(11)
+H9 H 1.0425 0.6977 0.5388
+O10 O 0.9091(11) 0.7889(4) 0.5678(13)
+O11 O 0.7328(8) 0.6424(5) 0.5293(11)
+O12 O 0.8573(9) 0.5344(5) 0.7247(13)
+H12 H 0.8087 0.5081 0.6442
+O13 O 0.9374(8) 0.6636(5) 0.8127(11)
+O14 O 0.5032(13) 0.5765(6) 0.2386(14)
+O15 O 1.1942(11) 0.7699(6) 0.4678(13)
+H15 H 1.1841 0.8127 0.4281
+C17 C 0.8831(12) 0.6930(7) 0.3180(17)
+H17A H 0.8134 0.6556 0.2808
+H17B H 0.9026 0.7039 0.2220
+C18 C 0.9692(11) 0.5970(6) 0.5485(15)
+H18A H 1.0511 0.5757 0.6322
+H18B H 0.9259 0.5582 0.4638
+O19 O 0.6786(8) 0.7760(5) 0.3125(11)
+O20 O 1.2986(9) 0.6817(6) 0.3373(14)
+C22 C 1.0993(12) 0.6331(7) 0.3963(16)
+H22A H 1.0550 0.5982 0.3025
+H22B H 1.1695 0.6058 0.4871
+O24 O 0.8565(9) 0.8450(5) 0.2773(11)
+H24 H 0.8398 0.8861 0.3068
+Pr1_2 Pr 1.51998(6) 0.70529(2) 0.37754(6)
+Pr1_3 Pr 1.01998(6) 0.79471(2) -0.12246(6)
+Pr1_4 Pr 1.01998(6) 0.79471(2) 0.87754(6)
+O8_2 O 0.5764(8) 0.7604(5) 0.6523(10)
+O10_2 O 0.4091(11) 0.7111(4) 0.0678(13)
+O13_2 O 0.4374(8) 0.8364(5) 0.3127(11)
+O20_2 O 0.2986(9) 0.6817(6) 0.3373(14)
+O1 O 0.1629(19) 0.4380(9) 0.541(2)
+H1B H 0.0999 0.4097 0.4773
+H1A H 0.2051 0.4517 0.4856
+O2 O 0.299(2) 0.4815(11) 0.364(3)
+H2B H 0.2591 0.5054 0.2711
+H2A H 0.3559 0.5142 0.4234
+Cl5 Cl 0.6403(4) 0.4353(2) 0.4728(5)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Pr1 O6 1_555 1_555
+Pr1 O11 1_555 1_555
+Pr1 O14 1_555 1_555
+Pr1 O19 1_555 1_555
+Pr1 O8_2 1_555 1_555
+Pr1 O10_2 1_555 1_555
+Pr1 O13_2 1_555 1_555
+Pr1 O20_2 1_555 1_555
+P2 O10 1_555 1_555
+P2 C17 1_555 1_555
+P2 O19 1_555 1_555
+P2 O24 1_555 1_555
+P3 O8 1_555 1_555
+P3 O15 1_555 1_555
+P3 O20 1_555 1_555
+P3 C22 1_555 1_555
+P4 O11 1_555 1_555
+P4 O12 1_555 1_555
+P4 O13 1_555 1_555
+P4 C18 1_555 1_555
+O8 Pr1_3 1_555 1_555
+N9 H9 1_555 1_555
+N9 C17 1_555 1_555
+N9 C18 1_555 1_555
+N9 C22 1_555 1_555
+O10 Pr1_4 1_555 1_555
+O12 H12 1_555 1_555
+O13 Pr1_4 1_555 1_555
+O15 H15 1_555 1_555
+C17 H17A 1_555 1_555
+C17 H17B 1_555 1_555
+C18 H18A 1_555 1_555
+C18 H18B 1_555 1_555
+O20 Pr1_2 1_555 1_555
+C22 H22A 1_555 1_555
+C22 H22B 1_555 1_555
+O24 H24 1_555 1_555
+O1 H1B 1_555 1_555
+O1 H1A 1_555 1_555
+O2 H2B 1_555 1_555
+O2 H2A 1_555 1_555
+
+#END

@@ -1,0 +1,160 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_QETVET
+_chemical_formula_moiety         '(C7 H9 Cu1 Eu1 I1 N1 O7 1+)n,N1 O3 1-'
+_chemical_name_systematic        
+'catena-[(\m-pyridine-3,5-dicarboxylato)-(\m-iodo)-triaqua-copper(i)-europium(iii) nitrate unknown solvate]'
+_symmetry_cell_setting           tetragonal
+_symmetry_space_group_name_H-M   'P 4/n m m'
+_symmetry_Int_Tables_number      129
+_space_group_name_Hall           '-P 4a 2a'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2-y,z
+3 1/2-y,x,z
+4 y,1/2-x,z
+5 -x,1/2+y,-z
+6 1/2+x,-y,-z
+7 1/2+y,1/2+x,-z
+8 -y,-x,-z
+9 -x,-y,-z
+10 1/2+x,1/2+y,-z
+11 1/2+y,-x,-z
+12 -y,1/2+x,-z
+13 x,1/2-y,z
+14 1/2-x,y,z
+15 1/2-y,1/2-x,z
+16 y,x,z
+_cell_length_a                   18.6210(9)
+_cell_length_b                   18.6210(9)
+_cell_length_c                   12.3194(12)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     4271.65
+_exptl_crystal_colour            green
+_exptl_crystal_description       square
+_cell_formula_units_Z            8
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Eu1 Eu 0.06597(5) 0.06597(5) 1.62665(9)
+Cu1 Cu 0.2500 -0.18065(10) 1.08205(14)
+I1 I 0.2500 -0.12187(5) 0.88844(7)
+O1 O 0.1164(5) 0.0106(5) 1.4788(7)
+O2 O 0.0611(4) -0.0471(5) 1.3469(8)
+O1W O 0.1845(9) 0.0510(10) 1.6922(15)
+H1WA H 0.1930 0.0486 1.7599
+H1WB H 0.2188 0.0482 1.6469
+O2W O 0.0626(9) 0.0626(9) 1.836(3)
+H2WB H 0.1011 0.0673 1.8728
+O3W O 0.153(2) 0.153(2) 1.639(4)
+H3WA H 0.1742 0.1741 1.6915
+H3WB H 0.1643 0.1643 1.5739
+N1 N 0.2500 -0.1090(7) 1.2058(10)
+C1 C 0.2500 -0.0210(8) 1.3903(12)
+H1 H 0.2500 0.0071 1.4527
+C2 C 0.1868(6) -0.0428(6) 1.3421(9)
+C3 C 0.1888(5) -0.0873(6) 1.2523(8)
+H3 H 0.1455 -0.1028 1.2228
+C4 C 0.1162(7) -0.0241(7) 1.3953(10)
+O6 O 0.3836(5) 0.0106(5) 1.4788(7)
+O7 O 0.4389(4) -0.0471(5) 1.3469(8)
+C5 C 0.3132(6) -0.0428(6) 1.3421(9)
+C6 C 0.3112(5) -0.0873(6) 1.2523(8)
+H8 H 0.3545 -0.1028 1.2228
+C7 C 0.3838(7) -0.0241(7) 1.3953(10)
+O8 O 0.3155(9) 0.0510(10) 1.6922(15)
+H9 H 0.3070 0.0486 1.7599
+H10 H 0.2812 0.0482 1.6469
+H11 H 0.0673 0.1011 1.8728
+Eu1_2 Eu 0.43403(5) 0.06597(5) 1.62665(9)
+Eu1_3 Eu 0.56597(5) -0.06597(5) 1.37335(9)
+Eu1_4 Eu -0.06597(5) -0.06597(5) 1.37335(9)
+Cu1_2 Cu 0.2500 -0.31935(10) 1.08205(14)
+Cu1_3 Cu 0.31935(10) -0.2500 0.91795(14)
+Cu1_4 Cu 0.18065(10) -0.2500 0.91795(14)
+I1_2 I 0.37813(5) -0.2500 1.11156(7)
+I1_3 I 0.12187(5) -0.2500 1.11156(7)
+O1_2 O 0.0106(5) 0.1164(5) 1.4788(7)
+O2_2 O 0.0471(5) -0.0611(4) 1.6531(8)
+O2_3 O -0.0611(4) 0.0471(5) 1.6531(8)
+O1W_2 O 0.0510(10) 0.1845(9) 1.6922(15)
+Eu1A? Eu 0.02545(19) 0.02545(19) 1.5776(4)
+H2WA? H 0.0229 0.0558 1.8689
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Eu1 O1 1_555 1_555
+Eu1 O1W 1_555 1_555
+Eu1 O2W 1_555 1_555
+Eu1 O3W 1_555 1_555
+Eu1 O1_2 1_555 1_555
+Eu1 O2_2 1_555 1_555
+Eu1 O2_3 1_555 1_555
+Eu1 O1W_2 1_555 1_555
+Cu1 I1 1_555 1_555
+Cu1 N1 1_555 1_555
+Cu1 Cu1_2 1_555 1_555
+Cu1 Cu1_3 1_555 1_555
+Cu1 Cu1_4 1_555 1_555
+Cu1 I1_2 1_555 1_555
+Cu1 I1_3 1_555 1_555
+I1 Cu1_3 1_555 1_555
+I1 Cu1_4 1_555 1_555
+O1 C4 1_555 1_555
+O2 C4 1_555 1_555
+O2 Eu1_4 1_555 1_555
+O1W H1WA 1_555 1_555
+O1W H1WB 1_555 1_555
+O2W H2WB 1_555 1_555
+O2W H11 1_555 1_555
+O3W H3WA 1_555 1_555
+O3W H3WB 1_555 1_555
+N1 C3 1_555 1_555
+N1 C6 1_555 1_555
+C1 H1 1_555 1_555
+C1 C2 1_555 1_555
+C1 C5 1_555 1_555
+C2 C3 1_555 1_555
+C2 C4 1_555 1_555
+C3 H3 1_555 1_555
+O6 C7 1_555 1_555
+O6 Eu1_2 1_555 1_555
+O7 C7 1_555 1_555
+O7 Eu1_3 1_555 1_555
+C5 C6 1_555 1_555
+C5 C7 1_555 1_555
+C6 H8 1_555 1_555
+O8 H9 1_555 1_555
+O8 H10 1_555 1_555
+O8 Eu1_2 1_555 1_555
+Cu1_2 Cu1_3 1_555 1_555
+Cu1_2 Cu1_4 1_555 1_555
+Cu1_2 I1_2 1_555 1_555
+Cu1_2 I1_3 1_555 1_555
+Cu1_3 Cu1_4 1_555 1_555
+Cu1_3 I1_2 1_555 1_555
+Cu1_4 I1_3 1_555 1_555
+
+#END

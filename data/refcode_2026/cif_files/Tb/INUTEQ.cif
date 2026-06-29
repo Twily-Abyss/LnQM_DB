@@ -1,0 +1,135 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_INUTEQ
+_chemical_name_common            
+'catena-((mu!2$-3,4-dioxycyclobut-3-ene-1,2-dione)-hexaaqua-terbium (3-phenylamino-4-oxycyclobut-3-ene-1,2-dione) tetrahydrate)'
+_chemical_formula_moiety         
+'(C4 H12 O10 Tb1 1+)n,n(C10 H6 N1 O3 1-),4n(H2 O1)'
+_chemical_name_systematic        
+'catena-((\m~2~-squarato)-hexaaqua-terbium(iii) anilinosquarate tetrahydrate)'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'I 2/a'
+_symmetry_Int_Tables_number      15
+_space_group_name_Hall           '-I 2ya'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,y,-z
+3 1/2+x,1/2+y,1/2+z
+4 -x,1/2+y,1/2-z
+5 -x,-y,-z
+6 1/2+x,-y,z
+7 1/2-x,1/2-y,1/2-z
+8 x,1/2-y,1/2+z
+_cell_length_a                   16.5424(6)
+_cell_length_b                   7.5852(3)
+_cell_length_c                   35.4632(14)
+_cell_angle_alpha                90.00
+_cell_angle_beta                 96.457(2)
+_cell_angle_gamma                90.00
+_cell_volume                     4421.6
+_cell_formula_units_Z            8
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Tb1 Tb 0.079316(12) 0.34141(3) 0.931699(6)
+O1 O 0.1198(2) 0.6274(4) 0.94412(10)
+C1 C 0.1737(3) 0.7439(6) 0.94850(13)
+O2 O 0.1106(2) 1.0437(4) 0.94338(9)
+C2 C 0.1703(3) 0.9347(6) 0.94757(12)
+O3 O 0.3089(2) 1.0700(4) 0.95565(9)
+C3 C 0.2581(3) 0.9449(6) 0.95379(12)
+O4 O 0.3202(2) 0.6463(4) 0.96502(9)
+C4 C 0.2632(3) 0.7525(7) 0.95690(13)
+O5 O -0.0384(2) 0.5228(5) 0.91593(9)
+O6 O -0.0167(2) 0.2634(5) 0.97425(9)
+O7 O 0.1543(2) 0.3426(4) 0.99345(9)
+O8 O 0.2135(2) 0.3170(5) 0.91540(9)
+O9 O 0.0830(2) 0.4622(5) 0.86778(9)
+O10 O -0.0065(2) 0.1604(5) 0.88887(10)
+O2_2 O 0.1106(2) 0.0437(4) 0.94338(9)
+Tb1_2 Tb 0.079316(12) 1.34141(3) 0.931699(6)
+O11 O 0.0619(2) -0.1489(5) 0.67707(10)
+C5 C 0.1337(3) -0.0946(7) 0.68123(14)
+O12 O 0.1924(2) -0.0399(5) 0.61972(9)
+C6 C 0.1930(3) -0.0455(7) 0.65499(14)
+O13 O 0.3244(2) 0.0468(6) 0.69068(10)
+C7 C 0.2515(3) -0.0051(7) 0.68794(14)
+C8 C 0.1921(3) -0.0514(7) 0.71272(14)
+N1 N 0.1827(3) -0.0594(7) 0.74982(12)
+C9 C 0.2135(2) -0.0330(6) 0.81724(9)
+H1 H 0.1616(2) -0.0827(6) 0.81969(9)
+C10 C 0.2644(2) 0.0155(6) 0.84944(7)
+H2 H 0.2473(3) -0.0010(9) 0.87389(8)
+C11 C 0.3403(2) 0.0882(6) 0.84586(8)
+H3 H 0.3750(3) 0.1214(9) 0.86786(10)
+C12 C 0.3652(2) 0.1125(7) 0.81008(10)
+H4 H 0.4171(2) 0.1621(10) 0.80764(15)
+C13 C 0.3143(2) 0.0639(6) 0.77789(8)
+H5 H 0.3314(3) 0.0805(9) 0.75343(9)
+C14 C 0.2384(2) -0.0088(6) 0.78146(8)
+O14 O 0.4685(2) 0.1550(4) 0.95230(10)
+O15 O 0.5496(3) 0.1525(5) 0.86494(12)
+O16 O 0.4524(3) 0.3059(7) 0.72142(13)
+O17 O 0.4445(3) 0.7767(7) 0.71322(14)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Tb1 O1 1_555 1_555
+O1 C1 1_555 1_555
+C1 C2 1_555 1_555
+O2 C2 1_555 1_555
+C2 C3 1_555 1_555
+O3 C3 1_555 1_555
+C3 C4 1_555 1_555
+O4 C4 1_555 1_555
+C4 C1 1_555 1_555
+O5 Tb1 1_555 1_555
+O6 Tb1 1_555 1_555
+O7 Tb1 1_555 1_555
+O8 Tb1 1_555 1_555
+O9 Tb1 1_555 1_555
+O10 Tb1 1_555 1_555
+O11 C5 1_555 1_555
+C5 C6 1_555 1_555
+O12 C6 1_555 1_555
+C6 C7 1_555 1_555
+O13 C7 1_555 1_555
+C7 C8 1_555 1_555
+C8 C5 1_555 1_555
+N1 C8 1_555 1_555
+C9 H1 1_555 1_555
+C10 C9 1_555 1_555
+H2 C10 1_555 1_555
+C11 C10 1_555 1_555
+H3 C11 1_555 1_555
+C12 C11 1_555 1_555
+H4 C12 1_555 1_555
+C13 C12 1_555 1_555
+H5 C13 1_555 1_555
+C14 N1 1_555 1_555
+O2_2 Tb1 1_555 1_555
+Tb1_2 O2 1_555 1_555
+C9 C14 1_555 1_555
+C13 C14 1_555 1_555
+
+#END

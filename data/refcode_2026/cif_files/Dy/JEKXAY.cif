@@ -1,0 +1,120 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_JEKXAY
+_chemical_formula_moiety         '5(C4 H12 N1 1+),C8 Dy1 N8 S8 5-,2(C6 H6)'
+_chemical_name_systematic        
+'pentakis(Tetramethylammonium) octaisothiocyanato-dysprosium(iii) benzene solvate'
+_symmetry_cell_setting           tetragonal
+_symmetry_space_group_name_H-M   'P 4 n c'
+_symmetry_Int_Tables_number      104
+_space_group_name_Hall           'P 4 -2n'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -y,x,z
+3 -x,-y,z
+4 y,-x,z
+5 1/2-x,1/2+y,1/2+z
+6 1/2+y,1/2+x,1/2+z
+7 1/2+x,1/2-y,1/2+z
+8 1/2-y,1/2-x,1/2+z
+_cell_length_a                   15.848(6)
+_cell_length_b                   15.848(6)
+_cell_length_c                   11.443(4)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     2874.01
+_chemical_melting_point          'decomposes at 383 K'
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+N2 N 0.2218(8) 0.2700(7) -0.009(2)
+C5 C 0.142(1) 0.269(1) 0.071(2)
+C6 C 0.299(1) 0.267(1) 0.080(1)
+C7 C 0.224(1) 0.191(1) -0.075(2)
+C8 C 0.224(1) 0.347(1) -0.076(2)
+Dy1 Dy 0.0000 0.0000 0.0000
+S1 S -0.0567(3) 0.2490(3) 0.2799(5)
+S2 S 0.0071(4) 0.2582(3) -0.2791(5)
+N3 N -0.0467(8) 0.1189(8) 0.120(1)
+N4 N 0.0154(7) 0.1253(9) -0.120(1)
+C1 C -0.0508(8) 0.171(1) 0.185(1)
+C2 C 0.0124(9) 0.183(1) -0.181(1)
+N3A N -0.1189(8) -0.0467(8) 0.120(1)
+N3B N 0.0467(8) -0.1189(8) 0.120(1)
+N3C N 0.1189(8) 0.0467(8) 0.120(1)
+N4A N -0.1253(9) 0.0154(7) -0.120(1)
+N4B N -0.0154(7) -0.1253(9) -0.120(1)
+N4C N 0.1253(9) -0.0154(7) -0.120(1)
+C1A C -0.171(1) -0.0508(8) 0.185(1)
+C1B C 0.0508(8) -0.171(1) 0.185(1)
+C1C C 0.171(1) 0.0508(8) 0.185(1)
+C2A C -0.183(1) 0.0124(9) -0.181(1)
+C2B C -0.0124(9) -0.183(1) -0.181(1)
+C2C C 0.183(1) -0.0124(9) -0.181(1)
+S1A S -0.2490(3) -0.0567(3) 0.2799(5)
+S1B S 0.0567(3) -0.2490(3) 0.2799(5)
+S1C S 0.2490(3) 0.0567(3) 0.2799(5)
+S2A S -0.2582(3) 0.0071(4) -0.2791(5)
+S2B S -0.0071(4) -0.2582(3) -0.2791(5)
+S2C S 0.2582(3) -0.0071(4) -0.2791(5)
+N1? N 0.0000 0.0000 0.494(6)
+C3? C -0.006(3) 0.087(2) 0.568(3)
+C4? C -0.011(3) 0.067(2) 0.423(3)
+C9? C 0.433(2) 0.047(2) 0.027(3)
+C10? C 0.449(2) 0.027(2) -0.077(2)
+C11? C 0.490(3) 0.039(2) 0.104(2)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Dy1 N3 1_555 1_555
+N2 C5 1_555 1_555
+S1 C1 1_555 1_555
+S2 C2 1_555 1_555
+N3 C1 1_555 1_555
+N4 Dy1 1_555 1_555
+C2 N4 1_555 1_555
+C6 N2 1_555 1_555
+C7 N2 1_555 1_555
+C8 N2 1_555 1_555
+N3A Dy1 1_555 1_555
+N3B Dy1 1_555 1_555
+N3C Dy1 1_555 1_555
+N4A Dy1 1_555 1_555
+N4B Dy1 1_555 1_555
+N4C Dy1 1_555 1_555
+C1A N3A 1_555 1_555
+C1B N3B 1_555 1_555
+C1C N3C 1_555 1_555
+C2A N4A 1_555 1_555
+C2B N4B 1_555 1_555
+C2C N4C 1_555 1_555
+S1A C1A 1_555 1_555
+S1B C1B 1_555 1_555
+S1C C1C 1_555 1_555
+S2A C2A 1_555 1_555
+S2B C2B 1_555 1_555
+S2C C2C 1_555 1_555
+
+#END

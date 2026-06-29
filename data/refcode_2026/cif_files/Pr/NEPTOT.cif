@@ -1,0 +1,147 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_NEPTOT
+_chemical_formula_moiety         '(C9 H9 F9 N3 O9 Pr1 S3)n'
+_chemical_name_systematic        
+catena-[tris(\m~2~-Trifluoromethanesulfonato-O:O')-tris(acetonitrile)-praseodymium(iii)]
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   5.8044(6)
+_cell_length_b                   10.5062(10)
+_cell_length_c                   18.9887(19)
+_cell_angle_alpha                97.307(1)
+_cell_angle_beta                 94.163(1)
+_cell_angle_gamma                91.695(1)
+_cell_volume                     1144.66
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       needle
+_cell_formula_units_Z            2
+_exptl_crystal_recrystallization_method acetonitrile
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Pr1 Pr 0.07535(4) 0.07978(2) 0.262550(13)
+S1 S 0.56250(16) 0.18346(10) 0.15067(6)
+S2 S 0.61165(16) 0.18294(10) 0.39162(6)
+S3 S 0.55261(16) -0.16488(10) 0.24609(6)
+F1 F 0.6947(6) 0.3922(3) 0.10237(19)
+F2 F 0.3309(6) 0.3778(3) 0.11712(19)
+F3 F 0.5755(5) 0.4245(3) 0.20746(15)
+F4 F 0.7997(5) 0.3949(3) 0.46088(18)
+F5 F 0.4258(5) 0.3828(3) 0.45649(18)
+F6 F 0.5975(5) 0.4226(3) 0.36502(17)
+F7 F 0.7193(5) -0.3223(3) 0.14700(16)
+F8 F 0.3474(5) -0.3357(3) 0.14802(16)
+F9 F 0.5120(4) -0.1770(3) 0.10682(14)
+O1 O 0.3838(5) 0.1578(3) 0.19688(18)
+O2 O 0.7937(5) 0.1773(3) 0.18415(17)
+O3 O 0.5278(6) 0.1225(3) 0.07935(17)
+O4 O 0.3864(5) 0.1540(3) 0.35450(17)
+O5 O 0.7984(5) 0.1725(3) 0.34527(17)
+O6 O 0.6489(5) 0.1277(3) 0.45609(17)
+O7 O 0.7431(5) -0.0746(3) 0.24309(17)
+O8 O 0.3323(5) -0.1040(3) 0.25044(16)
+O9 O 0.5924(5) -0.2595(3) 0.29293(17)
+N1 N 0.0406(6) -0.0433(4) 0.1330(2)
+N2 N 0.1033(6) 0.3339(4) 0.2835(2)
+N3 N 0.0456(6) -0.0546(4) 0.3708(2)
+C1 C 0.5396(8) 0.3551(4) 0.1440(3)
+C2 C 0.6081(8) 0.3553(5) 0.4193(3)
+C3 C 0.5309(7) -0.2545(4) 0.1566(2)
+C4 C 0.0185(7) -0.1019(5) 0.0786(3)
+C5 C -0.0108(9) -0.1778(6) 0.0081(3)
+H5A H -0.0212 -0.2693 0.0134
+H5B H 0.1219 -0.1607 -0.0189
+H5C H -0.1528 -0.1540 -0.0174
+C6 C 0.0979(7) 0.4424(5) 0.2948(3)
+C7 C 0.0879(10) 0.5816(5) 0.3096(5)
+H7A H -0.0529 0.6098 0.2854
+H7B H 0.2236 0.6219 0.2923
+H7C H 0.0864 0.6067 0.3611
+C8 C -0.0449(7) -0.1080(4) 0.4105(2)
+C9 C -0.1709(8) -0.1738(5) 0.4598(3)
+H9A H -0.2905 -0.1184 0.4790
+H9B H -0.0635 -0.1933 0.4989
+H9C H -0.2433 -0.2538 0.4346
+Pr1_2 Pr 1.07535(4) 0.07978(2) 0.262550(13)
+O2_2 O -0.2063(5) 0.1773(3) 0.18415(17)
+O5_2 O -0.2016(5) 0.1725(3) 0.34527(17)
+O7_2 O -0.2569(5) -0.0746(3) 0.24309(17)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Pr1 O1 1_555 1_555
+S1 O1 1_555 1_555
+S2 O4 1_555 1_555
+S3 O7 1_555 1_555
+F1 C1 1_555 1_555
+F2 C1 1_555 1_555
+F3 C1 1_555 1_555
+F4 C2 1_555 1_555
+F5 C2 1_555 1_555
+F6 C2 1_555 1_555
+F7 C3 1_555 1_555
+F8 C3 1_555 1_555
+F9 C3 1_555 1_555
+O2 S1 1_555 1_555
+O3 S1 1_555 1_555
+O4 Pr1 1_555 1_555
+O5 S2 1_555 1_555
+O6 S2 1_555 1_555
+O7 Pr1_2 1_555 1_555
+O8 Pr1 1_555 1_555
+O9 S3 1_555 1_555
+N1 Pr1 1_555 1_555
+N2 Pr1 1_555 1_555
+N3 Pr1 1_555 1_555
+C1 S1 1_555 1_555
+C2 S2 1_555 1_555
+C3 S3 1_555 1_555
+C4 N1 1_555 1_555
+C5 C4 1_555 1_555
+H5A C5 1_555 1_555
+H5B C5 1_555 1_555
+H5C C5 1_555 1_555
+C6 N2 1_555 1_555
+C7 C6 1_555 1_555
+H7A C7 1_555 1_555
+H7B C7 1_555 1_555
+H7C C7 1_555 1_555
+C8 N3 1_555 1_555
+C9 C8 1_555 1_555
+H9A C9 1_555 1_555
+H9B C9 1_555 1_555
+H9C C9 1_555 1_555
+Pr1_2 O2 1_555 1_555
+O2_2 Pr1 1_555 1_555
+O5_2 Pr1 1_555 1_555
+O7_2 Pr1 1_555 1_555
+S3 O8 1_555 1_555
+O5 Pr1_2 1_555 1_555
+
+#END

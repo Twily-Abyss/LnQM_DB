@@ -1,0 +1,119 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_BUCLIU
+_chemical_formula_moiety         'C25 H44 Cl1 P2 Yb1'
+_chemical_name_systematic        
+Chloro-bis(\h^5^-pentamethyl-cyclopentadienyl)-(bis(dimethylphosphino)-methane-P)-ytterbium
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/c'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2ybc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,1/2-z
+3 -x,-y,-z
+4 x,1/2-y,1/2+z
+_cell_length_a                   16.358(4)
+_cell_length_b                   8.595(2)
+_cell_length_c                   20.712(6)
+_cell_angle_alpha                90
+_cell_angle_beta                 104.75(3)
+_cell_angle_gamma                90
+_cell_volume                     2816.08
+_chemical_melting_point          'decomposes at 481 K'
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Yb1 Yb 0.23280 0.08305 0.17649
+Cl1 Cl 0.31442 0.33130 0.17174
+P1 P 0.35006 -0.02470 0.09936
+P2 P 0.40632 -0.27650 0.00839
+C1 C 0.35120 0.02230 0.28620
+C2 C 0.29330 0.12040 0.30520
+C3 C 0.21790 0.03230 0.29830
+C4 C 0.22960 -0.11390 0.27330
+C5 C 0.31290 -0.12190 0.26530
+C6 C 0.09040 -0.03690 0.09760
+C7 C 0.06760 0.06510 0.14310
+C8 C 0.08760 0.22020 0.12810
+C9 C 0.12390 0.21210 0.07110
+C10 C 0.12500 0.05280 0.05330
+C11 C 0.44480 0.06950 0.29510
+C12 C 0.31120 0.28080 0.33730
+C13 C 0.14470 0.09040 0.32760
+C14 C 0.17190 -0.25240 0.26870
+C15 C 0.35290 -0.26910 0.24730
+C16 C 0.07320 -0.20800 0.09180
+C17 C 0.00940 0.02310 0.18520
+C18 C 0.07350 0.37200 0.16200
+C19 C 0.14510 0.35040 0.03560
+C20 C 0.13890 -0.00380 -0.01170
+C21 C 0.34770 0.10550 0.02730
+C22 C 0.46420 -0.01090 0.14030
+C23 C 0.34070 -0.22360 0.06530
+C24 C 0.33180 -0.22460 -0.07240
+C25 C 0.38860 -0.48960 0.00760
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Yb1 Cl1 1_555 1_555
+P1 Yb1 1_555 1_555
+P2 C23 1_555 1_555
+C1 Yb1 1_555 1_555
+C2 Yb1 1_555 1_555
+C3 Yb1 1_555 1_555
+C4 Yb1 1_555 1_555
+C5 Yb1 1_555 1_555
+C6 Yb1 1_555 1_555
+C7 Yb1 1_555 1_555
+C8 Yb1 1_555 1_555
+C9 Yb1 1_555 1_555
+C10 Yb1 1_555 1_555
+C11 C1 1_555 1_555
+C12 C2 1_555 1_555
+C13 C3 1_555 1_555
+C14 C4 1_555 1_555
+C15 C5 1_555 1_555
+C16 C6 1_555 1_555
+C17 C7 1_555 1_555
+C18 C8 1_555 1_555
+C19 C9 1_555 1_555
+C20 C10 1_555 1_555
+C21 P1 1_555 1_555
+C22 P1 1_555 1_555
+C23 P1 1_555 1_555
+C24 P2 1_555 1_555
+C25 P2 1_555 1_555
+C1 C2 1_555 1_555
+C1 C5 1_555 1_555
+C2 C3 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C6 C7 1_555 1_555
+C6 C10 1_555 1_555
+C7 C8 1_555 1_555
+C8 C9 1_555 1_555
+C9 C10 1_555 1_555
+
+#END

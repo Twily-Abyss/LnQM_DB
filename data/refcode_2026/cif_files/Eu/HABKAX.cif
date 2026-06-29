@@ -1,0 +1,84 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_HABKAX
+_chemical_formula_moiety         'C40 H32 Eu1 N8 O8 3+,3(Cl1 O4 1-)'
+_chemical_name_systematic        
+"tetrakis(2,2'-Bipyridine-1,1'-dioxide-O,O')-europium(iii) triperchlorate"
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21'
+_symmetry_Int_Tables_number      4
+_space_group_name_Hall           'P 2yb'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,-z
+_cell_length_a                   14.730(1)
+_cell_length_b                   13.585(1)
+_cell_length_c                   22.967(2)
+_cell_angle_alpha                90
+_cell_angle_beta                 91.46(1)
+_cell_angle_gamma                90
+_cell_volume                     4594.37
+_cell_formula_units_Z            4
+_exptl_crystal_recrystallization_method 'acetonitrile or water'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Eu1 Eu 0.75131(4) 0.00207(7) 0.03750(3)
+O1 O 0.7203(11) 0.1360(15) -0.0312(8)
+O2 O 0.8824(8) 0.0227(10) -0.0227(5)
+O3 O 0.7698(12) -0.1488(12) -0.0133(7)
+O4 O 0.6159(7) -0.0301(11) -0.0202(6)
+O5 O 0.8858(8) -0.0336(11) 0.0978(6)
+O6 O 0.7240(10) -0.1223(13) 0.1057(8)
+O7 O 0.7838(10) 0.1456(14) 0.0900(10)
+O8 O 0.6194(9) 0.0472(12) 0.0956(6)
+Eu2 Eu 0.25246(12) 0.0055(2) 0.46220(5)
+O9 O 0.1158(16) 0.0255(15) 0.4005(8)
+O10 O 0.2718(14) 0.1275(14) 0.3906(7)
+O11 O 0.3849(17) -0.0438(18) 0.4075(8)
+O12 O 0.2213(14) -0.1410(13) 0.4117(7)
+O13 O 0.3831(14) 0.0563(18) 0.5161(10)
+O14 O 0.2277(11) 0.1659(17) 0.5101(7)
+O15 O 0.2713(13) -0.1149(17) 0.5337(7)
+O16 O 0.1244(13) 0.0056(22) 0.5226(11)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Eu1 O1 1_555 1_555
+O2 Eu1 1_555 1_555
+O3 Eu1 1_555 1_555
+O4 Eu1 1_555 1_555
+O5 Eu1 1_555 1_555
+O6 Eu1 1_555 1_555
+O7 Eu1 1_555 1_555
+O8 Eu1 1_555 1_555
+Eu2 O9 1_555 1_555
+O10 Eu2 1_555 1_555
+O11 Eu2 1_555 1_555
+O12 Eu2 1_555 1_555
+O13 Eu2 1_555 1_555
+O14 Eu2 1_555 1_555
+O15 Eu2 1_555 1_555
+O16 Eu2 1_555 1_555
+
+#END

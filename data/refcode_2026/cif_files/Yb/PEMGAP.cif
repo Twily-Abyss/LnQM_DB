@@ -1,0 +1,148 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_PEMGAP
+_chemical_formula_moiety         'C16 H24 O2 Yb1'
+_chemical_name_systematic        
+(bis(\h^5^-Methylcyclopentadienyl)-(1,2-dimethoxyethane-O,O'))-ytterbium
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'C 2'
+_symmetry_Int_Tables_number      5
+_space_group_name_Hall           'C 2y'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2+x,1/2+y,z
+3 -x,y,-z
+4 1/2-x,1/2+y,-z
+_cell_length_a                   11.068(3)
+_cell_length_b                   12.338(4)
+_cell_length_c                   12.479(4)
+_cell_angle_alpha                90
+_cell_angle_beta                 100.51(2)
+_cell_angle_gamma                90
+_cell_volume                     1675.51
+_exptl_crystal_colour            blue
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Yb1 Yb 0.0000 0.0163 0.5000
+C1 C -0.2322(19) 0.0544(22) 0.4879(29)
+C2 C -0.1926(16) 0.1558(15) 0.4809(17)
+C3 C -0.1387(27) 0.1691(19) 0.3937(18)
+C4 C -0.1650(27) 0.0651(25) 0.3240(26)
+C5 C -0.2311(25) -0.0003(27) 0.3920(30)
+C6 C -0.3121(54) 0.0210(44) 0.5338(47)
+O1 O 0.0401(14) -0.1424(11) 0.4039(13)
+C13 C 0.0469(23) -0.1301(23) 0.2955(20)
+C14 C -0.0132(46) -0.2530(26) 0.4375(25)
+C1B C 0.2322(19) 0.0544(22) 0.5121(29)
+C2B C 0.1926(16) 0.1558(15) 0.5191(17)
+C3B C 0.1387(27) 0.1691(19) 0.6063(18)
+C4B C 0.1650(27) 0.0651(25) 0.6760(26)
+C5B C 0.2311(25) -0.0003(27) 0.6080(30)
+O1B O -0.0401(14) -0.1424(11) 0.5961(13)
+C14B C 0.0132(46) -0.2530(26) 0.5625(25)
+C6B C 0.3121(54) 0.0210(44) 0.4662(47)
+C13B C -0.0469(23) -0.1301(23) 0.7045(20)
+Yb2 Yb 0.0000 0.3020 0.0000
+C7 C 0.2485(14) 0.2762(15) 0.0395(17)
+C8 C 0.1996(32) 0.1704(26) -0.0150(26)
+C9 C 0.1418(33) 0.1250(31) 0.0693(31)
+C10 C 0.1467(24) 0.1893(27) 0.1596(21)
+C11 C 0.2168(26) 0.2864(34) 0.1391(20)
+C12 C 0.3193(20) 0.3308(17) -0.0300(24)
+O2 O -0.0488(22) 0.4834(24) 0.0902(16)
+C15 C 0.0075(15) 0.5644(12) 0.0522(14)
+C16 C -0.0737(26) 0.4895(23) 0.1992(17)
+C7B C -0.2485(14) 0.2762(15) -0.0395(17)
+C8B C -0.1996(32) 0.1704(26) 0.0150(26)
+C9B C -0.1418(33) 0.1250(31) -0.0693(31)
+C10B C -0.1467(24) 0.1893(27) -0.1596(21)
+C11B C -0.2168(26) 0.2864(34) -0.1391(20)
+O2B O 0.0488(22) 0.4834(24) -0.0902(16)
+C15B C -0.0075(15) 0.5644(12) -0.0522(14)
+C12B C -0.3193(20) 0.3308(17) 0.0300(24)
+C16B C 0.0737(26) 0.4895(23) -0.1992(17)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Yb1 C1 1_555 1_555
+Yb2 C7 1_555 1_555
+C1 C2 1_555 1_555
+C2 Yb1 1_555 1_555
+C3 Yb1 1_555 1_555
+C4 Yb1 1_555 1_555
+C5 Yb1 1_555 1_555
+C6 C1 1_555 1_555
+C7 C8 1_555 1_555
+C8 Yb2 1_555 1_555
+C9 Yb2 1_555 1_555
+C10 Yb2 1_555 1_555
+C11 Yb2 1_555 1_555
+C12 C7 1_555 1_555
+O1 Yb1 1_555 1_555
+O2 Yb2 1_555 1_555
+C13 O1 1_555 1_555
+C14 O1 1_555 1_555
+C15 O2 1_555 1_555
+C16 O2 1_555 1_555
+C1B Yb1 1_555 1_555
+C2B Yb1 1_555 1_555
+C3B Yb1 1_555 1_555
+C4B Yb1 1_555 1_555
+C5B Yb1 1_555 1_555
+O1B Yb1 1_555 1_555
+C14B C14 1_555 1_555
+C6B C1B 1_555 1_555
+C13B O1B 1_555 1_555
+C7B Yb2 1_555 1_555
+C8B Yb2 1_555 1_555
+C9B Yb2 1_555 1_555
+C10B Yb2 1_555 1_555
+C11B Yb2 1_555 1_555
+O2B Yb2 1_555 1_555
+C15B C15 1_555 1_555
+C12B C7B 1_555 1_555
+C16B O2B 1_555 1_555
+C1 C5 1_555 1_555
+C2 C3 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C7 C11 1_555 1_555
+C8 C9 1_555 1_555
+C9 C10 1_555 1_555
+C10 C11 1_555 1_555
+C1B C2B 1_555 1_555
+C1B C5B 1_555 1_555
+C2B C3B 1_555 1_555
+C3B C4B 1_555 1_555
+C4B C5B 1_555 1_555
+O1B C14B 1_555 1_555
+C7B C8B 1_555 1_555
+C7B C11B 1_555 1_555
+C8B C9B 1_555 1_555
+C9B C10B 1_555 1_555
+C10B C11B 1_555 1_555
+O2B C15B 1_555 1_555
+
+#END

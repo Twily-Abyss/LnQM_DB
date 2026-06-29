@@ -1,0 +1,157 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_IFEQEQ
+_chemical_formula_moiety         '(C6 H8 Er1 N6 O4 Re6 Te8)n,2.5n(H2 O1)'
+_chemical_name_systematic        
+'catena-(octakis(\m~3~-Tellurido)-tetrakis(\m~2~-cyano)-tetra-aqua-dicyano-erbium(iii)-hexa-rhenium hydrate)'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/n'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2yn'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2-z
+3 -x,-y,-z
+4 1/2+x,1/2-y,1/2+z
+_cell_length_a                   14.5746(5)
+_cell_length_b                   13.1811(4)
+_cell_length_c                   17.7093(5)
+_cell_angle_alpha                90
+_cell_angle_beta                 112.1770(10)
+_cell_angle_gamma                90
+_cell_volume                     3150.44
+_exptl_crystal_colour            'dark red'
+_exptl_crystal_description       needle
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Re1 Re -0.24882(5) 0.24555(6) 0.14511(4)
+Re2 Re -0.17901(5) 0.16032(6) 0.03919(4)
+Re3 Re -0.17929(5) 0.36237(6) 0.05373(4)
+Re4 Re -0.07665(5) 0.34475(6) 0.21452(4)
+Re5 Re -0.07688(5) 0.14257(6) 0.20037(4)
+Re6 Re -0.00725(5) 0.25862(6) 0.10929(4)
+Er2 Er -0.6204(2) 0.3001(3) 0.1252(4)
+Te1 Te -0.35166(9) 0.26305(11) -0.01567(8)
+Te2 Te -0.24913(10) 0.04229(10) 0.13019(8)
+Te3 Te -0.10926(10) 0.27827(11) -0.05220(8)
+Te4 Te -0.24850(10) 0.44907(10) 0.15956(8)
+Te5 Te -0.14651(10) 0.22748(11) 0.30624(8)
+Te6 Te -0.00741(9) 0.05563(10) 0.09506(7)
+Te7 Te -0.00629(10) 0.46235(10) 0.12311(8)
+Te8 Te 0.09593(9) 0.24199(10) 0.26995(8)
+O1 O -0.6187(14) 0.1464(14) 0.1916(12)
+O6 O -0.583(3) 0.343(3) 0.013(2)
+O7 O -0.634(3) 0.341(3) 0.249(2)
+O10 O -0.665(4) 0.171(4) 0.031(3)
+N1 N -0.4581(14) 0.2456(15) 0.1676(12)
+N2 N -0.2526(19) 0.008(2) -0.1152(15)
+N3 N -0.2796(12) 0.5486(15) -0.0696(11)
+N4 N 0.0033(15) 0.4985(15) 0.3688(11)
+N5 N 0.0168(13) -0.0448(17) 0.3249(11)
+N6 N 0.2102(15) 0.2620(18) 0.0990(17)
+C1 C -0.3828(15) 0.2424(19) 0.1617(13)
+C2 C -0.2290(17) 0.0623(17) -0.0600(15)
+C3 C -0.2406(16) 0.4815(18) -0.0258(14)
+C4 C -0.0246(16) 0.4455(18) 0.3118(14)
+C5 C -0.0198(14) 0.0248(15) 0.2792(12)
+C6 C 0.1311(16) 0.2593(17) 0.0976(14)
+Er2B Er -0.3796(2) 0.6999(3) -0.1252(4)
+Er2A Er 0.1204(2) -0.1999(3) 0.3748(4)
+Er2_2 Er 0.3796(2) 0.3001(3) 0.1252(4)
+N3B N -0.7204(12) 0.4514(15) 0.0696(11)
+N5A N -0.5168(13) 0.4552(17) 0.1751(11)
+N6_2 N -0.7898(15) 0.2620(18) 0.0990(17)
+O2 O -0.5457(18) 0.1224(19) -0.0086(15)
+O4 O -0.5000 0.5000 0.0000
+O5 O -0.348(2) 0.217(3) 0.3951(19)
+O11 O -0.728(3) 0.512(3) 0.245(2)
+Er1? Er -0.62380(17) 0.3206(4) 0.1511(4)
+O3? O -0.700(2) 0.414(2) 0.2311(17)
+O8? O -0.633(2) 0.292(2) 0.0235(18)
+O9? O -0.526(2) 0.305(2) 0.2934(19)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Re1 Re2 1_555 1_555
+Re2 Re3 1_555 1_555
+Re3 Re1 1_555 1_555
+Re4 Re1 1_555 1_555
+Re5 Re1 1_555 1_555
+Re6 Re2 1_555 1_555
+Er2 O1 1_555 1_555
+Te1 Re1 1_555 1_555
+Te2 Re1 1_555 1_555
+Te3 Re2 1_555 1_555
+Te4 Re1 1_555 1_555
+Te5 Re1 1_555 1_555
+Te6 Re2 1_555 1_555
+Te7 Re3 1_555 1_555
+Te8 Re4 1_555 1_555
+O6 Er2 1_555 1_555
+O7 Er2 1_555 1_555
+O10 Er2 1_555 1_555
+N1 Er2 1_555 1_555
+N2 C2 1_555 1_555
+N3 C3 1_555 1_555
+N4 C4 1_555 1_555
+N5 C5 1_555 1_555
+N6 C6 1_555 1_555
+C1 Re1 1_555 1_555
+C2 Re2 1_555 1_555
+C3 Re3 1_555 1_555
+C4 Re4 1_555 1_555
+C5 Re5 1_555 1_555
+C6 Re6 1_555 1_555
+Er2B N3 1_555 1_555
+Er2A N5 1_555 1_555
+Er2_2 N6 1_555 1_555
+N3B Er2 1_555 1_555
+N5A Er2 1_555 1_555
+N6_2 Er2 1_555 1_555
+Re2 Re5 1_555 1_555
+Re2 Te1 1_555 1_555
+Re2 Te2 1_555 1_555
+Re3 Re4 1_555 1_555
+Re3 Re6 1_555 1_555
+Re3 Te1 1_555 1_555
+Re3 Te3 1_555 1_555
+Re3 Te4 1_555 1_555
+Re4 Re5 1_555 1_555
+Re4 Re6 1_555 1_555
+Re4 Te4 1_555 1_555
+Re4 Te5 1_555 1_555
+Re4 Te7 1_555 1_555
+Re5 Re6 1_555 1_555
+Re5 Te2 1_555 1_555
+Re5 Te5 1_555 1_555
+Re5 Te6 1_555 1_555
+Re5 Te8 1_555 1_555
+Re6 Te3 1_555 1_555
+Re6 Te6 1_555 1_555
+Re6 Te7 1_555 1_555
+Re6 Te8 1_555 1_555
+N1 C1 1_555 1_555
+
+#END

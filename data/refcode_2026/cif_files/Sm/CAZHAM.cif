@@ -1,0 +1,98 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CAZHAM
+_chemical_formula_moiety         'C15 H25 O8 Sm1'
+_chemical_name_systematic        Diaqua-tris(acetylacetonato)-samarium
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   9.032(2)
+_cell_length_b                   10.592(3)
+_cell_length_c                   11.423(3)
+_cell_angle_alpha                94.73(2)
+_cell_angle_beta                 100.85(2)
+_cell_angle_gamma                114.71(2)
+_cell_volume                     958.958
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Sm1 Sm 0.23540 0.21770 0.38560
+O1 O 0.33860 0.40660 0.56770
+O2 O 0.01020 0.14690 0.49590
+O3 O 0.00240 0.25020 0.27850
+O4 O 0.33610 0.43440 0.30700
+O5 O 0.30580 0.09940 0.54220
+O6 O 0.53420 0.30190 0.44270
+O7 O 0.05700 -0.02830 0.30280
+O8 O 0.29000 0.16440 0.20050
+C1 C -0.01940 0.32220 0.20090
+C2 C 0.11220 0.42150 0.15770
+C3 C 0.27590 0.46710 0.20970
+C4 C -0.19980 0.30010 0.14960
+C5 C 0.40410 0.56840 0.15150
+C6 C 0.43490 0.10190 0.60660
+C7 C 0.59850 0.18550 0.59810
+C8 C 0.63970 0.27920 0.52050
+C9 C 0.41470 0.00890 0.70220
+C10 C 0.82360 0.36830 0.52310
+C11 C 0.03100 -0.10940 0.20480
+C12 C 0.10960 -0.07480 0.11490
+C13 C 0.23380 0.05990 0.11580
+C14 C -0.10190 -0.26590 0.19500
+C15 C 0.31000 0.08700 0.00530
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Sm1 O1 1_555 1_555
+O2 Sm1 1_555 1_555
+O3 Sm1 1_555 1_555
+O4 Sm1 1_555 1_555
+O5 Sm1 1_555 1_555
+O6 Sm1 1_555 1_555
+O7 Sm1 1_555 1_555
+O8 Sm1 1_555 1_555
+C1 O3 1_555 1_555
+C2 C1 1_555 1_555
+C3 O4 1_555 1_555
+C4 C1 1_555 1_555
+C5 C3 1_555 1_555
+C6 O5 1_555 1_555
+C7 C6 1_555 1_555
+C8 O6 1_555 1_555
+C9 C6 1_555 1_555
+C10 C8 1_555 1_555
+C11 O7 1_555 1_555
+C12 C11 1_555 1_555
+C13 O8 1_555 1_555
+C14 C11 1_555 1_555
+C15 C13 1_555 1_555
+C2 C3 1_555 1_555
+C7 C8 1_555 1_555
+C12 C13 1_555 1_555
+
+#END

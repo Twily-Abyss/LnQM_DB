@@ -1,0 +1,130 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_LUFROW
+_chemical_formula_moiety         '(C9 H7 N4 O6 Pr1)n'
+_chemical_name_systematic        
+catena-((\m-formato)-bis(\m-6-oxypyridazin-3(2H)-one)-praseodymium)
+_chemical_properties_biological  
+'tested for anti-bacterial activity against E.coli and S.aureus'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/n'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2yn'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2-z
+3 -x,-y,-z
+4 1/2+x,1/2-y,1/2+z
+_cell_length_a                   6.7628(7)
+_cell_length_b                   18.1094(19)
+_cell_length_c                   9.4864(10)
+_cell_angle_alpha                90
+_cell_angle_beta                 104.101(2)
+_cell_angle_gamma                90
+_cell_volume                     1126.79
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       block
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Pr1 Pr 0.59371(3) 0.60317(2) 0.59190(2)
+O2 O 0.8764(5) 0.23616(16) 0.9507(3)
+O6 O 0.6554(4) 0.65498(14) -0.1706(3)
+O3 O 0.2929(4) 0.58092(17) 0.6885(3)
+O1 O 0.6451(4) 0.47329(15) 0.6193(3)
+O4 O -0.0339(4) 0.59151(17) 0.6935(4)
+O5 O 0.7459(5) 0.59809(16) 0.3919(4)
+N2 N 0.6986(5) 0.35274(17) 0.6450(3)
+N1 N 0.7565(5) 0.29438(18) 0.7358(4)
+H1 H 0.744423 0.250456 0.694869
+N3 N 0.6846(5) 0.56334(19) 0.1555(4)
+N4 N 0.6612(5) 0.57320(18) 0.0107(4)
+C1 C 0.8299(6) 0.2959(2) 0.8802(4)
+C4 C 0.7158(6) 0.4183(2) 0.7067(5)
+C7 C 0.6688(6) 0.7035(2) 0.0637(5)
+H7 H 0.654842 0.752731 0.027762
+C9 C 0.1059(7) 0.5903(3) 0.6301(6)
+H9 H 0.068901 0.597100 0.527773
+C8 C 0.6595(6) 0.6422(2) -0.0354(4)
+C6 C 0.6974(6) 0.6906(2) 0.2076(5)
+H6 H 0.708463 0.730446 0.274151
+C2 C 0.8529(6) 0.3677(2) 0.9450(4)
+H2 H 0.904453 0.373190 1.046911
+C5 C 0.7109(7) 0.6159(3) 0.2582(5)
+C3 C 0.7999(6) 0.4279(2) 0.8585(5)
+H3A H 0.818882 0.476087 0.899057
+H3 H 0.684(8) 0.521(3) 0.182(5)
+Pr1_2 Pr -0.40629(3) 0.60317(2) 0.59190(2)
+Pr1_3 Pr 0.59371(3) 0.60317(2) -0.40810(2)
+Pr1_4 Pr 0.90629(3) 0.10317(2) 0.90810(2)
+Pr1_5 Pr 0.40629(3) 0.39683(2) 0.40810(2)
+O2_2 O 0.6236(5) 0.73616(16) 0.5493(3)
+O6_2 O 0.6554(4) 0.65498(14) 0.8294(3)
+O1_2 O 0.3549(4) 0.52671(15) 0.3807(3)
+O4_2 O 0.9661(4) 0.59151(17) 0.6935(4)
+N2_2 N 0.3014(5) 0.64726(17) 0.3550(3)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Pr1 O3 1_555 1_555
+Pr1 O1 1_555 1_555
+Pr1 O5 1_555 1_555
+Pr1 O2_2 1_555 1_555
+Pr1 O6_2 1_555 1_555
+Pr1 O1_2 1_555 1_555
+Pr1 O4_2 1_555 1_555
+Pr1 N2_2 1_555 1_555
+O2 C1 1_555 1_555
+O2 Pr1_4 1_555 1_555
+O6 C8 1_555 1_555
+O6 Pr1_3 1_555 1_555
+O3 C9 1_555 1_555
+O1 C4 1_555 1_555
+O1 Pr1_5 1_555 1_555
+O4 C9 1_555 1_555
+O4 Pr1_2 1_555 1_555
+O5 C5 1_555 1_555
+N2 N1 1_555 1_555
+N2 C4 1_555 1_555
+N2 Pr1_5 1_555 1_555
+N1 H1 1_555 1_555
+N1 C1 1_555 1_555
+N3 N4 1_555 1_555
+N3 C5 1_555 1_555
+N3 H3 1_555 1_555
+N4 C8 1_555 1_555
+C1 C2 1_555 1_555
+C4 C3 1_555 1_555
+C7 H7 1_555 1_555
+C7 C8 1_555 1_555
+C7 C6 1_555 1_555
+C9 H9 1_555 1_555
+C6 H6 1_555 1_555
+C6 C5 1_555 1_555
+C2 H2 1_555 1_555
+C2 C3 1_555 1_555
+C3 H3A 1_555 1_555
+Pr1_5 O1_2 1_555 1_555
+
+#END

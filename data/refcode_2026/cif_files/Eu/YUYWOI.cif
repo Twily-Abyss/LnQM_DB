@@ -1,0 +1,116 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_YUYWOI
+_chemical_formula_moiety         'C6 H11 N2 1+,(Br3 Eu1 1-)n'
+_chemical_name_systematic        
+'catena-[1-ethyl-3-methyl-1H-imidazol-3-ium tris(\m-bromo)-europium]'
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P b c a'
+_symmetry_Int_Tables_number      61
+_space_group_name_Hall           '-P 2ac 2ab'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,-y,1/2+z
+3 -x,1/2+y,1/2-z
+4 1/2+x,1/2-y,-z
+5 -x,-y,-z
+6 1/2+x,y,1/2-z
+7 x,1/2-y,1/2+z
+8 1/2-x,1/2+y,z
+_cell_length_a                   16.8482(6)
+_cell_length_b                   7.9425(2)
+_cell_length_c                   18.8146(6)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     2517.71
+_exptl_crystal_colour            yellow
+_exptl_crystal_description       block
+_cell_formula_units_Z            8
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Eu1 Eu 0.74666(3) 0.15242(5) 0.39419(2)
+Br1 Br 0.80487(6) -0.09277(11) 0.28173(5)
+Br2 Br 0.67587(6) 0.40519(11) 0.49603(5)
+Br3 Br 0.88757(5) 0.39266(11) 0.39769(5)
+Eu1_2 Eu 0.75334(3) -0.34758(5) 0.39419(2)
+Eu1_3 Eu 0.75334(3) 0.65242(5) 0.39419(2)
+Br1_2 Br 0.69513(6) 0.40723(11) 0.28173(5)
+Br2_2 Br 0.82413(6) -0.09481(11) 0.49603(5)
+Br3_2 Br 0.61243(5) -0.10734(11) 0.39769(5)
+N1 N 0.4081(7) 0.1626(15) 0.3945(6)
+N2 N 0.4218(6) 0.4184(13) 0.3459(6)
+C1 C 0.3789(7) 0.2810(13) 0.3539(7)
+H1 H 0.328833 0.268644 0.331266
+C2 C 0.4727(8) 0.2566(18) 0.4255(7)
+H2 H 0.503594 0.214314 0.463816
+C3 C 0.4869(8) 0.4171(17) 0.3945(6)
+H3 H 0.527113 0.498288 0.403419
+C4 C 0.3788(8) -0.0048(13) 0.4055(6)
+H4A H 0.322513 -0.009620 0.392460
+H4B H 0.384980 -0.035614 0.455590
+H4C H 0.408865 -0.083708 0.375808
+C5 C 0.4058(12) 0.567(2) 0.3064(10)
+H5A H 0.387946 0.657010 0.338938
+H5B H 0.362774 0.544568 0.271841
+C6 C 0.4793(6) 0.6226(12) 0.2676(5)
+H6A H 0.467811 0.725447 0.240738
+H6B H 0.496323 0.533763 0.234803
+H6C H 0.521743 0.645008 0.301970
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Eu1 Br1 1_555 1_555
+Eu1 Br2 1_555 1_555
+Eu1 Br3 1_555 1_555
+Eu1 Br1_2 1_555 1_555
+Eu1 Br2_2 1_555 1_555
+Eu1 Br3_2 1_555 1_555
+Br1 Eu1_2 1_555 1_555
+Br2 Eu1_3 1_555 1_555
+Br3 Eu1_3 1_555 1_555
+Eu1_2 Br2_2 1_555 1_555
+Eu1_2 Br3_2 1_555 1_555
+Eu1_3 Br1_2 1_555 1_555
+N1 C1 1_555 1_555
+N1 C2 1_555 1_555
+N1 C4 1_555 1_555
+N2 C1 1_555 1_555
+N2 C3 1_555 1_555
+N2 C5 1_555 1_555
+C1 H1 1_555 1_555
+C2 H2 1_555 1_555
+C2 C3 1_555 1_555
+C3 H3 1_555 1_555
+C4 H4A 1_555 1_555
+C4 H4B 1_555 1_555
+C4 H4C 1_555 1_555
+C5 H5A 1_555 1_555
+C5 H5B 1_555 1_555
+C5 C6 1_555 1_555
+C6 H6A 1_555 1_555
+C6 H6B 1_555 1_555
+C6 H6C 1_555 1_555
+
+#END

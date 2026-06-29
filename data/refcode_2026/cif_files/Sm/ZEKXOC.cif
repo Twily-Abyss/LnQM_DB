@@ -1,0 +1,153 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_ZEKXOC
+_chemical_formula_moiety         'C12 H28 I2 O5 Sm1'
+_chemical_name_systematic        
+Di-iodo-bis(dimethoxyethane)-(tetrahydrofuran)-samarium(ii)
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'C 2/c'
+_symmetry_Int_Tables_number      15
+_space_group_name_Hall           '-C 2yc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,y,1/2-z
+3 1/2+x,1/2+y,z
+4 1/2-x,1/2+y,1/2-z
+5 -x,-y,-z
+6 x,-y,1/2+z
+7 1/2-x,1/2-y,-z
+8 1/2+x,1/2-y,1/2+z
+_cell_length_a                   13.0111(14)
+_cell_length_b                   11.3727(10)
+_cell_length_c                   15.383(2)
+_cell_angle_alpha                90
+_cell_angle_beta                 114.989(8)
+_cell_angle_gamma                90
+_cell_volume                     2063.16
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Sm1 Sm 0.50000 0.00442(3) 0.75000
+I1 I 0.24338(3) 0.00132(4) 0.58205(3)
+O1 O 0.53298(35) 0.17891(33) 0.65612(31)
+O2 O 0.61626(34) -0.04671(34) 0.64980(30)
+O3 O 0.50000 -0.21801(46) 0.75000
+C1 C 0.45379(66) 0.27318(58) 0.61835(57)
+C2 C 0.58137(61) 0.15068(55) 0.59122(48)
+C3 C 0.66907(56) 0.05772(54) 0.63536(49)
+C4 C 0.69205(59) -0.14526(57) 0.66900(53)
+C5 C 0.43851(57) -0.29123(52) 0.66639(48)
+C6 C 0.48378(59) -0.41512(53) 0.69676(51)
+H1 H 0.4821 0.3290 0.5870
+H2 H 0.3825 0.2426 0.5730
+H3 H 0.4435 0.3112 0.6698
+H4 H 0.6207 0.2180 0.5828
+H5 H 0.5241 0.1283 0.5296
+H6 H 0.7047 0.0397 0.5936
+H7 H 0.7273 0.0827 0.6957
+H8 H 0.7251 -0.1475 0.6238
+H9 H 0.7508 -0.1352 0.7325
+H10 H 0.6526 -0.2176 0.6658
+H11 H 0.4492 -0.2668 0.6110
+H12 H 0.3589 -0.2900 0.6511
+H13 H 0.5493 -0.4279 0.6843
+H14 H 0.4285 -0.4748 0.6647
+I1A I 0.75662(3) 0.00132(4) 0.91795(3)
+O1A O 0.46702(35) 0.17891(33) 0.84388(31)
+O2A O 0.38374(34) -0.04671(34) 0.85020(30)
+C5A C 0.56149(57) -0.29123(52) 0.83361(48)
+C6A C 0.51622(59) -0.41512(53) 0.80324(51)
+C1A C 0.54621(66) 0.27318(58) 0.88165(57)
+C2A C 0.41863(61) 0.15068(55) 0.90878(48)
+C3A C 0.33093(56) 0.05772(54) 0.86464(49)
+C4A C 0.30795(59) -0.14526(57) 0.83100(53)
+H11A H 0.5508 -0.2668 0.8890
+H12A H 0.6411 -0.2900 0.8489
+H13A H 0.4507 -0.4279 0.8157
+H14A H 0.5715 -0.4748 0.8353
+H1A H 0.5179 0.3290 0.9130
+H2A H 0.6175 0.2426 0.9270
+H3A H 0.5565 0.3112 0.8302
+H4A H 0.3793 0.2180 0.9172
+H5A H 0.4759 0.1283 0.9704
+H6A H 0.2953 0.0397 0.9064
+H7A H 0.2727 0.0827 0.8043
+H8A H 0.2749 -0.1475 0.8762
+H9A H 0.2492 -0.1352 0.7675
+H10A H 0.3474 -0.2176 0.8342
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Sm1 I1 1_555 1_555
+O1 Sm1 1_555 1_555
+O2 Sm1 1_555 1_555
+O3 Sm1 1_555 1_555
+C1 O1 1_555 1_555
+C2 O1 1_555 1_555
+C3 O2 1_555 1_555
+C4 O2 1_555 1_555
+C5 O3 1_555 1_555
+C6 C5 1_555 1_555
+H1 C1 1_555 1_555
+H2 C1 1_555 1_555
+H3 C1 1_555 1_555
+H4 C2 1_555 1_555
+H5 C2 1_555 1_555
+H6 C3 1_555 1_555
+H7 C3 1_555 1_555
+H8 C4 1_555 1_555
+H9 C4 1_555 1_555
+H10 C4 1_555 1_555
+H11 C5 1_555 1_555
+H12 C5 1_555 1_555
+H13 C6 1_555 1_555
+H14 C6 1_555 1_555
+I1A Sm1 1_555 1_555
+O1A Sm1 1_555 1_555
+O2A Sm1 1_555 1_555
+C5A O3 1_555 1_555
+C6A C6 1_555 1_555
+C1A O1A 1_555 1_555
+C2A O1A 1_555 1_555
+C3A O2A 1_555 1_555
+C4A O2A 1_555 1_555
+H11A C5A 1_555 1_555
+H12A C5A 1_555 1_555
+H13A C6A 1_555 1_555
+H14A C6A 1_555 1_555
+H1A C1A 1_555 1_555
+H2A C1A 1_555 1_555
+H3A C1A 1_555 1_555
+H4A C2A 1_555 1_555
+H5A C2A 1_555 1_555
+H6A C3A 1_555 1_555
+H7A C3A 1_555 1_555
+H8A C4A 1_555 1_555
+H9A C4A 1_555 1_555
+H10A C4A 1_555 1_555
+C2 C3 1_555 1_555
+C5A C6A 1_555 1_555
+C2A C3A 1_555 1_555
+
+#END

@@ -1,0 +1,120 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_LOYTAX
+_chemical_formula_moiety         '(C6 Co1 Dy1 N6)n'
+_chemical_name_systematic        
+catena-[hexakis(\m-cyano)-cobalt(iii)-dysprosium(iii)]
+_symmetry_cell_setting           hexagonal
+_symmetry_space_group_name_H-M   'P 63/m m c'
+_symmetry_Int_Tables_number      194
+_space_group_name_Hall           '-P 6c 2c'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,1/2+z
+3 -y,x-y,z
+4 -x+y,-x,z
+5 x-y,x,1/2+z
+6 y,-x+y,1/2+z
+7 x-y,-y,-z
+8 -x,-x+y,-z
+9 y,x,-z
+10 -y,-x,1/2-z
+11 x,x-y,1/2-z
+12 -x+y,y,1/2-z
+13 -x,-y,-z
+14 x,y,1/2-z
+15 y,-x+y,-z
+16 x-y,x,-z
+17 -x+y,-x,1/2-z
+18 -y,x-y,1/2-z
+19 -x+y,y,z
+20 x,x-y,z
+21 -y,-x,z
+22 y,x,1/2+z
+23 -x,-x+y,1/2+z
+24 x-y,-y,1/2+z
+_cell_length_a                   7.4001(8)
+_cell_length_b                   7.4001(8)
+_cell_length_c                   13.0435(7)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                120
+_cell_volume                     618.586
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       block
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+C1 C 0.1188(8) 0.2376(16) 0.0844(6)
+N1 N 0.1912(6) 0.3823(13) 0.1360(6)
+Dy1 Dy 0.333333 0.666667 0.25
+Co1 Co 0 0 0
+C2 C -0.2376(16) -0.1188(18) 0.0844(6)
+N2 N -0.3823(13) -0.1911(14) 0.1360(6)
+C3 C 0.1188(18) -0.1188(8) 0.0844(6)
+N3 N 0.1911(14) -0.1912(6) 0.1360(6)
+C4 C -0.1188(18) -0.2376(16) -0.0844(6)
+N4 N -0.1911(14) -0.3823(13) -0.1360(6)
+C5 C -0.1188(8) 0.1188(18) -0.0844(6)
+N5 N -0.1912(6) 0.1911(14) -0.1360(6)
+C6 C 0.2376(16) 0.1188(8) -0.0844(6)
+N6 N 0.3823(13) 0.1912(6) -0.1360(6)
+N2_2 N 0.6177(13) 0.8089(14) 0.1360(6)
+N3_2 N 0.1911(14) 0.8088(6) 0.1360(6)
+N1_2 N 0.6177(13) 0.8088(6) 0.3640(6)
+N1_3 N 0.1912(6) 0.8089(14) 0.3640(6)
+N1_4 N 0.1911(14) 0.3823(13) 0.3640(6)
+Dy1_2 Dy -0.666667 -0.333333 0.25
+Dy1_3 Dy 0.333333 -0.333333 0.25
+Dy1_4 Dy -0.333333 -0.666667 -0.25
+Dy1_5 Dy -0.333333 0.333333 -0.25
+Dy1_6 Dy 0.666667 0.333333 -0.25
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+C1 N1 1_555 1_555
+C1 Co1 1_555 1_555
+N1 Dy1 1_555 1_555
+Dy1 N2_2 1_555 1_555
+Dy1 N3_2 1_555 1_555
+Dy1 N1_2 1_555 1_555
+Dy1 N1_3 1_555 1_555
+Dy1 N1_4 1_555 1_555
+Co1 C2 1_555 1_555
+Co1 C3 1_555 1_555
+Co1 C4 1_555 1_555
+Co1 C5 1_555 1_555
+Co1 C6 1_555 1_555
+C2 N2 1_555 1_555
+N2 Dy1_2 1_555 1_555
+C3 N3 1_555 1_555
+N3 Dy1_3 1_555 1_555
+C4 N4 1_555 1_555
+N4 Dy1_4 1_555 1_555
+C5 N5 1_555 1_555
+N5 Dy1_5 1_555 1_555
+C6 N6 1_555 1_555
+N6 Dy1_6 1_555 1_555
+
+#END

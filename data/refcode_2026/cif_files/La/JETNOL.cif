@@ -1,0 +1,113 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_JETNOL
+_chemical_formula_moiety         '(C6 H6 Cr1 La1 N6 O3)n,2n(H2 O1)'
+_chemical_name_systematic        
+'catena(Triaqua-hexakis(\m~2~-cyano)-chromium-lanthanum) dihydrate'
+_symmetry_cell_setting           hexagonal
+_symmetry_space_group_name_H-M   'P 63/m'
+_symmetry_Int_Tables_number      176
+_space_group_name_Hall           '-P 6c'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -y,x-y,z
+3 -x+y,-x,z
+4 -x,-y,1/2+z
+5 y,-x+y,1/2+z
+6 x-y,x,1/2+z
+7 -x,-y,-z
+8 y,-x+y,-z
+9 x-y,x,-z
+10 x,y,1/2-z
+11 -y,x-y,1/2-z
+12 -x+y,-x,1/2-z
+_cell_length_a                   7.7053(4)
+_cell_length_b                   7.7053(4)
+_cell_length_c                   14.8155(9)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                120
+_cell_volume                     761.774
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+La1 La 0.33334 -0.33333 -0.7500
+Cr1 Cr 1.00000 0.00000 -0.5000
+C1 C 0.7484(6) -0.1424(6) -0.5807(3)
+N1 N 0.6103(6) -0.2199(5) -0.6254(4)
+O2 O -0.0525(7) -0.4890(7) -0.7500
+C1B C 1.1092(8) 0.2516(6) -0.5807(3)
+N1A N 0.2199(5) -0.1698(8) -0.6254(4)
+N1B N 0.1698(8) -0.6103(6) -0.6254(4)
+N1I N 0.6103(6) -0.2199(5) -0.8746(4)
+N1J N 0.2199(5) -0.1698(8) -0.8746(4)
+N1K N 0.1698(8) -0.6103(6) -0.8746(4)
+O2A O 0.4890(7) -0.5635(10) -0.7500
+O2B O 0.5635(10) 0.0525(7) -0.7500
+C1A C 1.1424(6) -0.1092(8) -0.5807(3)
+C1H C 0.8908(8) -0.2516(6) -0.4193(3)
+C1F C 1.2516(6) 0.1424(6) -0.4193(3)
+C1G C 0.8576(6) 0.1092(8) -0.4193(3)
+C1A_2 C 0.1424(6) -0.1092(8) -0.5807(3)
+C1B_2 C 0.1092(8) -0.7484(6) -0.5807(3)
+C1I C 0.7484(6) -0.1424(6) -0.9193(3)
+C1J C 0.1424(6) -0.1092(8) -0.9193(3)
+C1K C 0.1092(8) -0.7484(6) -0.9193(3)
+Cr1_2 Cr 0.00000 0.00000 -0.5000
+Cr1_3 Cr 0.00000 -1.00000 -0.5000
+Cr1C Cr 1.00000 0.00000 -1.0000
+Cr1C_2 Cr 0.00000 0.00000 -1.0000
+Cr1C_3 Cr 0.00000 -1.00000 -1.0000
+O1 O -1.66667 -0.33333 0.9097(8)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+La1 N1 1_555 1_555
+Cr1 C1 1_555 1_555
+C1 N1 1_555 1_555
+O2 La1 1_555 1_555
+C1B Cr1 1_555 1_555
+N1A La1 1_555 1_555
+N1B La1 1_555 1_555
+N1I La1 1_555 1_555
+N1J La1 1_555 1_555
+N1K La1 1_555 1_555
+O2A La1 1_555 1_555
+O2B La1 1_555 1_555
+C1A Cr1 1_555 1_555
+C1H Cr1 1_555 1_555
+C1F Cr1 1_555 1_555
+C1G Cr1 1_555 1_555
+C1A_2 N1A 1_555 1_555
+C1B_2 N1B 1_555 1_555
+C1I N1I 1_555 1_555
+C1J N1J 1_555 1_555
+C1K N1K 1_555 1_555
+Cr1_2 C1A_2 1_555 1_555
+Cr1_3 C1B_2 1_555 1_555
+Cr1C C1I 1_555 1_555
+Cr1C_2 C1J 1_555 1_555
+Cr1C_3 C1K 1_555 1_555
+
+#END

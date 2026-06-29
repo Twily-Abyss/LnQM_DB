@@ -1,0 +1,108 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_USIQUK
+_chemical_formula_moiety         '(H4 N2 Yb1)n'
+_chemical_name_systematic        catena-(bis(\m-amide)-ytterbium(ii))
+_symmetry_cell_setting           tetragonal
+_symmetry_space_group_name_H-M   'I 41/a m d'
+_symmetry_Int_Tables_number      141
+_space_group_name_Hall           'I 4bw 2bw -1bw'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2-y,1/2+z
+3 -y,1/2+x,1/4+z
+4 1/2+y,-x,3/4+z
+5 1/2-x,y,3/4-z
+6 x,1/2-y,1/4-z
+7 1/2+y,1/2+x,1/2-z
+8 -y,-x,-z
+9 -x,1/2-y,1/4-z
+10 1/2+x,y,3/4-z
+11 y,-x,-z
+12 1/2-y,1/2+x,1/2-z
+13 1/2+x,1/2-y,1/2+z
+14 -x,y,z
+15 1/2-y,-x,3/4+z
+16 y,1/2+x,1/4+z
+17 1/2+x,1/2+y,1/2+z
+18 -x,-y,z
+19 1/2-y,x,3/4+z
+20 y,1/2-x,1/4+z
+21 -x,1/2+y,1/4-z
+22 1/2+x,-y,3/4-z
+23 y,x,-z
+24 1/2-y,1/2-x,1/2-z
+25 1/2-x,-y,3/4-z
+26 x,1/2+y,1/4-z
+27 1/2+y,1/2-x,1/2-z
+28 -y,x,-z
+29 x,-y,z
+30 1/2-x,1/2+y,1/2+z
+31 -y,1/2-x,1/4+z
+32 1/2+y,x,3/4+z
+_cell_length_a                   5.19598(13)
+_cell_length_b                   5.19598(13)
+_cell_length_c                   10.4129(4)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     281.13
+_exptl_crystal_colour            red
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Yb1 Yb 0 0 0
+N1 N 0 0 0.2481(14)
+H1 H 0.15699 0 0.30790
+H2 H -0.15699 0 0.30790
+N2 N 0 -0.5 0.0019(14)
+H3 H 0.15699 -0.5 -0.05790
+H4 H -0.15699 -0.5 -0.05790
+Yb1_2 Yb 0 -1 0
+Yb1_3 Yb 0 -0.5 0.25
+Yb1_4 Yb 0 0.5 0.25
+N1_2 N -0.5 0 -0.0019(14)
+N1_3 N 0.5 0 -0.0019(14)
+N2_2 N 0 0.5 0.0019(14)
+N1_4 N 0 0 -0.2481(14)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Yb1 N1 1_555 1_555
+Yb1 N2 1_555 1_555
+Yb1 N1_2 1_555 1_555
+Yb1 N1_3 1_555 1_555
+Yb1 N2_2 1_555 1_555
+Yb1 N1_4 1_555 1_555
+N1 H1 1_555 1_555
+N1 H2 1_555 1_555
+N1 Yb1_3 1_555 1_555
+N1 Yb1_4 1_555 1_555
+N2 H3 1_555 1_555
+N2 H4 1_555 1_555
+N2 Yb1_2 1_555 1_555
+N2 Yb1_3 1_555 1_555
+Yb1_4 N2_2 1_555 1_555
+
+#END

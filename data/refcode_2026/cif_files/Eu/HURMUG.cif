@@ -1,0 +1,137 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_HURMUG
+_chemical_formula_moiety         '(C4 H12 Eu1 O7 1+)n,n(Br3 Hg1 1-),H2 O1'
+_chemical_name_systematic        
+'catena-[bis(\m-acetato)-triaqua-europium(iii) bis(\m-bromo)-bromo-mercury(ii) monohydrate]'
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   7.8918(6)
+_cell_length_b                   10.0063(8)
+_cell_length_c                   10.2569(8)
+_cell_angle_alpha                99.591(3)
+_cell_angle_beta                 105.243(3)
+_cell_angle_gamma                91.520(3)
+_cell_volume                     768.437
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       block
+_cell_formula_units_Z            2
+_exptl_crystal_recrystallization_method methanol
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Hg1 Hg 0.71909(2) 0.52420(2) 0.93984(2)
+Br1 Br 0.65094(6) 0.57872(4) 0.69191(4)
+Br2 Br 0.97081(6) 0.68380(5) 1.10004(5)
+Br3 Br 0.55630(6) 0.31160(5) 0.96684(5)
+Hg1_2 Hg 0.28091(2) 0.47580(2) 1.06016(2)
+Hg1_3 Hg 1.28091(2) 0.47580(2) 1.06016(2)
+Br2_2 Br 1.02919(6) 0.31620(5) 0.89996(5)
+Br3_2 Br 0.44370(6) 0.68840(5) 1.03316(5)
+Eu1 Eu 0.74110(3) 0.05157(2) 0.46994(2)
+O1 O 0.4377(4) 0.0251(3) 0.3682(3)
+O2 O 0.1489(4) 0.0032(3) 0.2997(3)
+O3 O 1.0340(4) 0.1426(3) 0.5320(3)
+O4 O 1.3170(4) 0.1939(3) 0.5915(3)
+O5 O 0.6596(4) 0.2425(3) 0.6110(3)
+H5A H 0.719828 0.327720 0.644221
+H5B H 0.560893 0.247561 0.644765
+O6 O 0.7177(4) 0.2499(3) 0.3567(4)
+H6A H 0.749852 0.230335 0.280855
+H6B H 0.794469 0.315142 0.407438
+O7 O 0.7796(4) -0.0137(3) 0.2366(3)
+H7A H 0.775339 -0.104855 0.213136
+H7B H 0.888864 0.012298 0.233965
+C1 C 0.2927(6) 0.0250(4) 0.2738(4)
+C2 C 0.2980(7) 0.0449(5) 0.1325(5)
+H2A H 0.256672 -0.040115 0.067106
+H2B H 0.419053 0.071207 0.134015
+H2C H 0.221612 0.116584 0.104603
+C3 C 1.1627(5) 0.2321(4) 0.5694(4)
+C4 C 1.1342(6) 0.3802(4) 0.5895(5)
+H4A H 1.204166 0.424667 0.681121
+H4B H 1.009169 0.392291 0.580857
+H4C H 1.170670 0.420990 0.519715
+Eu1_2 Eu 0.25890(3) -0.05157(2) 0.53006(2)
+Eu1_3 Eu 1.25890(3) -0.05157(2) 0.53006(2)
+O1_2 O 0.5623(4) -0.0251(3) 0.6318(3)
+O2_2 O 0.8511(4) -0.0032(3) 0.7003(3)
+O3_2 O 0.9660(4) -0.1426(3) 0.4680(3)
+O4_2 O 0.6830(4) -0.1939(3) 0.4085(3)
+O8 O 0.9361(6) 0.2547(6) 0.1992(5)
+H8A H 1.048754 0.255818 0.236543
+H8B H 0.926637 0.255410 0.112886
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Hg1 Br1 1_555 1_555
+Hg1 Br2 1_555 1_555
+Hg1 Br3 1_555 1_555
+Hg1 Br2_2 1_555 1_555
+Hg1 Br3_2 1_555 1_555
+Br2 Hg1_3 1_555 1_555
+Br3 Hg1_2 1_555 1_555
+Hg1_2 Br3_2 1_555 1_555
+Hg1_3 Br2_2 1_555 1_555
+Eu1 O1 1_555 1_555
+Eu1 O3 1_555 1_555
+Eu1 O5 1_555 1_555
+Eu1 O6 1_555 1_555
+Eu1 O7 1_555 1_555
+Eu1 O1_2 1_555 1_555
+Eu1 O2_2 1_555 1_555
+Eu1 O3_2 1_555 1_555
+Eu1 O4_2 1_555 1_555
+O1 C1 1_555 1_555
+O1 Eu1_2 1_555 1_555
+O2 C1 1_555 1_555
+O2 Eu1_2 1_555 1_555
+O3 C3 1_555 1_555
+O3 Eu1_3 1_555 1_555
+O4 C3 1_555 1_555
+O4 Eu1_3 1_555 1_555
+O5 H5A 1_555 1_555
+O5 H5B 1_555 1_555
+O6 H6A 1_555 1_555
+O6 H6B 1_555 1_555
+O7 H7A 1_555 1_555
+O7 H7B 1_555 1_555
+C1 C2 1_555 1_555
+C2 H2A 1_555 1_555
+C2 H2B 1_555 1_555
+C2 H2C 1_555 1_555
+C3 C4 1_555 1_555
+C4 H4A 1_555 1_555
+C4 H4B 1_555 1_555
+C4 H4C 1_555 1_555
+Eu1_2 O1_2 1_555 1_555
+Eu1_3 O3_2 1_555 1_555
+O8 H8A 1_555 1_555
+O8 H8B 1_555 1_555
+
+#END

@@ -1,0 +1,128 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_KARTII
+_chemical_formula_moiety         '(O12 S3 Sm1 3-)n,2n(H3 O1 1+),n(C2 H8 N1 1+)'
+_chemical_name_systematic        
+"catena-(Dioxonium dimethylammonium bis(\m~2~-sulfato-O,O',O'')-(sulfato-O,O')-samarium)"
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   9.237(3)
+_cell_length_b                   9.364(3)
+_cell_length_c                   9.557(3)
+_cell_angle_alpha                70.491(2)
+_cell_angle_beta                 78.215(3)
+_cell_angle_gamma                79.378(3)
+_cell_volume                     756.689
+_exptl_crystal_colour            'light yellow'
+_exptl_crystal_description       block
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Sm1 Sm 0.050430(13) -1.103912(13) 0.251289(13)
+S1 S -0.12181(8) -1.19307(7) 0.05216(7)
+S2 S -0.20230(7) -0.97921(7) 0.45737(7)
+S3 S 0.25894(8) -1.40509(8) 0.32078(9)
+O1 O -0.1121(2) -0.8912(2) 0.3157(2)
+O2 O -0.3577(2) -0.9572(2) 0.4364(2)
+O3 O -0.1357(2) -1.1397(2) 0.4814(2)
+O4 O -0.1906(2) -0.9258(2) 0.5818(2)
+O5 O -0.1825(2) -1.1499(3) 0.1912(2)
+O6 O 0.0393(2) -1.1707(3) 0.0242(2)
+O7 O -0.1906(2) -1.0844(2) -0.0740(2)
+O8 O -0.1438(3) -1.3457(3) 0.0696(3)
+O9 O 0.0968(2) -1.3702(2) 0.3792(2)
+O10 O 0.2977(2) -1.2565(2) 0.2095(2)
+O11 O 0.2784(3) -1.5229(2) 0.2494(3)
+O12 O 0.3458(3) -1.4488(3) 0.4423(3)
+Sm1A Sm -0.050430(13) -0.896088(13) 0.748711(13)
+Sm1A_2 Sm -0.050430(13) -0.896088(13) -0.251289(13)
+O4A O 0.1906(2) -1.0742(2) 0.4182(2)
+O7A O 0.1906(2) -0.9156(2) 0.0740(2)
+O13 O -0.4425(3) -1.2425(3) 0.4094(3)
+H1 H -0.3722(13) -1.214(2) 0.3387(16)
+H2 H -0.493(2) -1.1752(12) 0.4467(19)
+H3 H -0.430(3) -1.3320(10) 0.468(2)
+O14 O -0.0130(3) -0.6062(3) 0.2942(3)
+H4 H -0.052(2) -0.5353(15) 0.2254(14)
+H5 H -0.019(3) -0.6956(9) 0.295(2)
+H6 H -0.020(3) -0.5907(17) 0.3774(10)
+C1 C -0.3546(5) -0.6334(4) 0.1325(5)
+H7 H -0.2527 -0.6143 0.1134
+H8 H -0.3963 -0.6385 0.2344
+H9 H -0.4105 -0.5521 0.0654
+C2 C -0.5122(4) -0.8222(5) 0.1322(5)
+H10 H -0.5059 -0.9174 0.1125
+H11 H -0.5711 -0.7442 0.0653
+H12 H -0.5579 -0.8329 0.2342
+N1 N -0.3614(3) -0.7795(3) 0.1084(3)
+H13 H -0.3183 -0.7745 0.0138
+H14 H -0.3071 -0.8542 0.1708
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Sm1 O1 1_555 1_555
+S1 O5 1_555 1_555
+S2 O1 1_555 1_555
+S3 O9 1_555 1_555
+O2 S2 1_555 1_555
+O3 Sm1 1_555 1_555
+O4 S2 1_555 1_555
+O5 Sm1 1_555 1_555
+O6 Sm1 1_555 1_555
+O7 S1 1_555 1_555
+O8 S1 1_555 1_555
+O9 Sm1 1_555 1_555
+O10 Sm1 1_555 1_555
+O11 S3 1_555 1_555
+O12 S3 1_555 1_555
+O13 H1 1_555 1_555
+H2 O13 1_555 1_555
+H3 O13 1_555 1_555
+O14 H4 1_555 1_555
+H5 O14 1_555 1_555
+H6 O14 1_555 1_555
+C1 H7 1_555 1_555
+H8 C1 1_555 1_555
+H9 C1 1_555 1_555
+C2 H10 1_555 1_555
+H11 C2 1_555 1_555
+H12 C2 1_555 1_555
+N1 C1 1_555 1_555
+H13 N1 1_555 1_555
+H14 N1 1_555 1_555
+Sm1A O4 1_555 1_555
+Sm1A_2 O7 1_555 1_555
+O4A Sm1 1_555 1_555
+O7A Sm1 1_555 1_555
+S1 O6 1_555 1_555
+S2 O3 1_555 1_555
+S3 O10 1_555 1_555
+C2 N1 1_555 1_555
+
+#END

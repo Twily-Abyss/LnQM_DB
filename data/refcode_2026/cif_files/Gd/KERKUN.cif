@@ -1,0 +1,119 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_KERKUN
+_chemical_formula_moiety         '3(C4 H12 N1 1+),C7 H6 Gd1 N6 O2 S6 3-'
+_chemical_name_systematic        
+'tris(Tetramethylammonium) aqua-methanol-hexakis(isothiocyanato)-gadolinium(iii)'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21'
+_symmetry_Int_Tables_number      4
+_space_group_name_Hall           'P 2yb'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,-z
+_cell_length_a                   8.993(4)
+_cell_length_b                   22.460(13)
+_cell_length_c                   8.893(5)
+_cell_angle_alpha                90
+_cell_angle_beta                 91.01(5)
+_cell_angle_gamma                90
+_cell_volume                     1795.95
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Gd1 Gd 0.15239(5) 0.2500 0.44115(5)
+S1 S 0.3417(4) 0.0395(2) 0.2919(6)
+S2 S 0.0868(6) 0.0803(2) 0.8282(5)
+S3 S 0.2925(5) 0.3564(2) 0.9429(4)
+S4 S -0.3589(4) 0.1672(2) 0.2610(5)
+S5 S -0.3360(5) 0.3356(3) 0.6560(6)
+S6 S 0.2684(8) 0.4631(2) 0.2394(5)
+O1 O 0.4222(8) 0.2560(8) 0.4296(11)
+O2 O 0.1618(11) 0.2586(7) 0.1676(9)
+N1 N 0.2515(13) 0.1536(5) 0.3509(14)
+N2 N 0.1012(15) 0.1777(6) 0.6399(12)
+N3 N 0.2477(13) 0.2986(6) 0.6719(12)
+N4 N -0.0770(12) 0.2036(7) 0.3418(14)
+N5 N -0.0617(12) 0.3017(6) 0.5434(15)
+N6 N 0.1983(16) 0.3525(5) 0.3625(13)
+C1 C 0.2865(14) 0.1065(6) 0.3286(15)
+C2 C 0.0953(15) 0.1366(7) 0.7144(15)
+C3 C 0.2687(13) 0.3202(6) 0.7860(13)
+C4 C -0.1956(14) 0.1901(6) 0.3063(14)
+C5 C -0.1757(15) 0.3165(7) 0.5932(15)
+C6 C 0.2330(18) 0.3969(7) 0.3121(15)
+C7 C 0.1187(27) 0.2174(10) 0.0555(20)
+N7 N 0.5639(16) 0.1371(7) 0.7958(16)
+C8 C 0.4793(26) 0.1889(10) 0.8427(27)
+C9 C 0.5085(27) 0.1061(12) 0.6449(19)
+C10 C 0.7222(26) 0.1503(13) 0.8007(32)
+C11 C 0.5244(30) 0.0894(12) 0.9094(26)
+N8 N 0.7429(15) 0.3960(7) 0.1463(18)
+C12 C 0.6589(23) 0.3386(10) 0.1698(23)
+C13 C 0.6719(23) 0.4339(9) 0.0362(22)
+C14 C 0.8895(28) 0.3836(14) 0.1106(32)
+C15 C 0.7604(33) 0.4291(14) 0.2929(29)
+N9 N 0.8868(12) 0.0032(6) 0.3147(12)
+C16 C 0.7228(15) -0.0051(8) 0.3213(18)
+C17 C 0.9228(19) 0.0311(7) 0.1706(15)
+C18 C 0.9356(18) 0.0442(7) 0.4387(16)
+C19 C 0.9705(18) -0.0545(8) 0.3329(19)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Gd1 O1 1_555 1_555
+S1 C1 1_555 1_555
+S2 C2 1_555 1_555
+S3 C3 1_555 1_555
+S4 C4 1_555 1_555
+S5 C5 1_555 1_555
+S6 C6 1_555 1_555
+O2 Gd1 1_555 1_555
+N1 Gd1 1_555 1_555
+N2 Gd1 1_555 1_555
+N3 Gd1 1_555 1_555
+N4 Gd1 1_555 1_555
+N5 Gd1 1_555 1_555
+N6 Gd1 1_555 1_555
+N7 C8 1_555 1_555
+N8 C12 1_555 1_555
+N9 C16 1_555 1_555
+C1 N1 1_555 1_555
+C2 N2 1_555 1_555
+C3 N3 1_555 1_555
+C4 N4 1_555 1_555
+C5 N5 1_555 1_555
+C6 N6 1_555 1_555
+C7 O2 1_555 1_555
+C9 N7 1_555 1_555
+C10 N7 1_555 1_555
+C11 N7 1_555 1_555
+C13 N8 1_555 1_555
+C14 N8 1_555 1_555
+C15 N8 1_555 1_555
+C17 N9 1_555 1_555
+C18 N9 1_555 1_555
+C19 N9 1_555 1_555
+
+#END

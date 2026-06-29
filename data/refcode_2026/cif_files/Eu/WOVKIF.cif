@@ -1,0 +1,146 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_WOVKIF
+_chemical_formula_moiety         '(Eu1 O6 S2 1-)3n,C1 H6 N3 1+,2(Na1 1+)'
+_chemical_name_systematic        
+'catena-[diaminomethaniminium di-sodium tris(bis(\m-sulfito)-europium(iii))]'
+_symmetry_cell_setting           rhombohedral
+_symmetry_space_group_name_H-M   'R -3 c'
+_symmetry_Int_Tables_number      167
+_space_group_name_Hall           '-R 3 2"c'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -y,x-y,z
+3 -x+y,-x,z
+4 y,x,1/2-z
+5 x-y,-y,1/2-z
+6 -x,-x+y,1/2-z
+7 2/3+x,1/3+y,1/3+z
+8 2/3-y,1/3+x-y,1/3+z
+9 2/3-x+y,1/3-x,1/3+z
+10 2/3+y,1/3+x,5/6-z
+11 2/3+x-y,1/3-y,5/6-z
+12 2/3-x,1/3-x+y,5/6-z
+13 1/3+x,2/3+y,2/3+z
+14 1/3-y,2/3+x-y,2/3+z
+15 1/3-x+y,2/3-x,2/3+z
+16 1/3+y,2/3+x,1/6-z
+17 1/3+x-y,2/3-y,1/6-z
+18 1/3-x,2/3-x+y,1/6-z
+19 -x,-y,-z
+20 y,-x+y,-z
+21 x-y,x,-z
+22 -y,-x,1/2+z
+23 -x+y,y,1/2+z
+24 x,x-y,1/2+z
+25 2/3-x,1/3-y,1/3-z
+26 2/3+y,1/3-x+y,1/3-z
+27 2/3+x-y,1/3+x,1/3-z
+28 2/3-y,1/3-x,5/6+z
+29 2/3-x+y,1/3+y,5/6+z
+30 2/3+x,1/3+x-y,5/6+z
+31 1/3-x,2/3-y,2/3-z
+32 1/3+y,2/3-x+y,2/3-z
+33 1/3+x-y,2/3+x,2/3-z
+34 1/3-y,2/3-x,1/6+z
+35 1/3-x+y,2/3+y,1/6+z
+36 1/3+x,2/3+x-y,1/6+z
+_cell_length_a                   21.2276(11)
+_cell_length_b                   21.2276(11)
+_cell_length_c                   7.8732(6)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                120
+_cell_volume                     3072.44
+_exptl_crystal_colour            'light colorless'
+_exptl_crystal_description       block
+_cell_formula_units_Z            6
+_exptl_crystal_preparation       Luminescent
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Eu1 Eu 0.000000 0.47705(3) 0.750000
+S1 S 0.15336(10) 0.44934(11) 0.7178(3)
+O1 O 0.0764(3) 0.4326(3) 0.6734(8)
+O2 O 0.1870(3) 0.4450(3) 0.5531(8)
+O3 O 0.1383(3) 0.3762(3) 0.8018(8)
+S2 S -0.15336(10) 0.29598(15) 0.7822(3)
+O4 O -0.0764(3) 0.3562(4) 0.8266(8)
+O5 O -0.1870(3) 0.2580(4) 0.9469(8)
+O6 O -0.1383(3) 0.2379(4) 0.6982(8)
+Eu1_2 Eu 0.143717(30) 0.333333 1.083333
+Eu1_3 Eu -0.14372(3) 0.189617(30) 0.416667
+Eu1_4 Eu 0.189617(30) 0.333333 0.583333
+Eu1_5 Eu -0.18962(3) 0.143717(30) 0.916667
+O2_2 O 0.1117(3) 0.5913(4) 0.7802(8)
+O2_3 O -0.1117(3) 0.4797(3) 0.7198(8)
+O3_2 O 0.0429(3) 0.4716(3) 1.0315(8)
+O3_3 O -0.0429(3) 0.4288(4) 0.4685(8)
+O3_4 O 0.0429(3) 0.5712(4) 0.5315(8)
+O3_5 O -0.0429(3) 0.5284(3) 0.9685(8)
+Na1 Na 0.0381(4) 0.3714(4) 0.416667
+N1 N 0.2708(6) 0.6041(6) 0.416667
+H1A H 0.229336 0.604124 0.416668
+C1 C 0.333333 0.666667 0.416667
+N2 N 0.3959(6) 0.6667(8) 0.416667
+H2 H 0.395876 0.625212 0.416668
+N3 N 0.3333(8) 0.7292(6) 0.416667
+H3 H 0.374788 0.770664 0.416668
+H4 H 0.270791 0.562669 0.416665
+H5 H 0.291879 0.729209 0.416665
+H6 H 0.437331 0.708121 0.416665
+H1B? H 0.229336 0.604124 0.416668
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Eu1 O1 1_555 1_555
+Eu1 O4 1_555 1_555
+Eu1 O2_2 1_555 1_555
+Eu1 O2_3 1_555 1_555
+Eu1 O3_2 1_555 1_555
+Eu1 O3_3 1_555 1_555
+Eu1 O3_4 1_555 1_555
+Eu1 O3_5 1_555 1_555
+S1 O1 1_555 1_555
+S1 O2 1_555 1_555
+S1 O3 1_555 1_555
+O2 Eu1_4 1_555 1_555
+O3 Eu1_2 1_555 1_555
+O3 Eu1_4 1_555 1_555
+S2 O4 1_555 1_555
+S2 O5 1_555 1_555
+S2 O6 1_555 1_555
+O5 Eu1_5 1_555 1_555
+O6 Eu1_3 1_555 1_555
+O6 Eu1_5 1_555 1_555
+N1 H1A 1_555 1_555
+N1 C1 1_555 1_555
+N1 H4 1_555 1_555
+C1 N2 1_555 1_555
+C1 N3 1_555 1_555
+N2 H2 1_555 1_555
+N2 H6 1_555 1_555
+N3 H3 1_555 1_555
+N3 H5 1_555 1_555
+
+#END

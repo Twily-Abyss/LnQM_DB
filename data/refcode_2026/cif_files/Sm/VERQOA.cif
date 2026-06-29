@@ -1,0 +1,124 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_VERQOA
+_chemical_formula_moiety         '(C6 H6 N9 Sm1)n'
+_chemical_name_systematic        
+catena-(tris(\m~2~-1,2,3-triazolato)-samarium)
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'C 2/c'
+_symmetry_Int_Tables_number      15
+_space_group_name_Hall           '-C 2yc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,y,1/2-z
+3 1/2+x,1/2+y,z
+4 1/2-x,1/2+y,1/2-z
+5 -x,-y,-z
+6 x,-y,1/2+z
+7 1/2-x,1/2-y,-z
+8 1/2+x,1/2-y,1/2+z
+_cell_length_a                   9.5119(11)
+_cell_length_b                   16.3722(14)
+_cell_length_c                   12.8683(13)
+_cell_angle_alpha                90
+_cell_angle_beta                 93.6589(71)
+_cell_angle_gamma                90
+_cell_volume                     1999.9
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       microcrystalline
+_cell_formula_units_Z            8
+_chemical_properties_physical    'air-, oxygen and moisture-sensitive'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_thermal_displace_type
+Sm1 Sm 0.6071(13) 0.8661(8) 0.5727(10) 0.0089 Uiso
+N1 N 0.60229 0.70616 0.58612 0.0127 Uiso
+N2 N 0.69817 0.66702 0.53101 0.0127 Uiso
+N3 N 0.66836 0.58630 0.53207 0.0127 Uiso
+N4 N 0.43664 0.85610 0.38753 0.0127 Uiso
+N5 N 0.43813 0.92632 0.44288 0.0127 Uiso
+N6 N 0.38528 0.98628 0.37958 0.0127 Uiso
+N7 N 0.79282 0.88623 0.74836 0.0127 Uiso
+N8 N 0.65558 0.87033 0.76134 0.0127 Uiso
+N9 N 0.64467 0.84467 0.86035 0.0127 Uiso
+C1 C 0.55407 0.57555 0.58785 0.0127 Uiso
+C2 C 0.51323 0.64962 0.62125 0.0127 Uiso
+C3 C 0.35112 0.95312 0.28511 0.0127 Uiso
+C4 C 0.38287 0.87267 0.29002 0.0127 Uiso
+C5 C 0.77518 0.84470 0.90857 0.0127 Uiso
+C6 C 0.86674 0.87039 0.83936 0.0127 Uiso
+H1 H 0.50784 0.52217 0.60192 0.0127 Uiso
+H2 H 0.43150 0.66065 0.66437 0.0127 Uiso
+H3 H 0.30966 0.98288 0.22257 0.0127 Uiso
+H4 H 0.36900 0.83247 0.23176 0.0127 Uiso
+H5 H 0.79968 0.82856 0.98246 0.0127 Uiso
+H6 H 0.97086 0.87658 0.85306 0.0127 Uiso
+Sm1F Sm 0.8929(13) 0.6339(8) 0.4273(10) 0.0089 Uiso
+Sm1D Sm 0.3929(13) 1.1339(8) 0.4273(10) 0.0089 Uiso
+Sm1A Sm 0.3929(13) 0.8661(8) 0.9273(10) 0.0089 Uiso
+N2F N 0.80183 0.83298 0.46899 0.0127 Uiso
+N3F N 0.83164 0.91370 0.46793 0.0127 Uiso
+N6D N 0.61472 1.01372 0.62042 0.0127 Uiso
+N9A N 0.35533 0.84467 0.63965 0.0127 Uiso
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Sm1 N1 1_555 1_555
+N1 N2 1_555 1_555
+N2 N3 1_555 1_555
+N3 C1 1_555 1_555
+N4 Sm1 1_555 1_555
+N5 Sm1 1_555 1_555
+N6 N5 1_555 1_555
+N7 Sm1 1_555 1_555
+N8 Sm1 1_555 1_555
+N9 N8 1_555 1_555
+C1 C2 1_555 1_555
+C2 N1 1_555 1_555
+C3 N6 1_555 1_555
+C4 N4 1_555 1_555
+C5 N9 1_555 1_555
+C6 N7 1_555 1_555
+H1 C1 1_555 1_555
+H2 C2 1_555 1_555
+H3 C3 1_555 1_555
+H4 C4 1_555 1_555
+H5 C5 1_555 1_555
+H6 C6 1_555 1_555
+Sm1F N2 1_555 1_555
+Sm1D N6 1_555 1_555
+Sm1A N9 1_555 1_555
+N2F Sm1 1_555 1_555
+N3F Sm1 1_555 1_555
+N6D Sm1 1_555 1_555
+N9A Sm1 1_555 1_555
+N3 Sm1F 1_555 1_555
+N4 N5 1_555 1_555
+N7 N8 1_555 1_555
+C3 C4 1_555 1_555
+C5 C6 1_555 1_555
+N2F N3F 1_555 1_555
+
+#END

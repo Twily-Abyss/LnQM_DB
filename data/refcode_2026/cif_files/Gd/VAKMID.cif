@@ -1,0 +1,84 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_VAKMID
+_chemical_formula_moiety         'C8 H20 Cl3 Gd1 O4'
+_chemical_name_systematic        
+Trichloro-bis(dimethoxyethane-O,O')-gadolinium(iii)
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/c'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2ybc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,1/2-z
+3 -x,-y,-z
+4 x,1/2-y,1/2+z
+_cell_length_a                   11.442(3)
+_cell_length_b                   8.849(2)
+_cell_length_c                   15.575(5)
+_cell_angle_alpha                90
+_cell_angle_beta                 104.81(2)
+_cell_angle_gamma                90
+_cell_volume                     1524.58
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Gd1 Gd 0.2497(1) 0.6161(1) 0.7138(1)
+Cl1 Cl 0.1975(2) 0.3716(2) 0.6156(1)
+Cl2 Cl 0.2679(2) 0.8881(2) 0.7844(1)
+Cl3 Cl 0.2654(2) 0.4625(2) 0.8605(1)
+O1 O 0.3642(4) 0.6652(6) 0.6026(3)
+O2 O 0.4715(4) 0.6217(5) 0.7754(3)
+O3 O 0.0389(4) 0.6126(5) 0.7140(3)
+O4 O 0.1172(4) 0.7671(5) 0.5918(3)
+C1 C 0.3211(7) 0.6282(10) 0.5095(5)
+C2 C 0.4936(6) 0.6587(9) 0.6303(5)
+C3 C 0.5342(6) 0.7130(7) 0.7235(5)
+C4 C 0.5294(6) 0.6390(10) 0.8681(5)
+C5 C -0.0078(7) 0.6865(9) 0.7812(5)
+C6 C -0.0408(6) 0.6304(8) 0.6270(5)
+C7 C -0.0091(6) 0.7743(8) 0.5886(4)
+C8 C 0.1561(7) 0.9048(8) 0.5589(5)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Gd1 Cl1 1_555 1_555
+Cl2 Gd1 1_555 1_555
+Cl3 Gd1 1_555 1_555
+O1 Gd1 1_555 1_555
+O2 Gd1 1_555 1_555
+O3 Gd1 1_555 1_555
+O4 Gd1 1_555 1_555
+C1 O1 1_555 1_555
+C2 O1 1_555 1_555
+C3 O2 1_555 1_555
+C4 O2 1_555 1_555
+C5 O3 1_555 1_555
+C6 O3 1_555 1_555
+C7 O4 1_555 1_555
+C8 O4 1_555 1_555
+C2 C3 1_555 1_555
+C6 C7 1_555 1_555
+
+#END

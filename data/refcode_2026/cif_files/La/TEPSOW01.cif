@@ -1,0 +1,112 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_TEPSOW01
+_chemical_formula_moiety         'C13 H30 La1 N3 O2 S8'
+_chemical_name_systematic        
+tris(N,N-Dimethyldithiocarbamato)-bis(dimethylsulfoxide)-lanthanum(iii)
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'C 2/c'
+_symmetry_Int_Tables_number      15
+_space_group_name_Hall           '-C 2yc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,y,1/2-z
+3 1/2+x,1/2+y,z
+4 1/2-x,1/2+y,1/2-z
+5 -x,-y,-z
+6 x,-y,1/2+z
+7 1/2-x,1/2-y,-z
+8 1/2+x,1/2-y,1/2+z
+_cell_length_a                   14.456(2)
+_cell_length_b                   11.105(2)
+_cell_length_c                   18.087(2)
+_cell_angle_alpha                90
+_cell_angle_beta                 110.92(1)
+_cell_angle_gamma                90
+_cell_volume                     2712.17
+_exptl_crystal_colour            white
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+La1 La 0.0000 0.4989 0.7500
+S1 S 0.1219 0.7139 0.8231
+S2 S 0.2059 0.4707 0.8682
+S3 S -0.0191 0.2653 0.8250
+S4 S 0.1163 0.6602 0.6282
+O1 O 0.0721 0.5468 0.6473
+N1 N 0.3013 0.6785 0.9268
+N2 N 0.0000 0.0664 0.7500
+C1 C 0.2183 0.6239 0.8776
+C2 C 0.3863 0.6040 0.9758
+C3 C 0.3141 0.8049 0.9343
+C4 C 0.0000 0.1871 0.7500
+C5 C -0.0186 -0.0029 0.8117
+C6 C 0.1126 0.6401 0.5306
+C7 C 0.2442 0.6475 0.6772
+S1A S -0.1219 0.7139 0.6769
+C1A C -0.2183 0.6239 0.6224
+S2A S -0.2059 0.4707 0.6318
+S3A S 0.0191 0.2653 0.6750
+O1A O -0.0721 0.5468 0.8527
+S4A S -0.1163 0.6602 0.8718
+C6A C -0.1126 0.6401 0.9694
+C7A C -0.2442 0.6475 0.8228
+C5A C 0.0186 -0.0029 0.6883
+N1A N -0.3013 0.6785 0.5732
+C2A C -0.3863 0.6040 0.5242
+C3A C -0.3141 0.8049 0.5657
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+La1 S1 1_555 1_555
+S1 C1 1_555 1_555
+S2 La1 1_555 1_555
+S3 La1 1_555 1_555
+S4 O1 1_555 1_555
+O1 La1 1_555 1_555
+N1 C1 1_555 1_555
+N2 C4 1_555 1_555
+C1 S2 1_555 1_555
+C2 N1 1_555 1_555
+C3 N1 1_555 1_555
+C4 S3 1_555 1_555
+C5 N2 1_555 1_555
+C6 S4 1_555 1_555
+C7 S4 1_555 1_555
+S1A La1 1_555 1_555
+C1A S1A 1_555 1_555
+S2A La1 1_555 1_555
+S3A La1 1_555 1_555
+O1A La1 1_555 1_555
+S4A O1A 1_555 1_555
+C6A S4A 1_555 1_555
+C7A S4A 1_555 1_555
+C5A N2 1_555 1_555
+N1A C1A 1_555 1_555
+C2A N1A 1_555 1_555
+C3A N1A 1_555 1_555
+C4 S3A 1_555 1_555
+C1A S2A 1_555 1_555
+
+#END

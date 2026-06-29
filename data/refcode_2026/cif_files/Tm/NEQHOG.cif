@@ -1,0 +1,116 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_NEQHOG
+_chemical_formula_moiety         'C21 H22 N1 O1 S2 Tm1'
+_chemical_name_systematic        
+bis(\h^5^-Cyclopentadienyl)-(benzothiazole-2-thiolato-N,S)-(tetrahydrofuran)-thulium
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P 21 21 21'
+_symmetry_Int_Tables_number      19
+_space_group_name_Hall           'P 2ac 2ab'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,-y,1/2+z
+3 1/2+x,1/2-y,-z
+4 -x,1/2+y,1/2-z
+_cell_length_a                   14.734(7)
+_cell_length_b                   10.680(1)
+_cell_length_c                   12.820(4)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     2017.34
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Tm1 Tm 0.29006(3) 0.19492(5) 0.03204(4)
+S1 S 0.1516(3) 0.2140(4) 0.1879(4)
+S2 S 0.0425(2) -0.0307(4) 0.1687(3)
+O1 O 0.3263(7) 0.389(1) 0.116(1)
+N1 N 0.1749(8) 0.038(1) 0.050(1)
+C1 C 0.413(1) 0.454(2) 0.126(2)
+C2 C 0.401(1) 0.583(2) 0.156(2)
+C3 C 0.302(2) 0.607(2) 0.118(1)
+C4 C 0.260(1) 0.484(2) 0.141(2)
+C5 C 0.1278(9) 0.079(1) 0.133(1)
+C6 C 0.148(1) -0.083(1) 0.015(2)
+C7 C 0.074(1) -0.134(1) 0.070(2)
+C8 C 0.043(1) -0.254(2) 0.045(1)
+C9 C 0.081(1) -0.316(1) -0.038(1)
+C10 C 0.151(1) -0.261(2) -0.090(2)
+C11 C 0.186(1) -0.149(2) -0.067(1)
+C12 C 0.272(1) 0.177(1) -0.169(1)
+C13 C 0.187(1) 0.220(2) -0.138(1)
+C14 C 0.196(1) 0.340(2) -0.102(1)
+C15 C 0.288(1) 0.367(2) -0.108(1)
+C16 C 0.334(1) 0.264(2) -0.160(1)
+C17 C 0.461(1) 0.159(2) 0.037(2)
+C18 C 0.440(1) 0.152(2) 0.139(2)
+C19 C 0.382(1) 0.044(2) 0.156(2)
+C20 C 0.374(1) -0.017(2) 0.068(2)
+C21 C 0.426(1) 0.059(3) -0.016(2)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Tm1 S1 1_555 1_555
+S1 C5 1_555 1_555
+S2 C5 1_555 1_555
+O1 Tm1 1_555 1_555
+N1 Tm1 1_555 1_555
+C1 O1 1_555 1_555
+C2 C1 1_555 1_555
+C3 C2 1_555 1_555
+C4 O1 1_555 1_555
+C5 N1 1_555 1_555
+C6 N1 1_555 1_555
+C7 S2 1_555 1_555
+C8 C7 1_555 1_555
+C9 C8 1_555 1_555
+C10 C9 1_555 1_555
+C11 C6 1_555 1_555
+C12 Tm1 1_555 1_555
+C13 Tm1 1_555 1_555
+C14 Tm1 1_555 1_555
+C15 Tm1 1_555 1_555
+C16 Tm1 1_555 1_555
+C17 Tm1 1_555 1_555
+C18 Tm1 1_555 1_555
+C19 Tm1 1_555 1_555
+C20 Tm1 1_555 1_555
+C21 Tm1 1_555 1_555
+C3 C4 1_555 1_555
+C6 C7 1_555 1_555
+C10 C11 1_555 1_555
+C12 C13 1_555 1_555
+C12 C16 1_555 1_555
+C13 C14 1_555 1_555
+C14 C15 1_555 1_555
+C15 C16 1_555 1_555
+C17 C18 1_555 1_555
+C17 C21 1_555 1_555
+C18 C19 1_555 1_555
+C19 C20 1_555 1_555
+C20 C21 1_555 1_555
+
+#END

@@ -1,0 +1,155 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_YAVKIT
+_chemical_formula_moiety         '(C8 H14 N2 O9 Tb1 1+)n,Cl1 O4 1-,H2 O1'
+_chemical_name_systematic        
+"catena-[bis(\m-2,2'-azaniumyldiacetato)-aqua-terbium(iii) perchlorate monohydrate]"
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   8.3219(17)
+_cell_length_b                   9.5551(19)
+_cell_length_c                   11.496(2)
+_cell_angle_alpha                67.69(3)
+_cell_angle_beta                 89.41(3)
+_cell_angle_gamma                71.49(3)
+_cell_volume                     795.591
+_exptl_crystal_colour            'light colorless'
+_exptl_crystal_description       irregular
+_cell_formula_units_Z            2
+_exptl_crystal_recrystallization_method 
+'slow evaporation of reaction mixture at room temperature'
+_exptl_crystal_preparation       'in water'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Tb1 Tb 0.00195(2) 0.22342(2) 0.03075(2)
+O5 O -0.0956(4) 0.2879(4) 0.2147(3)
+O8 O -0.1371(4) 0.0186(3) 0.7875(3)
+O1 O -0.2013(4) 0.1024(4) 0.1005(3)
+O9 O 0.0919(5) 0.4046(4) -0.1536(3)
+H9A H 0.196347 0.360065 -0.158695
+O7 O -0.1193(4) 0.2020(4) 0.8579(3)
+O6 O -0.1644(4) 0.0947(4) 0.3683(3)
+C5 C -0.1220(5) 0.2179(5) 0.3257(4)
+C6 C -0.1021(6) 0.2938(5) 0.4174(4)
+H6A H 0.008805 0.307169 0.415423
+H6B H -0.189032 0.399309 0.391403
+N2 N -0.1183(5) 0.1919(4) 0.5478(3)
+H2A H -0.030341 0.100069 0.574088
+H2B H -0.213133 0.168057 0.546225
+C7 C -0.1241(6) 0.2663(5) 0.6409(4)
+H7A H -0.225482 0.361329 0.617171
+H7B H -0.025157 0.299618 0.638958
+O2 O -0.2430(4) -0.0827(4) 0.0426(3)
+C1 C -0.2835(5) 0.0177(5) 0.0921(4)
+C2 C -0.4512(5) 0.0387(5) 0.1468(4)
+H2C H -0.544940 0.090022 0.078663
+H2D H -0.456563 -0.065839 0.200712
+O4 O -0.7668(4) 0.5386(4) 0.0451(3)
+N1 N -0.4690(4) 0.1392(4) 0.2225(3)
+H1A H -0.544009 0.118674 0.276628
+H1B H -0.368825 0.108419 0.268134
+C3 C -0.5241(5) 0.3156(5) 0.1486(4)
+H3A H -0.457698 0.337683 0.078155
+H3B H -0.500484 0.366152 0.202182
+O3 O -0.7954(4) 0.2971(4) 0.1118(3)
+C4 C -0.7123(5) 0.3894(5) 0.0976(4)
+C8 C -0.1264(5) 0.1512(5) 0.7734(4)
+H9B H 0.063(9) 0.495(9) -0.168(7)
+Tb1_2 Tb -0.99805(2) 0.22342(2) 0.03075(2)
+Tb1_3 Tb 0.00195(2) 0.22342(2) 1.03075(2)
+Tb1_4 Tb -1.00195(2) 0.77658(2) -0.03075(2)
+Tb1_5 Tb -0.00195(2) -0.22342(2) -0.03075(2)
+Tb1_6 Tb -0.00195(2) -0.22342(2) 0.96925(2)
+O8_2 O 0.1371(4) -0.0186(3) 0.2125(3)
+O7_2 O -0.1193(4) 0.2020(4) -0.1421(3)
+O2_2 O 0.2430(4) 0.0827(4) -0.0426(3)
+O4_2 O -0.2332(4) 0.4614(4) -0.0451(3)
+O3_2 O 0.2046(4) 0.2971(4) 0.1118(3)
+Cl1 Cl 0.40311(17) 0.26877(16) 0.50181(13)
+O14 O 0.5459(6) 0.1319(7) 0.5733(5)
+O12 O 0.4736(11) 0.3904(8) 0.4228(8)
+O11 O 0.3229(8) 0.2410(12) 0.4116(7)
+O13 O 0.2880(9) 0.3212(10) 0.5752(7)
+O10 O 0.4719(7) 0.3449(7) -0.1802(6)
+H10A H 0.573382 0.338576 -0.161840
+H10B H 0.457884 0.355053 -0.256446
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Tb1 O5 1_555 1_555
+Tb1 O1 1_555 1_555
+Tb1 O9 1_555 1_555
+Tb1 O8_2 1_555 1_555
+Tb1 O7_2 1_555 1_555
+Tb1 O2_2 1_555 1_555
+Tb1 O4_2 1_555 1_555
+Tb1 O3_2 1_555 1_555
+O5 C5 1_555 1_555
+O8 C8 1_555 1_555
+O8 Tb1_6 1_555 1_555
+O1 C1 1_555 1_555
+O9 H9A 1_555 1_555
+O9 H9B 1_555 1_555
+O7 C8 1_555 1_555
+O7 Tb1_3 1_555 1_555
+O6 C5 1_555 1_555
+C5 C6 1_555 1_555
+C6 H6A 1_555 1_555
+C6 H6B 1_555 1_555
+C6 N2 1_555 1_555
+N2 H2A 1_555 1_555
+N2 H2B 1_555 1_555
+N2 C7 1_555 1_555
+C7 H7A 1_555 1_555
+C7 H7B 1_555 1_555
+C7 C8 1_555 1_555
+O2 C1 1_555 1_555
+O2 Tb1_5 1_555 1_555
+C1 C2 1_555 1_555
+C2 H2C 1_555 1_555
+C2 H2D 1_555 1_555
+C2 N1 1_555 1_555
+O4 C4 1_555 1_555
+O4 Tb1_4 1_555 1_555
+N1 H1A 1_555 1_555
+N1 H1B 1_555 1_555
+N1 C3 1_555 1_555
+C3 H3A 1_555 1_555
+C3 H3B 1_555 1_555
+C3 C4 1_555 1_555
+O3 C4 1_555 1_555
+O3 Tb1_2 1_555 1_555
+Cl1 O14 1_555 1_555
+Cl1 O12 1_555 1_555
+Cl1 O11 1_555 1_555
+Cl1 O13 1_555 1_555
+O10 H10A 1_555 1_555
+O10 H10B 1_555 1_555
+
+#END

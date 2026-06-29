@@ -1,0 +1,116 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_PALJEV
+_chemical_formula_moiety         '(C3 H11 Gd1 N1 O13 P3 S1)n,2(H2 O1)'
+_chemical_name_systematic        
+'catena-[(\m-pentahydrogen [nitrilotris(methylene)]tris(phosphonato))-(\m-sulfato)-gadolinium(iii) dihydrate]'
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   10.1038(5)
+_cell_length_b                   9.6041(4)
+_cell_length_c                   9.4144(4)
+_cell_angle_alpha                110.6369(26)
+_cell_angle_beta                 111.6729(24)
+_cell_angle_gamma                101.5449(33)
+_cell_volume                     734.966
+_exptl_crystal_colour            white
+_exptl_crystal_description       Polycrystalline
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_thermal_displace_type
+Gd1 Gd 0.1034(4) 1.0508(4) 1.2573(4) 0.0100 Uiso
+P1 P -0.0255(12) 0.6472(12) 0.8840(15) 0.0100 Uiso
+O1 O 0.0216(26) 0.7658(22) 1.0706(17) 0.0100 Uiso
+O2 O -0.0961(24) 0.7130(25) 0.7601(25) 0.0100 Uiso
+O3 O -0.1499(18) 0.4860(17) 0.8269(28) 0.0100 Uiso
+C1 C 0.1420(19) 0.6123(25) 0.878(4) 0.0100 Uiso
+P2 P 0.3092(12) 1.0677(12) 1.0763(14) 0.0100 Uiso
+O4 O 0.3645(25) 1.1058(26) 1.2664(17) 0.0100 Uiso
+O5 O 0.3887(23) 1.2188(18) 1.0723(29) 0.0100 Uiso
+O6 O 0.1354(13) 1.0365(27) 0.9902(27) 0.0100 Uiso
+C2 C 0.3344(28) 0.8866(16) 0.9649(33) 0.0100 Uiso
+P3 P 0.3253(12) 0.4026(11) 0.7274(14) 0.0100 Uiso
+O7 O 0.4734(18) 0.3857(27) 0.8266(23) 0.0100 Uiso
+O8 O 0.2003(19) 0.3540(23) 0.7809(27) 0.0100 Uiso
+O9 O 0.2645(24) 0.2937(23) 0.5338(15) 0.0100 Uiso
+C3 C 0.3483(31) 0.6105(16) 0.784(4) 0.0100 Uiso
+N1 N 0.2927(23) 0.7062(17) 0.8997(33) 0.0100 Uiso
+S1 S -0.1474(12) 1.1357(12) 1.4484(14) 0.0100 Uiso
+O11 O -0.0647(23) 1.0426(24) 1.3697(26) 0.0100 Uiso
+O12 O -0.1904(24) 1.0718(25) 1.5631(25) 0.0100 Uiso
+O13 O -0.0382(21) 1.3196(14) 1.5688(25) 0.0100 Uiso
+O14 O -0.2971(17) 1.1233(25) 1.3075(23) 0.0100 Uiso
+Gd1_2 Gd 0.1034(4) 0.0508(4) 0.2573(4) 0.0100 Uiso
+Gd Gd -0.1034(4) 0.9492(4) 0.7427(4) 0.0100 Uiso
+Gd_2 Gd -0.1034(4) 0.9492(4) 1.7427(4) 0.0100 Uiso
+O2_2 O 0.0961(24) 1.2870(25) 1.2399(25) 0.0100 Uiso
+O6_2 O -0.1354(13) 0.9635(27) 1.0098(27) 0.0100 Uiso
+O9_2 O 0.2645(24) 1.2937(23) 1.5338(15) 0.0100 Uiso
+O12_2 O 0.1904(24) 0.9282(25) 1.4369(25) 0.0100 Uiso
+Ow1 O 0.4465(34) 0.8528(31) 0.3293(33) 0.0100 Uiso
+Ow2 O 0.3699(32) 0.5656(32) 0.426(4) 0.0100 Uiso
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Gd1 O1 1_555 1_555
+Gd1 O4 1_555 1_555
+Gd1 O6 1_555 1_555
+Gd1 O11 1_555 1_555
+Gd1 O2_2 1_555 1_555
+Gd1 O6_2 1_555 1_555
+Gd1 O9_2 1_555 1_555
+Gd1 O12_2 1_555 1_555
+P1 O1 1_555 1_555
+P1 O2 1_555 1_555
+P1 O3 1_555 1_555
+P1 C1 1_555 1_555
+O2 Gd 1_555 1_555
+C1 N1 1_555 1_555
+P2 O4 1_555 1_555
+P2 O5 1_555 1_555
+P2 O6 1_555 1_555
+P2 C2 1_555 1_555
+O6 Gd 1_555 1_555
+C2 N1 1_555 1_555
+P3 O7 1_555 1_555
+P3 O8 1_555 1_555
+P3 O9 1_555 1_555
+P3 C3 1_555 1_555
+O9 Gd1_2 1_555 1_555
+C3 N1 1_555 1_555
+S1 O11 1_555 1_555
+S1 O12 1_555 1_555
+S1 O13 1_555 1_555
+S1 O14 1_555 1_555
+O12 Gd_2 1_555 1_555
+Gd O6_2 1_555 1_555
+
+#END

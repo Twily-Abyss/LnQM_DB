@@ -1,0 +1,145 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_SPYCYB
+_chemical_formula_moiety         
+'C21 H9 N3 O12 Yb1 3-,4(Na1 1+),10(H2 O1),Cl1 O4 1-'
+_chemical_name_systematic        
+"tetra-sodium tris(pyridine-2,6-dicarboxylato-N,O,O')-ytterbium(iii) perchlorate decahydrate"
+_symmetry_cell_setting           hexagonal
+_symmetry_space_group_name_H-M   'P -6 2 c'
+_symmetry_Int_Tables_number      190
+_space_group_name_Hall           'P -6c -2c'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -y,x-y,z
+3 -x+y,-x,z
+4 x,y,1/2-z
+5 -y,x-y,1/2-z
+6 -x+y,-x,1/2-z
+7 y,x,-z
+8 x-y,-y,-z
+9 -x,-x+y,-z
+10 y,x,1/2+z
+11 x-y,-y,1/2+z
+12 -x,-x+y,1/2+z
+_cell_length_a                   10.3736(10)
+_cell_length_b                   10.3736(10)
+_cell_length_c                   18.3523(27)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                120
+_cell_volume                     1710.33
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+C1 C 0.33880 0.25750 0.04920
+C2 C 0.46940 0.39000 0.05240
+C3 C 0.50000 0.50000 0.00000
+C4 C 0.29600 0.13300 0.10180
+N1 N 0.23390 0.23390 0.00000
+O1 O 0.17440 0.02220 0.09030
+O2 O 0.38300 0.14530 0.15190
+Yb1 Yb 0.00000 0.00000 0.00000
+C5 C 0.25750 0.33880 -0.04920
+C6 C 0.39000 0.46940 -0.05240
+C7 C 0.13300 0.29600 -0.10180
+O4 O 0.02220 0.17440 -0.09030
+O5 O 0.14530 0.38300 -0.15190
+C8 C -0.25750 0.08130 0.04920
+C9 C -0.39000 0.07940 0.05240
+C10 C -0.50000 0.00000 0.00000
+C11 C -0.13300 0.16300 0.10180
+N2 N -0.23390 0.00000 0.00000
+O6 O -0.02220 0.15220 0.09030
+O7 O -0.14530 0.23770 0.15190
+C12 C -0.33880 -0.08130 -0.04920
+C13 C -0.46940 -0.07940 -0.05240
+C14 C -0.29600 -0.16300 -0.10180
+O8 O -0.17440 -0.15220 -0.09030
+O9 O -0.38300 -0.23770 -0.15190
+C15 C -0.08130 -0.33880 0.04920
+C16 C -0.07940 -0.46940 0.05240
+C17 C 0.00000 -0.50000 0.00000
+C18 C -0.16300 -0.29600 0.10180
+N3 N 0.00000 -0.23390 0.00000
+O10 O -0.15220 -0.17440 0.09030
+O11 O -0.23770 -0.38300 0.15190
+C19 C 0.08130 -0.25750 -0.04920
+C20 C 0.07940 -0.39000 -0.05240
+C21 C 0.16300 -0.13300 -0.10180
+O12 O 0.15220 -0.02220 -0.09030
+O13 O 0.23770 -0.14530 -0.15190
+Na1 Na 0.36150 -0.02490 0.25000
+O3 O -0.38410 0.09420 0.25000
+Cl1 Cl 0.33333 -0.33333 0.1530(11)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+C1 C2 1_555 1_555
+C1 C4 1_555 1_555
+C1 N1 1_555 1_555
+C2 C3 1_555 1_555
+C3 C6 1_555 1_555
+C4 O1 1_555 1_555
+C4 O2 1_555 1_555
+N1 Yb1 1_555 1_555
+N1 C5 1_555 1_555
+O1 Yb1 1_555 1_555
+Yb1 O4 1_555 1_555
+Yb1 N2 1_555 1_555
+Yb1 O6 1_555 1_555
+Yb1 O8 1_555 1_555
+Yb1 N3 1_555 1_555
+Yb1 O10 1_555 1_555
+Yb1 O12 1_555 1_555
+C5 C6 1_555 1_555
+C5 C7 1_555 1_555
+C7 O4 1_555 1_555
+C7 O5 1_555 1_555
+C8 C9 1_555 1_555
+C8 C11 1_555 1_555
+C8 N2 1_555 1_555
+C9 C10 1_555 1_555
+C10 C13 1_555 1_555
+C11 O6 1_555 1_555
+C11 O7 1_555 1_555
+N2 C12 1_555 1_555
+C12 C13 1_555 1_555
+C12 C14 1_555 1_555
+C14 O8 1_555 1_555
+C14 O9 1_555 1_555
+C15 C16 1_555 1_555
+C15 C18 1_555 1_555
+C15 N3 1_555 1_555
+C16 C17 1_555 1_555
+C17 C20 1_555 1_555
+C18 O10 1_555 1_555
+C18 O11 1_555 1_555
+N3 C19 1_555 1_555
+C19 C20 1_555 1_555
+C19 C21 1_555 1_555
+C21 O12 1_555 1_555
+C21 O13 1_555 1_555
+
+#END

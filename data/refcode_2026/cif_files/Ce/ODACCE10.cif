@@ -1,0 +1,121 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_ODACCE10
+_chemical_formula_moiety         'C12 H12 Ce1 O15 3-,3(Na1 1+),9(H2 O1)'
+_chemical_name_systematic        
+"Trisodium tris(oxydiacetato-O,O',O'')-cerium(iii) nonahydrate"
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   10.3597(7)
+_cell_length_b                   11.6189(12)
+_cell_length_c                   12.7957(9)
+_cell_angle_alpha                113.001(4)
+_cell_angle_beta                 90.227(4)
+_cell_angle_gamma                92.065(7)
+_cell_volume                     1416.55
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Ce1 Ce 0.24077 0.23829 0.24517
+O1 O 0.41710 0.20120 0.35680
+O2 O 0.61850 0.16110 0.38820
+O3 O 0.45770 0.16670 0.14550
+O4 O 0.25650 0.19600 0.03830
+O5 O 0.36600 0.16820 -0.11870
+O6 O 0.12180 0.23610 0.41190
+O7 O 0.05560 0.31640 0.59200
+O8 O 0.25140 0.43590 0.42890
+O9 O 0.36210 0.42610 0.24700
+O10 O 0.41520 0.63000 0.31310
+O11 O 0.22810 0.00690 0.18270
+O12 O 0.13100 -0.18350 0.11400
+O13 O 0.02350 0.11750 0.16300
+O14 O 0.05440 0.35760 0.23080
+O15 O -0.15110 0.38460 0.19530
+C1 C 0.53150 0.17750 0.32650
+C2 C 0.57130 0.17050 0.21180
+C3 C 0.48610 0.17450 0.03930
+C4 C 0.36170 0.17950 -0.01690
+C5 C 0.11850 0.32350 0.50910
+C6 C 0.19340 0.44550 0.53190
+C7 C 0.30910 0.55470 0.43650
+C8 C 0.36580 0.53360 0.32360
+C9 C 0.13110 -0.06670 0.14490
+C10 C 0.00100 -0.01330 0.13510
+C11 C -0.09460 0.18210 0.17510
+C12 C -0.06060 0.31880 0.20070
+Na1 Na -0.12580 -0.39430 0.21440
+Na2 Na 0.26320 -0.30530 0.18480
+Na3 Na 0.40060 -0.14060 0.43360
+O16 O -0.09580 -0.32910 0.06030
+O17 O 0.09340 -0.45490 0.15450
+O18 O -0.35870 -0.38250 0.19140
+O19 O 0.41120 -0.12650 0.24900
+O20 O 0.17500 -0.19180 0.37420
+O21 O 0.31470 -0.39540 -0.00800
+O22 O -0.37210 -0.08560 0.48480
+O23 O 0.02050 0.00790 0.39720
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Ce1 O1 1_555 1_555
+O1 C1 1_555 1_555
+O2 C1 1_555 1_555
+O3 Ce1 1_555 1_555
+O4 Ce1 1_555 1_555
+O5 C4 1_555 1_555
+O6 Ce1 1_555 1_555
+O7 C5 1_555 1_555
+O8 Ce1 1_555 1_555
+O9 Ce1 1_555 1_555
+O10 C8 1_555 1_555
+O11 Ce1 1_555 1_555
+O12 C9 1_555 1_555
+O13 Ce1 1_555 1_555
+O14 Ce1 1_555 1_555
+O15 C12 1_555 1_555
+C1 C2 1_555 1_555
+C2 O3 1_555 1_555
+C3 O3 1_555 1_555
+C4 O4 1_555 1_555
+C5 O6 1_555 1_555
+C6 O8 1_555 1_555
+C7 O8 1_555 1_555
+C8 O9 1_555 1_555
+C9 O11 1_555 1_555
+C10 O13 1_555 1_555
+C11 O13 1_555 1_555
+C12 O14 1_555 1_555
+C3 C4 1_555 1_555
+C5 C6 1_555 1_555
+C7 C8 1_555 1_555
+C9 C10 1_555 1_555
+C11 C12 1_555 1_555
+
+#END

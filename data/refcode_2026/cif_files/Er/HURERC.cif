@@ -1,0 +1,146 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_HURERC
+_chemical_formula_moiety         'C30 H72 Er1 N12 O6 3+,3(Cl1 O4 1-)'
+_chemical_name_systematic        
+'hexakis(Tetramethylurea)-erbium(iii) triperchlorate'
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   11.843(6)
+_cell_length_b                   12.843(8)
+_cell_length_c                   11.840(7)
+_cell_angle_alpha                117.4(1)
+_cell_angle_beta                 120.0(1)
+_cell_angle_gamma                62.5(1)
+_cell_volume                     1320.29
+_cell_formula_units_Z            1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Er1 Er 0.00000 0.00000 0.00000
+O1 O 0.12350 0.11290 0.18320
+O2 O 0.05550 -0.11360 0.12310
+O3 O -0.18180 0.11270 0.05340
+N1 N 0.12600 0.29400 0.34800
+N2 N 0.32700 0.14800 0.32800
+N3 N 0.14300 -0.14400 0.32800
+N4 N 0.06900 -0.29300 0.12700
+N5 N -0.32800 0.14600 0.14300
+N6 N -0.34900 0.29400 0.06900
+C1 C 0.19400 0.18100 0.28800
+C2 C -0.02400 0.32300 0.32800
+C3 C 0.18200 0.40800 0.41900
+C4 C 0.39300 0.03500 0.24000
+C5 C 0.41400 0.18600 0.48100
+C6 C 0.08600 -0.17800 0.19500
+C7 C 0.19000 -0.03600 0.39300
+C8 C 0.12200 -0.18600 0.41600
+C9 C 0.17000 -0.40800 0.18100
+C10 C -0.03100 -0.32100 -0.02600
+C11 C -0.28800 0.18100 0.08800
+C12 C -0.23900 0.03800 0.19000
+C13 C -0.48300 0.18900 0.12100
+C14 C -0.41900 0.40800 0.16700
+C15 C -0.33000 0.32400 -0.03100
+O1A O -0.12350 -0.11290 -0.18320
+O2A O -0.05550 0.11360 -0.12310
+O3A O 0.18180 -0.11270 -0.05340
+C1A C -0.19400 -0.18100 -0.28800
+C6A C -0.08600 0.17800 -0.19500
+C11A C 0.28800 -0.18100 -0.08800
+N1A N -0.12600 -0.29400 -0.34800
+N2A N -0.32700 -0.14800 -0.32800
+N3A N -0.14300 0.14400 -0.32800
+N4A N -0.06900 0.29300 -0.12700
+N5A N 0.32800 -0.14600 -0.14300
+N6A N 0.34900 -0.29400 -0.06900
+C2A C 0.02400 -0.32300 -0.32800
+C3A C -0.18200 -0.40800 -0.41900
+C4A C -0.39300 -0.03500 -0.24000
+C5A C -0.41400 -0.18600 -0.48100
+C7A C -0.19000 0.03600 -0.39300
+C8A C -0.12200 0.18600 -0.41600
+C9A C -0.17000 0.40800 -0.18100
+C10A C 0.03100 0.32100 0.02600
+C12A C 0.23900 -0.03800 -0.19000
+C13A C 0.48300 -0.18900 -0.12100
+C14A C 0.41900 -0.40800 -0.16700
+C15A C 0.33000 -0.32400 0.03100
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Er1 O1 1_555 1_555
+O1 C1 1_555 1_555
+O2 Er1 1_555 1_555
+O3 Er1 1_555 1_555
+N1 C1 1_555 1_555
+N2 C1 1_555 1_555
+N3 C6 1_555 1_555
+N4 C6 1_555 1_555
+N5 C11 1_555 1_555
+N6 C11 1_555 1_555
+C2 N1 1_555 1_555
+C3 N1 1_555 1_555
+C4 N2 1_555 1_555
+C5 N2 1_555 1_555
+C6 O2 1_555 1_555
+C7 N3 1_555 1_555
+C8 N3 1_555 1_555
+C9 N4 1_555 1_555
+C10 N4 1_555 1_555
+C11 O3 1_555 1_555
+C12 N5 1_555 1_555
+C13 N5 1_555 1_555
+C14 N6 1_555 1_555
+C15 N6 1_555 1_555
+O1A Er1 1_555 1_555
+O2A Er1 1_555 1_555
+O3A Er1 1_555 1_555
+C1A O1A 1_555 1_555
+C6A O2A 1_555 1_555
+C11A O3A 1_555 1_555
+N1A C1A 1_555 1_555
+N2A C1A 1_555 1_555
+N3A C6A 1_555 1_555
+N4A C6A 1_555 1_555
+N5A C11A 1_555 1_555
+N6A C11A 1_555 1_555
+C2A N1A 1_555 1_555
+C3A N1A 1_555 1_555
+C4A N2A 1_555 1_555
+C5A N2A 1_555 1_555
+C7A N3A 1_555 1_555
+C8A N3A 1_555 1_555
+C9A N4A 1_555 1_555
+C10A N4A 1_555 1_555
+C12A N5A 1_555 1_555
+C13A N5A 1_555 1_555
+C14A N6A 1_555 1_555
+C15A N6A 1_555 1_555
+
+#END

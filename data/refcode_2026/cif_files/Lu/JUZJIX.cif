@@ -1,0 +1,112 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_JUZJIX
+_chemical_formula_moiety         'C19 H23 Lu1 O2'
+_chemical_name_systematic        
+(\h^5^-Cyclopentadienyl)-(\h^2^,\s^2^-1,4-dihydronaphthalene)-(1,2-dimethoxyethane)-lutetium
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P b c a'
+_symmetry_Int_Tables_number      61
+_space_group_name_Hall           '-P 2ac 2ab'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,z
+3 x,1/2-y,1/2+z
+4 1/2-x,-y,1/2+z
+5 -x,-y,-z
+6 1/2+x,1/2-y,-z
+7 -x,1/2+y,1/2-z
+8 1/2+x,y,1/2-z
+_cell_length_a                   14.393(2)
+_cell_length_b                   15.225(3)
+_cell_length_c                   15.302(4)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     3353.18
+_exptl_crystal_colour            black
+_chemical_melting_point          120deg.C(dec.)
+_cell_formula_units_Z            8
+_chemical_properties_physical    'Very air- and moisture-sensitive'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Lu1 Lu 0.0844(1) 0.7102(1) 0.0282(1)
+O1 O 0.0962(4) 0.8510(3) -0.0346(3)
+O2 O -0.0470(4) 0.7457(4) -0.0586(3)
+C1 C 0.1377(6) 0.7647(5) 0.1670(5)
+C2 C 0.0447(7) 0.8035(6) 0.1638(4)
+C3 C -0.0293(6) 0.7494(6) 0.1510(5)
+C4 C -0.0164(6) 0.6549(5) 0.1401(5)
+C5 C 0.0632(6) 0.6187(5) 0.1870(5)
+C6 C 0.1423(6) 0.6734(6) 0.2011(5)
+C7 C 0.2217(6) 0.6382(6) 0.2403(5)
+C8 C 0.2262(7) 0.5503(6) 0.2647(5)
+C9 C 0.1494(7) 0.4960(6) 0.2529(6)
+C10 C 0.0681(7) 0.5305(6) 0.2150(5)
+C11 C 0.1896(7) 0.5750(6) 0.0140(5)
+C12 C 0.2442(7) 0.6456(5) -0.0147(5)
+C13 C 0.2063(7) 0.6745(6) -0.0956(5)
+C14 C 0.1273(7) 0.6242(6) -0.1147(5)
+C15 C 0.1176(7) 0.5606(5) -0.0455(5)
+C16 C 0.1648(7) 0.9142(6) -0.0071(6)
+C17 C 0.0128(7) 0.8906(5) -0.0677(6)
+C18 C -0.0379(7) 0.8195(6) -0.1166(5)
+C19 C -0.1038(6) 0.6794(6) -0.0962(6)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Lu1 O1 1_555 1_555
+O1 C16 1_555 1_555
+O2 Lu1 1_555 1_555
+C1 Lu1 1_555 1_555
+C2 Lu1 1_555 1_555
+C3 Lu1 1_555 1_555
+C4 Lu1 1_555 1_555
+C5 C4 1_555 1_555
+C6 C1 1_555 1_555
+C7 C6 1_555 1_555
+C8 C7 1_555 1_555
+C9 C8 1_555 1_555
+C10 C5 1_555 1_555
+C11 Lu1 1_555 1_555
+C12 Lu1 1_555 1_555
+C13 Lu1 1_555 1_555
+C14 Lu1 1_555 1_555
+C15 Lu1 1_555 1_555
+C17 O1 1_555 1_555
+C18 O2 1_555 1_555
+C19 O2 1_555 1_555
+C1 C2 1_555 1_555
+C2 C3 1_555 1_555
+C3 C4 1_555 1_555
+C5 C6 1_555 1_555
+C9 C10 1_555 1_555
+C11 C12 1_555 1_555
+C11 C15 1_555 1_555
+C12 C13 1_555 1_555
+C13 C14 1_555 1_555
+C14 C15 1_555 1_555
+C17 C18 1_555 1_555
+
+#END

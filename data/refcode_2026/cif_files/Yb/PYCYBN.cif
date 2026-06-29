@@ -1,0 +1,148 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_PYCYBN
+_chemical_formula_moiety         'C21 H9 N3 O12 Yb1 3-,3(Na1 1+),14(H2 O1)'
+_chemical_name_systematic        
+"Trisodium tris(pyridine-2,6-dicarboxylato-N,O,O')-ytterbium(iii) tetradecahydrate"
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P n n a'
+_symmetry_Int_Tables_number      52
+_space_group_name_Hall           '-P 2a 2bc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,1/2+z
+3 1/2+x,1/2-y,1/2+z
+4 1/2-x,-y,z
+5 -x,-y,-z
+6 x,1/2-y,1/2-z
+7 1/2-x,1/2+y,1/2-z
+8 1/2+x,y,-z
+_cell_length_a                   10.323(6)
+_cell_length_b                   21.119(6)
+_cell_length_c                   16.581(3)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     3614.85
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+C1 C 0.43240 0.29950 0.22600
+C2 C 0.12980 0.20420 0.06330
+C3 C -0.10180 0.35290 0.22160
+C4 C 0.55760 0.30480 0.22540
+C5 C 0.61410 0.25000 0.25000
+C6 C 0.33170 0.35530 0.20040
+C7 C 0.02160 0.25220 0.06000
+C8 C -0.04260 0.26460 -0.00710
+C9 C -0.14950 0.31000 -0.00120
+C10 C -0.16390 0.34310 0.06970
+C11 C -0.09420 0.32510 0.13540
+N1 N 0.34820 0.25000 0.25000
+N2 N 0.00140 0.28190 0.13300
+O1 O 0.21750 0.34390 0.20350
+O6 O 0.38870 0.40560 0.17750
+O7 O 0.18960 0.20140 0.13100
+O8 O 0.15240 0.17170 0.00260
+O9 O -0.03580 0.32680 0.27220
+O10 O -0.17950 0.39860 0.22860
+Yb1 Yb 0.12280 0.25000 0.25000
+C4E C 0.55760 0.19520 0.27460
+C1E C 0.43240 0.20050 0.27400
+N2E N 0.00140 0.21810 0.36700
+O1E O 0.21750 0.15610 0.29650
+O7E O 0.18960 0.29860 0.36900
+O9E O -0.03580 0.17320 0.22780
+C6E C 0.33170 0.14470 0.29960
+C7E C 0.02160 0.24780 0.44000
+C11E C -0.09420 0.17490 0.36460
+C2E C 0.12980 0.29580 0.43670
+C3E C -0.10180 0.14710 0.27840
+O6E O 0.38870 0.09440 0.32250
+C8E C -0.04260 0.23540 0.50710
+C10E C -0.16390 0.15690 0.43030
+O8E O 0.15240 0.32830 0.49740
+O10E O -0.17950 0.10140 0.27140
+C9E C -0.14950 0.19000 0.50120
+Na1 Na 0.25000 0.50000 0.17190
+Na2 Na 0.25000 0.50000 0.37780
+Na3 Na 0.25000 0.50000 -0.41550
+Na4 Na 0.25000 0.50000 -0.20050
+O2 O 0.11190 0.46130 0.47720
+O3 O 0.35160 0.39210 -0.41870
+O4 O 0.09130 0.46910 -0.09950
+O5 O 0.09860 0.46140 -0.31600
+O11 O 0.12660 0.44360 0.07510
+O12 O 0.12080 0.46010 0.28240
+O13 O 0.38570 0.39350 0.39380
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+C1 C4 1_555 1_555
+C2 C7 1_555 1_555
+C3 C11 1_555 1_555
+C4 C5 1_555 1_555
+C5 C4E 1_555 1_555
+C6 C1 1_555 1_555
+C7 C8 1_555 1_555
+C8 C9 1_555 1_555
+C9 C10 1_555 1_555
+C10 C11 1_555 1_555
+C11 N2 1_555 1_555
+N1 C1 1_555 1_555
+N2 C7 1_555 1_555
+O1 C6 1_555 1_555
+O6 C6 1_555 1_555
+O7 C2 1_555 1_555
+O8 C2 1_555 1_555
+O9 C3 1_555 1_555
+O10 C3 1_555 1_555
+Yb1 N1 1_555 1_555
+C4E C1E 1_555 1_555
+C1E N1 1_555 1_555
+N2E Yb1 1_555 1_555
+O1E Yb1 1_555 1_555
+O7E Yb1 1_555 1_555
+O9E Yb1 1_555 1_555
+C6E C1E 1_555 1_555
+C7E N2E 1_555 1_555
+C11E N2E 1_555 1_555
+C2E O7E 1_555 1_555
+C3E O9E 1_555 1_555
+O6E C6E 1_555 1_555
+C8E C7E 1_555 1_555
+C10E C11E 1_555 1_555
+O8E C2E 1_555 1_555
+O10E C3E 1_555 1_555
+C9E C8E 1_555 1_555
+N2 Yb1 1_555 1_555
+O1 Yb1 1_555 1_555
+O7 Yb1 1_555 1_555
+O9 Yb1 1_555 1_555
+O1E C6E 1_555 1_555
+C7E C2E 1_555 1_555
+C11E C3E 1_555 1_555
+C10E C9E 1_555 1_555
+
+#END

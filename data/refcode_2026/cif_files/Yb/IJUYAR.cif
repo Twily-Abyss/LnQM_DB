@@ -1,0 +1,98 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_IJUYAR
+_chemical_formula_moiety         '(C4 O8 Yb1 1-)n,C2 H8 N1 1+,H2 O1'
+_chemical_name_systematic        
+'catena-[dimethylammonium bis(\m-oxalato)-ytterbium(iii) monohydrate]'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'I 2/a'
+_symmetry_Int_Tables_number      15
+_space_group_name_Hall           '-I 2ya'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,y,-z
+3 1/2+x,1/2+y,1/2+z
+4 -x,1/2+y,1/2-z
+5 -x,-y,-z
+6 1/2+x,-y,z
+7 1/2-x,1/2-y,1/2-z
+8 x,1/2-y,1/2+z
+_cell_length_a                   8.4215(4)
+_cell_length_b                   17.3145(5)
+_cell_length_c                   8.3766(3)
+_cell_angle_alpha                90
+_cell_angle_beta                 107.0900(10)
+_cell_angle_gamma                90
+_cell_volume                     1167.49
+_exptl_crystal_colour            'light colorless'
+_exptl_crystal_description       block
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Yb1 Yb 0.750000 0.62431(2) 0.500000
+O1 O 0.48965(16) 0.57794(7) 0.36574(16)
+O2 O 0.30719(15) 0.48339(7) 0.35614(16)
+O3 O 0.89791(16) 0.72808(8) 0.65057(18)
+O4 O 0.88333(17) 0.82783(7) 0.81469(18)
+C1 C 0.4407(2) 0.51755(9) 0.4195(2)
+C2 C 0.8313(2) 0.76625(10) 0.7396(2)
+O5 O 0.51035(16) 0.42206(7) 0.63426(16)
+O6 O 0.69281(15) 0.51661(7) 0.64386(16)
+C3 C 0.5593(2) 0.48245(9) 0.5805(2)
+O7 O 0.60209(16) 0.77192(8) 0.84943(18)
+O8 O 0.61667(17) 0.67217(7) 0.68531(18)
+C4 C 0.6687(2) 0.73375(10) 0.7604(2)
+Yb1_2 Yb 0.250000 0.37569(2) 0.500000
+Yb1_3 Yb 0.750000 0.87569(2) 1.000000
+O1_2 O 1.01035(16) 0.57794(7) 0.63426(16)
+O2_2 O 0.80719(15) 0.51661(7) 0.35614(16)
+O3_2 O 0.60209(16) 0.72808(8) 0.34943(18)
+O4_2 O 0.88333(17) 0.67217(7) 0.31469(18)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Yb1 O1 1_555 1_555
+Yb1 O3 1_555 1_555
+Yb1 O6 1_555 1_555
+Yb1 O8 1_555 1_555
+Yb1 O1_2 1_555 1_555
+Yb1 O2_2 1_555 1_555
+Yb1 O3_2 1_555 1_555
+Yb1 O4_2 1_555 1_555
+O1 C1 1_555 1_555
+O2 C1 1_555 1_555
+O2 Yb1_2 1_555 1_555
+O3 C2 1_555 1_555
+O4 C2 1_555 1_555
+O4 Yb1_3 1_555 1_555
+C1 C3 1_555 1_555
+C2 C4 1_555 1_555
+O5 C3 1_555 1_555
+O5 Yb1_2 1_555 1_555
+O6 C3 1_555 1_555
+O7 C4 1_555 1_555
+O7 Yb1_3 1_555 1_555
+O8 C4 1_555 1_555
+
+#END

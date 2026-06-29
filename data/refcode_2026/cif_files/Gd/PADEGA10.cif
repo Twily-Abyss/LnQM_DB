@@ -1,0 +1,152 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_PADEGA10
+_chemical_formula_moiety         'C14 H14 Gd1 N7 O9'
+_chemical_name_systematic        
+Trinitrato-1,2-bis(pyridine-2-aldimino)ethane-gadolinium(iii)
+_symmetry_cell_setting           orthorhombic
+_symmetry_space_group_name_H-M   'P b c a'
+_symmetry_Int_Tables_number      61
+_space_group_name_Hall           '-P 2ac 2ab'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,z
+3 x,1/2-y,1/2+z
+4 1/2-x,-y,1/2+z
+5 -x,-y,-z
+6 1/2+x,1/2-y,-z
+7 -x,1/2+y,1/2-z
+8 1/2+x,y,1/2-z
+_cell_length_a                   14.774(3)
+_cell_length_b                   16.072(5)
+_cell_length_c                   16.198(3)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_volume                     3846.18
+_cell_formula_units_Z            8
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+C1 C 0.26900 0.34090 0.23430
+C2 C 0.32390 0.39600 0.27940
+C3 C 0.41310 0.37830 0.28330
+C4 C 0.44700 0.30830 0.24410
+C5 C 0.38870 0.25800 0.20090
+C6 C 0.42090 0.18080 0.16190
+C7 C 0.39640 0.05130 0.09820
+C8 C 0.33560 0.02130 0.02860
+C9 C 0.18600 -0.02450 0.05470
+C10 C 0.09300 -0.01120 0.08310
+C11 C 0.02650 -0.07320 0.07990
+C12 C -0.05760 -0.05780 0.10740
+C13 C -0.07790 0.01990 0.13900
+C14 C -0.00780 0.08030 0.13740
+Gd1 Gd 0.20280 0.17714 0.10978
+H1 H 0.20000 0.34700 0.23200
+H2 H 0.29300 0.44600 0.31900
+H3 H 0.44900 0.41500 0.31700
+H4 H 0.50300 0.30400 0.25000
+H5 H 0.48800 0.17100 0.15900
+H6 H 0.37600 0.01900 0.15800
+H7 H 0.44900 0.05800 0.07100
+H8 H 0.34100 -0.03600 0.01600
+H9 H 0.34500 0.05600 -0.01600
+H10 H 0.20500 -0.07400 0.03500
+H11 H 0.05800 -0.11700 0.05700
+H12 H -0.11100 -0.10900 0.11200
+H13 H -0.13200 0.05000 0.16600
+H14 H -0.01400 0.12400 0.16700
+N1 N 0.06310 0.29510 0.05920
+N2 N 0.30010 0.27330 0.19770
+N3 N 0.36460 0.13400 0.12400
+N4 N 0.24090 0.03460 0.05640
+N5 N 0.07480 0.06560 0.11270
+N6 N 0.16430 0.12590 0.27950
+N7 N 0.27630 0.24610 -0.04390
+O1 O 0.06990 0.22580 0.02560
+O2 O 0.11510 0.31070 0.11510
+O3 O 0.00950 0.34690 0.03410
+O4 O 0.12550 0.18620 0.24490
+O5 O 0.22740 0.09260 0.23800
+O6 O 0.14370 0.09910 0.34540
+O7 O 0.28350 0.27970 0.02510
+O8 O 0.24010 0.17660 -0.04390
+O9 O 0.30710 0.27780 -0.10530
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+C1 C2 1_555 1_555
+C2 C3 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C5 C6 1_555 1_555
+C6 H5 1_555 1_555
+C7 C8 1_555 1_555
+C8 H8 1_555 1_555
+C9 C10 1_555 1_555
+C10 C11 1_555 1_555
+C11 C12 1_555 1_555
+C12 C13 1_555 1_555
+C13 C14 1_555 1_555
+C14 H14 1_555 1_555
+Gd1 N2 1_555 1_555
+H1 C1 1_555 1_555
+H2 C2 1_555 1_555
+H3 C3 1_555 1_555
+H4 C4 1_555 1_555
+H6 C7 1_555 1_555
+H7 C7 1_555 1_555
+H9 C8 1_555 1_555
+H10 C9 1_555 1_555
+H11 C11 1_555 1_555
+H12 C12 1_555 1_555
+H13 C13 1_555 1_555
+N1 O1 1_555 1_555
+N2 C1 1_555 1_555
+N3 C6 1_555 1_555
+N4 C8 1_555 1_555
+N5 C10 1_555 1_555
+N6 O4 1_555 1_555
+N7 O7 1_555 1_555
+O1 Gd1 1_555 1_555
+O2 Gd1 1_555 1_555
+O3 N1 1_555 1_555
+O4 Gd1 1_555 1_555
+O5 Gd1 1_555 1_555
+O6 N6 1_555 1_555
+O7 Gd1 1_555 1_555
+O8 Gd1 1_555 1_555
+O9 N7 1_555 1_555
+C5 N2 1_555 1_555
+C7 N3 1_555 1_555
+C9 N4 1_555 1_555
+C14 N5 1_555 1_555
+Gd1 N3 1_555 1_555
+Gd1 N4 1_555 1_555
+Gd1 N5 1_555 1_555
+N1 O2 1_555 1_555
+N6 O5 1_555 1_555
+N7 O8 1_555 1_555
+
+#END

@@ -1,0 +1,106 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_WACCOU02
+_chemical_formula_moiety         '(C7 H8 Eu1 N1 O8)n,H2 O1'
+_chemical_name_systematic        
+'catena-[[triaqua-(\m~3~-4-oxidopyridine-2,6-dicarboxylato)-europium(iii)] monohydrate]'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/n'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2yn'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2-z
+3 -x,-y,-z
+4 1/2+x,1/2-y,1/2+z
+_cell_length_a                   10.0143(2)
+_cell_length_b                   7.5382(2)
+_cell_length_c                   15.5425(4)
+_cell_angle_alpha                90.00
+_cell_angle_beta                 104.9100(10)
+_cell_angle_gamma                90.00
+_cell_volume                     1133.8
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       block
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Eu1 Eu -0.000441(15) 0.32422(2) 0.753862(10)
+O8 O 0.1991(3) 0.4493(4) 0.84501(16)
+O4 O -0.1026(3) 0.5817(4) 0.6708(2)
+O7 O 0.1366(3) 0.0574(4) 0.7601(2)
+O2 O -0.0013(3) 0.1602(4) 0.8898(2)
+O6 O 0.1314(3) 0.3698(4) 0.64344(17)
+O O -0.1076(3) 0.5066(4) 0.84692(17)
+N1 N -0.1036(3) 0.2028(4) 0.6016(2)
+O3 O -0.2228(3) 0.1775(4) 0.7318(2)
+C7 C 0.0917(4) 0.3280(4) 0.5619(2)
+C2 C -0.2258(4) 0.1194(5) 0.5828(2)
+C6 C -0.0462(4) 0.2329(5) 0.5337(2)
+C1 C -0.2853(4) 0.0981(5) 0.6614(2)
+O9 O 0.1571(3) 0.3573(4) 0.50560(18)
+C3 C -0.2944(4) 0.0648(5) 0.4986(2)
+C5 C -0.1070(4) 0.1831(5) 0.4470(2)
+O10 O -0.3924(3) 0.0066(4) 0.65308(17)
+C4 C -0.2362(4) 0.0974(5) 0.4266(2)
+H5 H -0.390(6) 0.011(7) 0.485(4)
+H6 H -0.057(5) 0.210(6) 0.401(3)
+Eu1_2 Eu -0.499559(15) -0.17578(2) 0.746138(10)
+O8_2 O -0.3009(3) 0.0507(4) 0.34501(16)
+Eu1_3 Eu -0.500441(15) 0.17578(2) 0.253862(10)
+O1 O -0.0666(4) 0.1784(5) 1.0650(3)
+H1 H -0.040(8) 0.241(11) 1.108(5)
+H2 H -0.155(8) 0.165(8) 1.055(5)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+O8 Eu1 1_555 1_555
+O4 Eu1 1_555 1_555
+O7 Eu1 1_555 1_555
+O2 Eu1 1_555 1_555
+Eu1 O6 1_555 1_555
+Eu1 O 1_555 1_555
+Eu1 N1 1_555 1_555
+Eu1 O3 1_555 1_555
+O1 H1 1_555 1_555
+O1 H2 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C5 H6 1_555 1_555
+O6 C7 1_555 1_555
+O9 C7 1_555 1_555
+O8_2 C4 1_555 1_555
+C2 N1 1_555 1_555
+C1 C2 1_555 1_555
+C6 C5 1_555 1_555
+N1 C6 1_555 1_555
+O8_2 Eu1_3 1_555 1_555
+O10 C1 1_555 1_555
+O10 Eu1_2 1_555 1_555
+C2 C3 1_555 1_555
+C3 H5 1_555 1_555
+C1 O3 1_555 1_555
+C6 C7 1_555 1_555
+
+#END

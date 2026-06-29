@@ -1,0 +1,129 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_BUVVOD01
+_chemical_formula_moiety         '3(C1 F3 O3 S1 1-),H18 Gd1 O9 3+'
+_chemical_name_systematic        
+'Nona-aqua-gadolinium(iii) tris(trifluoromethanesulfonate)'
+_symmetry_cell_setting           hexagonal
+_symmetry_space_group_name_H-M   'P 63/m'
+_symmetry_Int_Tables_number      176
+_space_group_name_Hall           '-P 6c'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -y,x-y,z
+3 -x+y,-x,z
+4 -x,-y,1/2+z
+5 y,-x+y,1/2+z
+6 x-y,x,1/2+z
+7 -x,-y,-z
+8 y,-x+y,-z
+9 x-y,x,-z
+10 x,y,1/2-z
+11 -y,x-y,1/2-z
+12 -x+y,-x,1/2-z
+_cell_length_a                   13.700(2)
+_cell_length_b                   13.700(2)
+_cell_length_c                   7.512(1)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                120
+_cell_volume                     1221.03
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+S1 S 0.0647(42) 0.6821(68) 0.250(10)
+O1 O 0.0175(58) 0.6203(97) 0.088(15)
+O2 O 0.1855(42) 0.747(10) 0.250(14)
+C1 C 0.019(10) 0.786(10) 0.250(25)
+F1 F -0.091(11) 0.735(20) 0.250(46)
+F2 F 0.056(22) 0.849(15) 0.108(52)
+O1I O 0.0175(58) 0.6203(97) 0.412(15)
+F2I F 0.056(22) 0.849(15) 0.392(52)
+H1 H 0.4494 0.1032 0.1603
+H2 H 0.6396 0.1449 0.0368
+H3 H 0.7122 0.2272 -0.0451
+Gd1 Gd 0.6666(39) 0.3333(39) 0.2500(90)
+O3 O 0.4888(53) 0.1417(63) 0.250(14)
+O4 O 0.6647(65) 0.2093(46) 0.023(14)
+H1I H 0.4494 0.1032 0.3397
+O3A O 0.8583(63) 0.3471(82) 0.250(14)
+O3B O 0.6529(82) 0.5112(53) 0.250(14)
+O4A O 0.7907(46) 0.4554(80) 0.023(14)
+O4B O 0.5446(80) 0.3353(65) 0.023(14)
+O4I O 0.6647(65) 0.2093(46) 0.477(14)
+O4J O 0.7907(46) 0.4554(80) 0.477(14)
+O4K O 0.5446(80) 0.3353(65) 0.477(14)
+H1A H 0.8968 0.3462 0.1603
+H1J H 0.8968 0.3462 0.3397
+H1B H 0.6538 0.5506 0.1603
+H1K H 0.6538 0.5506 0.3397
+H2A H 0.8551 0.4947 0.0368
+H3A H 0.7728 0.4850 -0.0451
+H2B H 0.5053 0.3604 0.0368
+H3B H 0.5150 0.2878 -0.0451
+H2I H 0.6396 0.1449 0.4632
+H3I H 0.7122 0.2272 0.5451
+H2J H 0.8551 0.4947 0.4632
+H3J H 0.7728 0.4850 0.5451
+H2K H 0.5053 0.3604 0.4632
+H3K H 0.5150 0.2878 0.5451
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+S1 O1 1_555 1_555
+O2 S1 1_555 1_555
+C1 S1 1_555 1_555
+F1 C1 1_555 1_555
+F2 C1 1_555 1_555
+H1 O3 1_555 1_555
+H2 O4 1_555 1_555
+H3 O4 1_555 1_555
+Gd1 O3 1_555 1_555
+O3 H1I 1_555 1_555
+O4 Gd1 1_555 1_555
+O1I S1 1_555 1_555
+F2I C1 1_555 1_555
+O3A Gd1 1_555 1_555
+O3B Gd1 1_555 1_555
+O4A Gd1 1_555 1_555
+O4B Gd1 1_555 1_555
+O4I Gd1 1_555 1_555
+O4J Gd1 1_555 1_555
+O4K Gd1 1_555 1_555
+H1A O3A 1_555 1_555
+H1J O3A 1_555 1_555
+H1B O3B 1_555 1_555
+H1K O3B 1_555 1_555
+H2A O4A 1_555 1_555
+H3A O4A 1_555 1_555
+H2B O4B 1_555 1_555
+H3B O4B 1_555 1_555
+H2I O4I 1_555 1_555
+H3I O4I 1_555 1_555
+H2J O4J 1_555 1_555
+H3J O4J 1_555 1_555
+H2K O4K 1_555 1_555
+H3K O4K 1_555 1_555
+
+#END

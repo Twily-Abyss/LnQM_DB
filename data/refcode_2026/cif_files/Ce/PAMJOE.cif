@@ -1,0 +1,151 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_PAMJOE
+_chemical_formula_moiety         '(C6 H18 Br3 Ce1 O3)n'
+_chemical_name_systematic        
+catena-(bis(\m~2~-Bromo)-aqua-bromo-bis(isopropanol)-cerium)
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'C 2/c'
+_symmetry_Int_Tables_number      15
+_space_group_name_Hall           '-C 2yc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,y,1/2-z
+3 1/2+x,1/2+y,z
+4 1/2-x,1/2+y,1/2-z
+5 -x,-y,-z
+6 x,-y,1/2+z
+7 1/2-x,1/2-y,-z
+8 1/2+x,1/2-y,1/2+z
+_cell_length_a                   22.3210(17)
+_cell_length_b                   9.2553(7)
+_cell_length_c                   14.2247(11)
+_cell_angle_alpha                90
+_cell_angle_beta                 96.8470(10)
+_cell_angle_gamma                90
+_cell_volume                     2917.69
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       plate
+_cell_formula_units_Z            8
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_thermal_displace_type
+Br1 Br 0.134814(18) 0.43229(4) 0.13026(3) 0.0158 Uani
+Br2 Br 0.200093(18) 0.81775(4) 0.33705(3) 0.0126 Uani
+Br3 Br 0.27049(2) 0.70996(4) 0.13671(3) 0.0161 Uani
+C1 C 0.06752(19) 0.4822(4) 0.3467(3) 0.0179 Uani
+H1 H 0.0569 0.4701 0.2769 0.0220 Uiso
+C2 C 0.0499(2) 0.3456(5) 0.3946(4) 0.0292 Uani
+H2 H 0.0732 0.2642 0.3740 0.0440 Uiso
+H3 H 0.0068 0.3273 0.3774 0.0440 Uiso
+H4 H 0.0584 0.3567 0.4634 0.0440 Uiso
+C3 C 0.0361(2) 0.6161(5) 0.3768(3) 0.0249 Uani
+H5 H 0.0423 0.6244 0.4459 0.0370 Uiso
+H6 H -0.0072 0.6093 0.3553 0.0370 Uiso
+H7 H 0.0528 0.7015 0.3485 0.0370 Uiso
+C4 C 0.38519(19) 0.4844(4) 0.3760(3) 0.0187 Uani
+H8 H 0.3710 0.3818 0.3737 0.0230 Uiso
+C5 C 0.4075(2) 0.5200(5) 0.4777(3) 0.0281 Uani
+H9 H 0.4231 0.6191 0.4816 0.0420 Uiso
+H10 H 0.4397 0.4527 0.5012 0.0420 Uiso
+H11 H 0.3741 0.5115 0.5163 0.0420 Uiso
+C6 C 0.4338(2) 0.4982(5) 0.3107(4) 0.0305 Uani
+H12 H 0.4166 0.4764 0.2456 0.0460 Uiso
+H13 H 0.4665 0.4302 0.3305 0.0460 Uiso
+H14 H 0.4497 0.5970 0.3137 0.0460 Uiso
+Ce1 Ce 0.227461(10) 0.51198(2) 0.286856(15) 0.0093 Uani
+O1 O 0.13257(13) 0.5018(3) 0.3657(2) 0.0156 Uani
+O2 O 0.24246(15) 0.5194(3) 0.4643(2) 0.0159 Uani
+O3 O 0.33436(13) 0.5751(3) 0.3413(2) 0.0166 Uani
+H15 H 0.140(3) 0.512(5) 0.422(4) 0.0310 Uiso
+H16 H 0.345(3) 0.655(6) 0.350(4) 0.0450 Uiso
+H17 H 0.246(2) 0.447(5) 0.493(3) 0.0170 Uiso
+H18 H 0.254(3) 0.580(6) 0.494(4) 0.0500 Uiso
+Br2C Br 0.299907(18) 0.31775(4) 0.16295(3) 0.0126 Uani
+Br3C Br 0.22951(2) 0.20996(4) 0.36329(3) 0.0161 Uani
+Ce1C Ce 0.272539(10) 1.01198(2) 0.213144(15) 0.0093 Uani
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_23
+_atom_site_aniso_U_13
+_atom_site_aniso_U_12
+Br1 0.0150(2) 0.0168(2) 0.0149(2) -0.00139(15) -0.00080(16) -0.00014(15)
+Br2 0.0172(2) 0.00567(18) 0.0156(2) -0.00036(14) 0.00519(17) -0.00019(14)
+Br3 0.0312(3) 0.00564(18) 0.0125(2) -0.00073(14) 0.00662(18) -0.00238(15)
+C1 0.011(2) 0.022(2) 0.021(2) -0.0057(17) 0.0026(18) -0.0021(16)
+C2 0.023(3) 0.023(2) 0.043(3) 0.002(2) 0.010(2) -0.008(2)
+C3 0.019(2) 0.025(2) 0.030(3) -0.002(2) 0.000(2) 0.0075(19)
+C4 0.013(2) 0.016(2) 0.026(2) -0.0017(17) -0.0027(18) -0.0001(16)
+C5 0.023(3) 0.035(3) 0.025(3) 0.004(2) -0.002(2) 0.003(2)
+C6 0.021(3) 0.037(3) 0.035(3) -0.009(2) 0.009(2) 0.003(2)
+Ce1 0.01205(13) 0.00507(12) 0.01080(13) 0.00009(7) 0.00176(9) -0.00011(7)
+O1 0.0112(15) 0.0188(16) 0.0173(17) -0.0012(12) 0.0041(13) -0.0011(11)
+O2 0.0270(18) 0.0064(14) 0.0142(16) 0.0004(13) 0.0018(13) -0.0006(13)
+O3 0.0141(15) 0.0120(15) 0.0232(16) -0.0002(12) -0.0002(13) -0.0029(12)
+Br2C 0.0172 0.00567 0.0156 0.00036 0.00519 0.00019
+Br3C 0.0312 0.00564 0.0125 0.00073 0.00662 0.00238
+Ce1C 0.01205 0.00507 0.0108 -9e-05 0.00176 0.00011
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Br1 Ce1 1_555 1_555
+Br2 Ce1 1_555 1_555
+Br3 Ce1 1_555 1_555
+C1 H1 1_555 1_555
+C2 C1 1_555 1_555
+H2 C2 1_555 1_555
+H3 C2 1_555 1_555
+H4 C2 1_555 1_555
+C3 C1 1_555 1_555
+H5 C3 1_555 1_555
+H6 C3 1_555 1_555
+H7 C3 1_555 1_555
+C4 H8 1_555 1_555
+C5 C4 1_555 1_555
+H9 C5 1_555 1_555
+H10 C5 1_555 1_555
+H11 C5 1_555 1_555
+C6 C4 1_555 1_555
+H12 C6 1_555 1_555
+H13 C6 1_555 1_555
+H14 C6 1_555 1_555
+Ce1 O1 1_555 1_555
+O1 C1 1_555 1_555
+O2 Ce1 1_555 1_555
+O3 C4 1_555 1_555
+H15 O1 1_555 1_555
+H16 O3 1_555 1_555
+H17 O2 1_555 1_555
+H18 O2 1_555 1_555
+Br2C Ce1 1_555 1_555
+Br3C Ce1 1_555 1_555
+Ce1C Br2 1_555 1_555
+Br3 Ce1C 1_555 1_555
+Ce1 O3 1_555 1_555
+
+#END

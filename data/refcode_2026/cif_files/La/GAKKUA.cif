@@ -1,0 +1,105 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_GAKKUA
+_chemical_formula_moiety         '(C6 H26 As1 La1 N6 O1 Se4)n'
+_chemical_name_systematic        
+catena-[(\m~2~-Arsenotetraselenoato)-aqua-tris(ethane-1,2-diamine-N,N')-lanthanum(iii)]
+_symmetry_cell_setting           trigonal
+_symmetry_space_group_name_H-M   'P -3'
+_symmetry_Int_Tables_number      147
+_space_group_name_Hall           '-P 3'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -y,x-y,z
+3 -x+y,-x,z
+4 -x,-y,-z
+5 y,-x+y,-z
+6 x-y,x,-z
+_cell_length_a                   19.112(2)
+_cell_length_b                   19.112(2)
+_cell_length_c                   9.487(1)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                120
+_cell_volume                     3001.04
+_exptl_crystal_colour            orange
+_exptl_crystal_description       block
+_cell_formula_units_Z            6
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+As1 As 0.65206(14) 0.67464(14) 0.7502(3)
+La1 La 0.66289(8) 0.68548(8) 0.25003(14)
+Se1 Se 0.71961(17) 0.75642(15) 0.5592(2)
+Se2 Se 0.71966(17) 0.75643(15) 0.9410(2)
+Se3 Se 0.51859(16) 0.63875(17) 0.7500(4)
+Se4 Se 0.66137(15) 0.55930(15) 0.7499(3)
+N1 N 0.7324(14) 0.8508(13) 0.250(3)
+N2 N 0.8302(14) 0.7739(12) 0.249(3)
+N3 N 0.5607(19) 0.727(3) 0.136(6)
+N4 N 0.5182(18) 0.630(3) 0.381(5)
+N5 N 0.728(3) 0.6038(19) 0.122(6)
+N6 N 0.640(3) 0.553(3) 0.373(6)
+C1 C 0.8201(16) 0.8992(16) 0.248(4)
+C2 C 0.867(2) 0.8590(15) 0.292(6)
+C3 C 0.4750(17) 0.6727(18) 0.172(3)
+C4 C 0.4754(17) 0.6727(18) 0.330(3)
+C5 C 0.6929(19) 0.5194(17) 0.171(3)
+C6 C 0.6929(19) 0.5203(17) 0.329(3)
+O1 O 0.549(2) 0.559(2) 0.417(3)
+La1_2 La 0.66289(8) 0.68548(8) 1.25003(14)
+Se2_2 Se 0.71966(17) 0.75643(15) -0.0590(2)
+C7? C 0.861(3) 0.855(2) 0.191(6)
+N7? N 0.5178(19) 0.631(3) 0.121(5)
+N8? N 0.5615(19) 0.727(3) 0.364(7)
+N9? N 0.640(3) 0.553(3) 0.134(7)
+N10? N 0.729(3) 0.604(2) 0.380(7)
+O2? O 0.549(2) 0.560(2) 0.082(3)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+As1 Se1 1_555 1_555
+La1 Se1 1_555 1_555
+Se2 As1 1_555 1_555
+Se3 As1 1_555 1_555
+Se4 As1 1_555 1_555
+N1 La1 1_555 1_555
+N2 La1 1_555 1_555
+N3 La1 1_555 1_555
+N4 La1 1_555 1_555
+N5 La1 1_555 1_555
+N6 La1 1_555 1_555
+C1 N1 1_555 1_555
+C2 N2 1_555 1_555
+C3 N3 1_555 1_555
+C4 N4 1_555 1_555
+C5 N5 1_555 1_555
+C6 N6 1_555 1_555
+O1 La1 1_555 1_555
+La1_2 Se2 1_555 1_555
+Se2_2 La1 1_555 1_555
+C1 C2 1_555 1_555
+C3 C4 1_555 1_555
+C5 C6 1_555 1_555
+
+#END

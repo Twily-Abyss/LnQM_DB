@@ -1,0 +1,144 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_XERCAY
+_chemical_formula_moiety         'C29 H38 La1 N5 O4 S3'
+_chemical_name_systematic        
+(N,N'-Dibenzyl-diaza-18-crown-6)-tris(isothiocyanato)-lanthanum(iii)
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/c'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2ybc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,1/2-z
+3 -x,-y,-z
+4 x,1/2-y,1/2+z
+_cell_length_a                   15.5855(8)
+_cell_length_b                   9.6801(5)
+_cell_length_c                   21.8962(10)
+_cell_angle_alpha                90
+_cell_angle_beta                 94.188(4)
+_cell_angle_gamma                90
+_cell_volume                     3294.64
+_exptl_crystal_colour            colorless
+_cell_formula_units_Z            4
+_exptl_crystal_recrystallization_method acetonitrile/methanol
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+La1 La 0.2290(1) 0.2117(1) 0.1609(1)
+S1 S 0.5469(1) 0.2088(2) 0.1483(1)
+S2 S -0.0275(1) -0.1352(2) 0.1015(1)
+S3 S 0.1860(1) 0.7162(2) 0.2220(1)
+O1 O 0.3219(2) -0.0088(3) 0.1685(1)
+O2 O 0.2703(2) 0.0978(3) 0.0587(1)
+O3 O 0.0716(2) 0.3143(3) 0.1463(1)
+O4 O 0.1296(2) 0.1896(4) 0.2494(1)
+N1 N 0.3775(3) 0.2967(4) 0.1370(2)
+N2 N 0.1188(3) 0.0221(4) 0.1286(2)
+N3 N 0.2358(3) 0.4428(5) 0.2140(2)
+N4 N 0.3084(2) 0.1522(4) 0.2761(2)
+N5 N 0.1886(2) 0.3645(4) 0.0533(2)
+C1 C 0.4109(3) 0.3295(6) 0.3972(2)
+C2 C 0.4481(4) 0.3171(7) 0.4569(3)
+C3 C 0.5016(4) 0.2110(8) 0.4728(3)
+C4 C 0.5217(3) 0.1151(7) 0.4305(3)
+C5 C 0.4861(3) 0.1265(6) 0.3704(2)
+C6 C 0.4290(3) 0.2312(5) 0.3535(2)
+C7 C 0.3874(3) 0.2394(5) 0.2890(2)
+C8 C 0.3297(3) 0.0033(5) 0.2767(2)
+C9 C 0.3757(3) -0.0429(5) 0.2227(2)
+C10 C 0.3541(3) -0.0689(5) 0.1149(2)
+C11 C 0.2879(3) -0.0467(5) 0.0624(2)
+C12 C 0.2163(3) 0.1363(5) 0.0058(2)
+C13 C 0.2219(3) 0.2916(4) 0.0004(2)
+C14 C 0.2282(3) 0.5063(5) 0.0598(2)
+C15 C 0.2080(3) 0.6051(4) 0.0072(2)
+C16 C 0.2593(3) 0.6120(5) -0.0424(2)
+C17 C 0.2399(4) 0.7054(6) -0.0898(3)
+C18 C 0.1712(4) 0.7933(5) -0.0878(3)
+C19 C 0.1216(3) 0.7891(5) -0.0385(3)
+C20 C 0.1403(3) 0.6959(4) 0.0083(2)
+C21 C 0.0937(3) 0.3741(5) 0.0448(2)
+C22 C 0.0525(3) 0.4172(5) 0.1012(2)
+C23 C 0.0233(3) 0.3289(6) 0.1993(2)
+C24 C 0.0384(3) 0.2030(6) 0.2379(2)
+C25 C 0.1588(3) 0.1248(6) 0.3060(2)
+C26 C 0.2466(3) 0.1792(5) 0.3229(2)
+C27 C 0.4481(3) 0.2609(5) 0.1410(2)
+C28 C 0.0584(3) -0.0444(5) 0.1181(2)
+C29 C 0.2166(3) 0.5562(5) 0.2199(2)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+La1 O1 1_555 1_555
+S1 C27 1_555 1_555
+S2 C28 1_555 1_555
+S3 C29 1_555 1_555
+O1 C9 1_555 1_555
+O2 La1 1_555 1_555
+O3 La1 1_555 1_555
+O4 La1 1_555 1_555
+N1 La1 1_555 1_555
+N2 La1 1_555 1_555
+N3 La1 1_555 1_555
+N4 La1 1_555 1_555
+N5 La1 1_555 1_555
+C1 C2 1_555 1_555
+C2 C3 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C5 C6 1_555 1_555
+C6 C1 1_555 1_555
+C7 N4 1_555 1_555
+C8 N4 1_555 1_555
+C9 C8 1_555 1_555
+C10 O1 1_555 1_555
+C11 O2 1_555 1_555
+C12 O2 1_555 1_555
+C13 N5 1_555 1_555
+C14 N5 1_555 1_555
+C15 C14 1_555 1_555
+C16 C15 1_555 1_555
+C17 C16 1_555 1_555
+C18 C17 1_555 1_555
+C19 C18 1_555 1_555
+C20 C15 1_555 1_555
+C21 N5 1_555 1_555
+C22 O3 1_555 1_555
+C23 O3 1_555 1_555
+C24 O4 1_555 1_555
+C25 O4 1_555 1_555
+C26 N4 1_555 1_555
+C27 N1 1_555 1_555
+C28 N2 1_555 1_555
+C29 N3 1_555 1_555
+C6 C7 1_555 1_555
+C10 C11 1_555 1_555
+C12 C13 1_555 1_555
+C19 C20 1_555 1_555
+C21 C22 1_555 1_555
+C23 C24 1_555 1_555
+C25 C26 1_555 1_555
+
+#END

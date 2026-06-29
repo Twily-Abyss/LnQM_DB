@@ -1,0 +1,115 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_GEIAYB
+_chemical_formula_moiety         'C12 H20 N2 O11 Yb1 1-,C1 H6 N3 1+,2(H2 O1)'
+_chemical_name_systematic        
+'Guanidinium aqua-bis(\b-hydroxyethyliminodiacetato)-ytterbium(iii) dihydrate'
+_symmetry_cell_setting           triclinic
+_symmetry_space_group_name_H-M   'P -1'
+_symmetry_Int_Tables_number      2
+_space_group_name_Hall           '-P 1'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a                   8.73(1)
+_cell_length_b                   13.36(1)
+_cell_length_c                   9.68(1)
+_cell_angle_alpha                105.3(1)
+_cell_angle_beta                 90.0(1)
+_cell_angle_gamma                95.5(1)
+_cell_volume                     1083.6
+_cell_formula_units_Z            2
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+O12 O -0.22600 0.44400 0.24300
+O13 O -0.13700 0.15200 0.49500
+N3 N -0.34100 0.46440 -0.20300
+N4 N -0.33800 0.29320 -0.19900
+N5 N -0.15700 0.36740 -0.33100
+C13 C -0.27900 0.37460 -0.24400
+Yb1 Yb 0.31370 0.19420 0.12590
+O1 O 0.38800 0.30500 -0.01300
+O2 O 0.35000 0.42480 -0.12600
+O3 O 0.06700 0.12500 0.17100
+O4 O -0.18500 0.13200 0.19300
+O5 O 0.27100 0.07400 -0.10600
+O6 O 0.21700 0.34300 0.26200
+O7 O 0.15700 0.45300 0.46400
+O8 O 0.34700 0.03400 0.17500
+O9 O 0.30100 -0.07900 0.30500
+O10 O 0.53600 0.30100 0.25600
+O11 O 0.55600 0.14400 0.02600
+N1 N 0.09600 0.23600 -0.01400
+N2 N 0.31100 0.20300 0.39400
+C1 C 0.12900 0.33800 -0.05200
+C2 C 0.30200 0.35470 -0.06700
+C3 C -0.05300 0.24100 0.06800
+C4 C -0.05900 0.16000 0.14800
+C5 C 0.05400 0.14500 -0.15700
+C6 C 0.20100 0.10800 -0.21300
+C7 C 0.21100 0.28400 0.47200
+C8 C 0.20000 0.36700 0.39600
+C9 C 0.25300 0.09800 0.40900
+C10 C 0.30400 0.01300 0.28700
+C11 C 0.47700 0.22700 0.44600
+C12 C 0.54900 0.32300 0.40900
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Yb1 O1 1_555 1_555
+O1 C2 1_555 1_555
+O2 C2 1_555 1_555
+O3 Yb1 1_555 1_555
+O4 C4 1_555 1_555
+O5 Yb1 1_555 1_555
+O6 Yb1 1_555 1_555
+O7 C8 1_555 1_555
+O8 Yb1 1_555 1_555
+O9 C10 1_555 1_555
+O10 Yb1 1_555 1_555
+O11 Yb1 1_555 1_555
+N1 Yb1 1_555 1_555
+N2 Yb1 1_555 1_555
+N3 C13 1_555 1_555
+N4 C13 1_555 1_555
+N5 C13 1_555 1_555
+C1 N1 1_555 1_555
+C2 C1 1_555 1_555
+C3 N1 1_555 1_555
+C4 O3 1_555 1_555
+C5 N1 1_555 1_555
+C6 O5 1_555 1_555
+C7 N2 1_555 1_555
+C8 O6 1_555 1_555
+C9 N2 1_555 1_555
+C10 O8 1_555 1_555
+C11 N2 1_555 1_555
+C12 O10 1_555 1_555
+C3 C4 1_555 1_555
+C5 C6 1_555 1_555
+C7 C8 1_555 1_555
+C9 C10 1_555 1_555
+C11 C12 1_555 1_555
+
+#END

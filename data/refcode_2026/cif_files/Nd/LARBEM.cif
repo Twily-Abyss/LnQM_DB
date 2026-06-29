@@ -1,0 +1,135 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_LARBEM
+_chemical_formula_moiety         '(C8 H16 N4 Nd1 Ni1 O4 S2 1+)n,n(Cl1 1-)'
+_chemical_name_systematic        
+'catena-(tetrakis(\m~2~-Cyano)-diaqua-bis(dimethylsulfoxide)-neodymium(iii)-nickel(ii) chloride)'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/c'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2ybc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,1/2-z
+3 -x,-y,-z
+4 x,1/2-y,1/2+z
+_cell_length_a                   7.800(3)
+_cell_length_b                   15.097(6)
+_cell_length_c                   16.832(6)
+_cell_angle_alpha                90
+_cell_angle_beta                 115.231(14)
+_cell_angle_gamma                90
+_cell_volume                     1792.98
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Nd1 Nd 0.04302(2) -0.164777(10) -0.202995(10)
+Ni1 Ni -0.47139(5) -0.42356(2) -0.21940(3)
+S1 S -0.23571(12) -0.27131(6) -0.41277(5)
+S2 S 0.29314(13) -0.31500(6) -0.01284(6)
+O1 O -0.0827(3) -0.20839(15) -0.35361(15)
+O2 O 0.1433(3) -0.24955(16) -0.06806(15)
+O3 O 0.3534(3) -0.10252(16) -0.09266(15)
+H1 H 0.4020 -0.1219 -0.0402
+H2 H 0.4095 -0.0622 -0.1079
+O4 O -0.0275(3) -0.08153(17) -0.09432(15)
+H3 H 0.0613 -0.0557 -0.0517
+H4 H -0.1406 -0.0787 -0.0995
+N1 N -0.2132(4) -0.27645(19) -0.22104(19)
+N2 N 0.1876(4) -0.05499(19) -0.27325(19)
+N3 N -0.2480(4) -0.06262(19) -0.27687(19)
+N4 N 0.2660(4) -0.28227(19) -0.21085(19)
+C1 C -0.3102(4) -0.3329(2) -0.2202(2)
+C2 C 0.2937(4) -0.0068(2) -0.2798(2)
+C3 C -0.3612(4) -0.0114(2) -0.2829(2)
+C4 C 0.3640(4) -0.3370(2) -0.2145(2)
+C5 C -0.1286(6) -0.3770(3) -0.3949(3)
+H5 H -0.0101 -0.3731 -0.3992
+H6 H -0.2109 -0.4176 -0.4382
+H7 H -0.1067 -0.3976 -0.3374
+C6 C -0.2516(6) -0.2493(3) -0.5197(2)
+H8 H -0.2874 -0.1886 -0.5348
+H9 H -0.3452 -0.2874 -0.5615
+H10 H -0.1309 -0.2600 -0.5203
+C7 C 0.1773(9) -0.4191(3) -0.0329(4)
+H11 H 0.0666 -0.4150 -0.0218
+H12 H 0.2618 -0.4628 0.0052
+H13 H 0.1407 -0.4359 -0.0930
+C8 C 0.3183(6) -0.2972(3) 0.0954(2)
+H14 H 0.3561 -0.2370 0.1123
+H15 H 0.4130 -0.3365 0.1349
+H16 H 0.1995 -0.3083 0.0979
+Ni1_2 Ni 0.52861(5) -0.42356(2) -0.21940(3)
+Ni1A Ni 0.47139(5) 0.07644(2) -0.28060(3)
+Ni1A_2 Ni -0.52861(5) 0.07644(2) -0.28060(3)
+C2A C -0.2937(4) -0.5068(2) -0.2202(2)
+C3A C -0.6388(4) -0.5114(2) -0.2171(2)
+C4_2 C -0.6360(4) -0.3370(2) -0.2145(2)
+Cl1 Cl 0.33999(12) -0.45370(6) -0.41688(5)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Nd1 O1 1_555 1_555
+Ni1 C1 1_555 1_555
+S1 O1 1_555 1_555
+S2 O2 1_555 1_555
+O2 Nd1 1_555 1_555
+O3 Nd1 1_555 1_555
+H1 O3 1_555 1_555
+H2 O3 1_555 1_555
+O4 Nd1 1_555 1_555
+H3 O4 1_555 1_555
+H4 O4 1_555 1_555
+N1 Nd1 1_555 1_555
+N2 Nd1 1_555 1_555
+N3 Nd1 1_555 1_555
+N4 Nd1 1_555 1_555
+C1 N1 1_555 1_555
+C2 N2 1_555 1_555
+C3 N3 1_555 1_555
+C4 N4 1_555 1_555
+C5 S1 1_555 1_555
+H5 C5 1_555 1_555
+H6 C5 1_555 1_555
+H7 C5 1_555 1_555
+C6 S1 1_555 1_555
+H8 C6 1_555 1_555
+H9 C6 1_555 1_555
+H10 C6 1_555 1_555
+C7 S2 1_555 1_555
+H11 C7 1_555 1_555
+H12 C7 1_555 1_555
+H13 C7 1_555 1_555
+C8 S2 1_555 1_555
+H14 C8 1_555 1_555
+H15 C8 1_555 1_555
+H16 C8 1_555 1_555
+Ni1_2 C4 1_555 1_555
+Ni1A C2 1_555 1_555
+Ni1A_2 C3 1_555 1_555
+C2A Ni1 1_555 1_555
+C3A Ni1 1_555 1_555
+C4_2 Ni1 1_555 1_555
+
+#END

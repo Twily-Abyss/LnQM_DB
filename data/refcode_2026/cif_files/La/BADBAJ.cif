@@ -1,0 +1,151 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_BADBAJ
+_chemical_formula_moiety         'C19 H23 La1 O1'
+_chemical_name_systematic        
+tris(\h^5^-Cyclopentadienyl)-tetrahydrofuran-lanthanum
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/n'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2yn'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2-z
+3 -x,-y,-z
+4 1/2+x,1/2-y,1/2+z
+_cell_length_a                   8.371(4)
+_cell_length_b                   24.636(5)
+_cell_length_c                   8.454(3)
+_cell_angle_alpha                90
+_cell_angle_beta                 101.84(3)
+_cell_angle_gamma                90
+_cell_volume                     1706.36
+_exptl_crystal_colour            white
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+La1 La 0.92030 0.14467 0.05500
+O1 O 1.11300 0.08160 0.24900
+C1 C 1.06900 0.06690 0.41500
+C2 C 1.25500 0.04700 0.50100
+C3 C 1.36700 0.06500 0.40800
+C4 C 1.28500 0.07320 0.23500
+C5 C 1.03000 0.25300 0.05200
+C6 C 1.16200 0.22300 0.11100
+C7 C 1.14800 0.21300 0.25600
+C8 C 0.98600 0.22790 0.29200
+C9 C 0.92500 0.25510 0.16200
+C10 C 0.68500 0.12700 0.24500
+C11 C 0.61400 0.16300 0.13400
+C12 C 0.57600 0.13500 -0.02100
+C13 C 0.62700 0.08270 0.00100
+C14 C 0.68600 0.07600 0.16000
+C15 C 0.85600 0.09800 -0.25300
+C16 C 0.97500 0.07100 -0.19300
+C17 C 1.10800 0.10300 -0.16400
+C18 C 1.06900 0.14700 -0.21100
+C19 C 0.92100 0.15200 -0.26600
+H1 H 1.01100 0.03700 0.41100
+H2 H 1.06300 0.09900 0.47100
+H3 H 1.25400 0.00600 0.50700
+H4 H 1.28200 0.06200 0.61200
+H5 H 1.41600 0.09900 0.45300
+H6 H 1.45400 0.03600 0.41400
+H7 H 1.29600 0.04000 0.16800
+H8 H 1.32900 0.10500 0.18800
+H9 H 1.00800 0.27100 -0.05500
+H10 H 1.24900 0.21000 0.05400
+H11 H 1.23800 0.19600 0.33800
+H12 H 0.93800 0.21900 0.38800
+H13 H 0.72800 0.13300 0.36200
+H14 H 0.59100 0.20100 0.15300
+H15 H 0.52100 0.15200 -0.12500
+H16 H 0.61100 0.05400 -0.08400
+H17 H 0.74000 0.08500 -0.28500
+H18 H 0.97400 0.03100 -0.16700
+H19 H 1.22100 0.09100 -0.11100
+H20 H 1.14800 0.17700 -0.20800
+H21 H 0.85900 0.18500 -0.30900
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+La1 O1 1_555 1_555
+O1 C1 1_555 1_555
+C1 C2 1_555 1_555
+C2 C3 1_555 1_555
+C3 C4 1_555 1_555
+C4 O1 1_555 1_555
+C5 La1 1_555 1_555
+C6 La1 1_555 1_555
+C7 La1 1_555 1_555
+C8 La1 1_555 1_555
+C9 La1 1_555 1_555
+C10 La1 1_555 1_555
+C11 La1 1_555 1_555
+C12 La1 1_555 1_555
+C13 La1 1_555 1_555
+C14 La1 1_555 1_555
+C15 La1 1_555 1_555
+C16 La1 1_555 1_555
+C17 La1 1_555 1_555
+C18 La1 1_555 1_555
+C19 La1 1_555 1_555
+H1 C1 1_555 1_555
+H2 C1 1_555 1_555
+H3 C2 1_555 1_555
+H4 C2 1_555 1_555
+H5 C3 1_555 1_555
+H6 C3 1_555 1_555
+H7 C4 1_555 1_555
+H8 C4 1_555 1_555
+H9 C5 1_555 1_555
+H10 C6 1_555 1_555
+H11 C7 1_555 1_555
+H12 C8 1_555 1_555
+H13 C10 1_555 1_555
+H14 C11 1_555 1_555
+H15 C12 1_555 1_555
+H16 C13 1_555 1_555
+H17 C15 1_555 1_555
+H18 C16 1_555 1_555
+H19 C17 1_555 1_555
+H20 C18 1_555 1_555
+H21 C19 1_555 1_555
+C5 C6 1_555 1_555
+C5 C9 1_555 1_555
+C6 C7 1_555 1_555
+C7 C8 1_555 1_555
+C8 C9 1_555 1_555
+C10 C11 1_555 1_555
+C10 C14 1_555 1_555
+C11 C12 1_555 1_555
+C12 C13 1_555 1_555
+C13 C14 1_555 1_555
+C15 C16 1_555 1_555
+C15 C19 1_555 1_555
+C16 C17 1_555 1_555
+C17 C18 1_555 1_555
+C18 C19 1_555 1_555
+
+#END

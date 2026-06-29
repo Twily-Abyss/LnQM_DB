@@ -1,0 +1,123 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_PEBZAA
+_chemical_formula_moiety         '(C6 H6 Au3 N6 O3 Sm1)n'
+_chemical_name_systematic        
+catena-[hexakis(\m-cyano)-triaqua-tri-gold-samarium]
+_symmetry_cell_setting           hexagonal
+_symmetry_space_group_name_H-M   'P 63/m c m'
+_symmetry_Int_Tables_number      193
+_space_group_name_Hall           '-P 6c 2'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -y,x-y,z
+3 -x+y,-x,z
+4 -x,-y,1/2+z
+5 y,-x+y,1/2+z
+6 x-y,x,1/2+z
+7 y,x,1/2-z
+8 x-y,-y,1/2-z
+9 -x,-x+y,1/2-z
+10 -y,-x,-z
+11 -x+y,y,-z
+12 x,x-y,-z
+13 -x,-y,-z
+14 y,-x+y,-z
+15 x-y,x,-z
+16 x,y,1/2-z
+17 -y,x-y,1/2-z
+18 -x+y,-x,1/2-z
+19 -y,-x,1/2+z
+20 -x+y,y,1/2+z
+21 x,x-y,1/2+z
+22 y,x,z
+23 x-y,-y,z
+24 -x,-x+y,z
+_cell_length_a                   6.6365(2)
+_cell_length_b                   6.6365(2)
+_cell_length_c                   18.3078(5)
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                120
+_cell_volume                     698.305
+_exptl_crystal_colour            'pale yellow'
+_exptl_crystal_description       Plate
+_cell_formula_units_Z            2
+_exptl_crystal_preparation       Luminescent
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Au1 Au 0.5000 0.0000 0.5000
+C1 C 0.3467(16) 0.0000 0.4056(7)
+C2 C 0.6533(16) 0.0000 0.5944(7)
+N1 N 0.2745(10) 0.0000 0.3510(7)
+N2 N 0.7255(10) 0.0000 0.6490(7)
+Sm1 Sm 0.0000 0.0000 0.2500
+Sm1_2 Sm 1.0000 0.0000 0.7500
+O1 O -0.3736(17) 0.0000 0.2500
+O2 O 0.0000 -0.3736(17) 0.2500
+N1_2 N 0.0000 0.2745(10) 0.3510(7)
+O3 O 0.3736(17) 0.3736(17) 0.2500
+N1_3 N -0.2745(10) -0.2745(10) 0.3510(7)
+N5 N 0.0000 0.2745(10) 0.1490(7)
+N6 N 0.2745(10) 0.0000 0.1490(7)
+N1_4 N -0.2745(10) -0.2745(10) 0.1490(7)
+C3 C 0.0000 0.3467(16) 0.0944(7)
+C4 C 0.3467(16) 0.0000 0.0944(7)
+Au2 Au 0.0000 0.5000 0.0000
+Au3 Au 0.5000 0.0000 0.0000
+C5 C 0.0000 0.6533(16) -0.0944(7)
+C6 C 0.6533(16) 0.0000 -0.0944(7)
+N8 N 0.0000 0.7255(10) -0.1490(7)
+N9 N 0.7255(10) 0.0000 -0.1490(7)
+Sm1_3 Sm 0.0000 1.0000 -0.2500
+Sm1_4 Sm 1.0000 0.0000 -0.2500
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Au1 C1 1_555 1_555
+Au1 C2 1_555 1_555
+Sm1 O1 1_555 1_555
+Sm1 N1 1_555 1_555
+Sm1 O2 1_555 1_555
+Sm1 N1_2 1_555 1_555
+Sm1 O3 1_555 1_555
+Sm1 N1_3 1_555 1_555
+Sm1 N5 1_555 1_555
+Sm1 N6 1_555 1_555
+Sm1 N1_4 1_555 1_555
+N1 C1 1_555 1_555
+N5 C3 1_555 1_555
+C3 Au2 1_555 1_555
+N6 C4 1_555 1_555
+C4 Au3 1_555 1_555
+N2 C2 1_555 1_555
+Sm1_2 N2 1_555 1_555
+Au2 C5 1_555 1_555
+Sm1_3 N8 1_555 1_555
+N8 C5 1_555 1_555
+Au3 C6 1_555 1_555
+Sm1_4 N9 1_555 1_555
+N9 C6 1_555 1_555
+
+#END

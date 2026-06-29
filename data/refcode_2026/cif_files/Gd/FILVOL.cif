@@ -1,0 +1,101 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_FILVOL
+_chemical_formula_moiety         'C10 H20 O5,H16 Gd1 O8 3+,3(Cl1 1-)'
+_chemical_name_systematic        '15-Crown-5 octa-aqua-gadolinium trichloride'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/n'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2yn'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2-z
+3 -x,-y,-z
+4 1/2+x,1/2-y,1/2+z
+_cell_length_a                   9.247(4)
+_cell_length_b                   17.312(5)
+_cell_length_c                   15.191(6)
+_cell_angle_alpha                90
+_cell_angle_beta                 92.19(3)
+_cell_angle_gamma                90
+_cell_volume                     2430.06
+_chemical_melting_point          68-72deg.C
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Gd1 Gd 0.85601(6) 0.18129(3) 0.22231(4)
+O1 O 0.915(1) 0.1735(5) 0.3744(6)
+O2 O 0.802(1) 0.3149(4) 0.2380(6)
+O3 O 0.6241(9) 0.1921(5) 0.2972(5)
+O4 O 0.782(1) 0.0498(5) 0.2456(7)
+O5 O 0.664(1) 0.1629(5) 0.1150(6)
+O6 O 1.092(1) 0.2439(5) 0.2455(6)
+O7 O 1.046(1) 0.0900(5) 0.1874(7)
+O8 O 0.9292(9) 0.2311(5) 0.0833(5)
+Cl1 Cl 0.6633(4) 0.1705(2) 0.4976(2)
+Cl2 Cl 0.1474(4) 0.6579(2) 0.3271(3)
+Cl3 Cl 0.6925(4) 0.2431(2) 0.9382(2)
+O9 O 0.907(2) 0.4616(9) 0.366(1)
+O10 O 0.942(2) 0.4391(7) 0.189(1)
+O11 O 0.669(2) 0.460(1) 0.109(1)
+O12 O 0.450(2) 0.4431(9) 0.241(1)
+O13 O 0.652(2) 0.3891(9) 0.366(1)
+C1 C 1.046(3) 0.448(1) 0.336(2)
+C2 C 1.051(2) 0.469(1) 0.235(2)
+C3 C 0.924(3) 0.468(2) 0.102(2)
+C4 C 0.787(2) 0.4392(9) 0.058(1)
+C5 C 0.543(4) 0.409(2) 0.092(2)
+C6 C 0.420(2) 0.439(1) 0.142(2)
+C7 C 0.435(3) 0.373(2) 0.279(2)
+C8 C 0.496(2) 0.381(1) 0.373(1)
+C9 C 0.704(4) 0.417(2) 0.448(2)
+C10 C 0.870(3) 0.419(1) 0.438(1)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Gd1 O1 1_555 1_555
+O2 Gd1 1_555 1_555
+O3 Gd1 1_555 1_555
+O4 Gd1 1_555 1_555
+O5 Gd1 1_555 1_555
+O6 Gd1 1_555 1_555
+O7 Gd1 1_555 1_555
+O8 Gd1 1_555 1_555
+O9 C1 1_555 1_555
+O10 C2 1_555 1_555
+O11 C4 1_555 1_555
+O12 C6 1_555 1_555
+O13 C8 1_555 1_555
+C1 C2 1_555 1_555
+C3 O10 1_555 1_555
+C4 C3 1_555 1_555
+C5 O11 1_555 1_555
+C6 C5 1_555 1_555
+C7 O12 1_555 1_555
+C8 C7 1_555 1_555
+C9 O13 1_555 1_555
+C10 O9 1_555 1_555
+C9 C10 1_555 1_555
+
+#END

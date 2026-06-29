@@ -1,0 +1,140 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_GEGPIU01
+_chemical_formula_moiety         '(C9 H5 Eu1 O7 P1 1-)n,C2 H8 N1 1+'
+_chemical_name_systematic        
+'catena-[dimethylammonium (\m-5-(phosphonatomethyl)isophthalato)-europium]'
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21/c'
+_symmetry_Int_Tables_number      14
+_space_group_name_Hall           '-P 2ybc'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,1/2-z
+3 -x,-y,-z
+4 x,1/2-y,1/2+z
+_cell_length_a                   10.00928(12)
+_cell_length_b                   15.27490(13)
+_cell_length_c                   9.31443(7)
+_cell_angle_alpha                90
+_cell_angle_beta                 90.1892(9)
+_cell_angle_gamma                90
+_cell_volume                     1424.08
+_exptl_crystal_colour            colorless
+_exptl_crystal_description       block
+_cell_formula_units_Z            4
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Eu1 Eu 1.09417(2) 0.66297(2) 0.50664(2)
+O1 O 0.94856(13) 0.64182(9) 0.70385(13)
+O2 O 0.99317(14) 0.72037(8) 0.89895(14)
+O3 O 0.93814(14) 0.58494(8) 1.37562(13)
+O4 O 0.81607(12) 0.46452(7) 1.39773(13)
+O5 O 0.77614(15) 0.25920(9) 0.87807(15)
+O6 O 0.74835(13) 0.35584(8) 0.65959(13)
+O7 O 0.55651(13) 0.26258(8) 0.74435(13)
+P1 P 0.68102(4) 0.31399(2) 0.78829(4)
+C1 C 0.94548(15) 0.65421(9) 0.83734(16)
+C2 C 0.87805(14) 0.58709(9) 0.93040(15)
+C3 C 0.90123(14) 0.58841(9) 1.07859(15)
+H3 H 0.9593 0.6309 1.1194
+C4 C 0.83856(14) 0.52705(9) 1.16584(15)
+C5 C 0.75005(15) 0.46625(9) 1.10605(16)
+H5 H 0.7076 0.4247 1.1664
+C6 C 0.72318(15) 0.46577(9) 0.95884(15)
+C7 C 0.79093(14) 0.52542(9) 0.87085(15)
+H7 H 0.7775 0.5239 0.7699
+C8 C 0.62020(15) 0.40339(10) 0.89911(17)
+H8A H 0.5556 0.4377 0.8415
+H8B H 0.5706 0.3778 0.9808
+C9 C 0.86684(14) 0.52543(9) 1.32410(15)
+Eu1_2 Eu 1.09417(2) 0.66297(2) 1.50664(2)
+Eu1_3 Eu 0.90583(2) 0.16297(2) 0.99336(2)
+Eu1_4 Eu 0.90583(2) 0.33703(2) 0.49336(2)
+Eu1_5 Eu 0.90583(2) 0.33703(2) 1.49336(2)
+Eu1_6 Eu 1.09417(2) 0.83703(2) 1.00664(2)
+O2_2 O 0.99317(14) 0.77963(8) 0.39895(14)
+O3_2 O 0.93814(14) 0.58494(8) 0.37562(13)
+O4_2 O 1.18393(12) 0.53548(7) 0.60227(13)
+O5_2 O 1.22386(15) 0.75920(9) 0.62193(15)
+O6_2 O 1.25165(13) 0.64416(8) 0.34041(13)
+N1 N 0.45022(15) 0.30479(10) 0.48547(17)
+H1A H 0.494(3) 0.2829(18) 0.402(3)
+H1B H 0.494(3) 0.2906(18) 0.564(3)
+C10 C 0.4553(3) 0.40085(15) 0.4762(3)
+H10A H 0.5486 0.4200 0.4715
+H10B H 0.4128 0.4263 0.5611
+H10C H 0.4078 0.4202 0.3897
+C11 C 0.3140(2) 0.2695(2) 0.4978(3)
+H11A H 0.2600 0.2897 0.4163
+H11B H 0.2738 0.2900 0.5875
+H11C H 0.3175 0.2054 0.4978
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Eu1 O1 1_555 1_555
+Eu1 O2_2 1_555 1_555
+Eu1 O3_2 1_555 1_555
+Eu1 O4_2 1_555 1_555
+Eu1 O5_2 1_555 1_555
+Eu1 O6_2 1_555 1_555
+O1 C1 1_555 1_555
+O2 C1 1_555 1_555
+O2 Eu1_6 1_555 1_555
+O3 C9 1_555 1_555
+O3 Eu1_2 1_555 1_555
+O4 C9 1_555 1_555
+O4 Eu1_5 1_555 1_555
+O5 P1 1_555 1_555
+O5 Eu1_3 1_555 1_555
+O6 P1 1_555 1_555
+O6 Eu1_4 1_555 1_555
+O7 P1 1_555 1_555
+P1 C8 1_555 1_555
+C1 C2 1_555 1_555
+C2 C3 1_555 1_555
+C2 C7 1_555 1_555
+C3 H3 1_555 1_555
+C3 C4 1_555 1_555
+C4 C5 1_555 1_555
+C4 C9 1_555 1_555
+C5 H5 1_555 1_555
+C5 C6 1_555 1_555
+C6 C7 1_555 1_555
+C6 C8 1_555 1_555
+C7 H7 1_555 1_555
+C8 H8A 1_555 1_555
+C8 H8B 1_555 1_555
+N1 H1A 1_555 1_555
+N1 H1B 1_555 1_555
+N1 C10 1_555 1_555
+N1 C11 1_555 1_555
+C10 H10A 1_555 1_555
+C10 H10B 1_555 1_555
+C10 H10C 1_555 1_555
+C11 H11A 1_555 1_555
+C11 H11B 1_555 1_555
+C11 H11C 1_555 1_555
+
+#END
