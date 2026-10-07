@@ -1,0 +1,29 @@
+@<TRIPOS>MOLECULE
+XOVRAF
+     8     3     5     0     0
+SMALL
+USER_CHARGES
+****
+Generated from the CSD
+
+@<TRIPOS>ATOM
+     1 Dy1      1.6737   0.8845   2.9741   Dy        1 RES1   3.0000
+     2 Dy2      1.8224   0.0000   0.0000   Dy        2 RES2   3.0000
+     3 Dy3      0.0000   2.0739   1.0482   Dy        3 RES3   3.0000
+     4 C1       0.0000   0.0289   1.5401   C.2       4 RES4  -2.0000
+     5 C3       0.0000  -1.2145   0.9342   C.2       4 RES4  -2.0000
+     6 C2       2.1972   2.1470   1.0570   C.3       5 RES5  -3.0000
+     7 C4       2.9500   2.7615   2.1040   C.2       5 RES5  -2.0000
+     8 C5       3.7028   2.1470   3.1510   C.3       5 RES5  -3.0000
+@<TRIPOS>BOND
+     1     4     5   un
+     2     6     7   un
+     3     7     8   un
+@<TRIPOS>SUBSTRUCTURE
+     1 RES1        1 GROUP             0 ****  ****    0  
+     2 RES2        2 GROUP             0 ****  ****    0  
+     3 RES3        3 GROUP             0 ****  ****    0  
+     4 RES4        4 GROUP             0 ****  ****    0  
+     5 RES5        6 GROUP             0 ****  ****    0  
+@<TRIPOS>CRYSIN
+   11.8000    7.2291    8.4160   90.0000   90.0000   90.0000    64     1

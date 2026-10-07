@@ -1,0 +1,19 @@
+@<TRIPOS>MOLECULE
+FUTKAI01
+     3     1     2     0     0
+SMALL
+USER_CHARGES
+****
+Generated from the CSD
+
+@<TRIPOS>ATOM
+     1 Eu1     -0.5523   0.8062   1.8156   Eu        1 RES1   2.0000
+     2 C1       1.8608   0.6646   0.3929   C.1       2 RES2  -1.0000
+     3 C2       1.6429   1.5404  -0.3929   C.1       2 RES2  -1.0000
+@<TRIPOS>BOND
+     1     2     3    3
+@<TRIPOS>SUBSTRUCTURE
+     1 RES1        1 GROUP             0 ****  ****    0  
+     2 RES2        2 GROUP             0 ****  ****    0  
+@<TRIPOS>CRYSIN
+    7.0075    4.4098    7.5910   90.0000  106.9183   90.0000    15     1

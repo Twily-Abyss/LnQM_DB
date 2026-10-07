@@ -1,0 +1,28 @@
+@<TRIPOS>MOLECULE
+IKIQIC
+     8     0     8     0     0
+SMALL
+USER_CHARGES
+****
+Generated from the CSD - Crystal connectivity not present
+
+@<TRIPOS>ATOM
+     1 C2       6.8802   5.0650   5.4439   C.3       1 RES1   0.0000
+     2 Eu1      2.6892   0.0000   5.5528   Eu        2 RES2   2.0000
+     3 Eu2     10.7959   0.0000   5.1173   Eu        3 RES3   2.0000
+     4 Eu3      3.8341   4.7611   0.4355   Eu        4 RES4   2.0000
+     5 Eu4     10.8727   5.0650   0.2178   Eu        5 RES5   2.0000
+     6 Eu5     13.7438   5.1663   6.8593   Eu        6 RES6   2.0000
+     7 Eu8      6.4065   9.2183   0.1089   Eu        7 RES7   2.0000
+     8 C1       0.0000   0.0000   0.0000   C.3       8 RES8   0.0000
+@<TRIPOS>SUBSTRUCTURE
+     1 RES1        1 GROUP             0 ****  ****    0  
+     2 RES2        2 GROUP             0 ****  ****    0  
+     3 RES3        3 GROUP             0 ****  ****    0  
+     4 RES4        4 GROUP             0 ****  ****    0  
+     5 RES5        5 GROUP             0 ****  ****    0  
+     6 RES6        6 GROUP             0 ****  ****    0  
+     7 RES7        7 GROUP             0 ****  ****    0  
+     8 RES8        8 GROUP             0 ****  ****    0  
+@<TRIPOS>CRYSIN
+   14.9260   10.1300   10.9500   90.0000   96.1110   90.0000     1     1

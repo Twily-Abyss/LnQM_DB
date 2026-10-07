@@ -1,0 +1,27 @@
+@<TRIPOS>MOLECULE
+KIWRAJ
+     7     6     1     0     0
+SMALL
+NO_CHARGES
+****
+Generated from the CSD
+
+@<TRIPOS>ATOM
+     1 Yb1      0.0000   0.0000   0.0000   Yb        1 RES1   0.0000
+     2 B1       0.0000   2.7040   0.0000   B         1 RES1   0.0000
+     3 N1       2.5655   0.0000  -0.0017   N.1       1 RES1   0.0000
+     4 N2       0.0011   0.0000  -2.5785   N.1       1 RES1   0.0000
+     5 B1D      0.0000  -2.7040   0.0000   B         1 RES1   0.0000
+     6 N1D     -2.5655   0.0000   0.0017   N.1       1 RES1   0.0000
+     7 N2D     -0.0011   0.0000   2.5785   N.1       1 RES1   0.0000
+@<TRIPOS>BOND
+     1     1     2   un
+     2     3     1   un
+     3     4     1   un
+     4     5     1   un
+     5     6     1   un
+     6     7     1   un
+@<TRIPOS>SUBSTRUCTURE
+     1 RES1        1 GROUP             0 ****  ****    0  
+@<TRIPOS>CRYSIN
+   15.5110   11.5940   11.6490   90.0000  131.7300   90.0000    12     1

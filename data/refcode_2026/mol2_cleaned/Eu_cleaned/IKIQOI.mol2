@@ -1,0 +1,18 @@
+@<TRIPOS>MOLECULE
+IKIQOI
+     3     0     3     0     0
+SMALL
+USER_CHARGES
+****
+Generated from the CSD - Crystal connectivity not present
+
+@<TRIPOS>ATOM
+     1 Eu1      3.7643   3.7643   3.7643   Eu        1 RES1   2.0000
+     2 Eu3      7.5286   7.5286   7.5286   Eu        2 RES2   2.0000
+     3 C1       0.0000   0.0000   0.0000   C.3       3 RES3   0.0000
+@<TRIPOS>SUBSTRUCTURE
+     1 RES1        1 GROUP             0 ****  ****    0  
+     2 RES2        2 GROUP             0 ****  ****    0  
+     3 RES3        3 GROUP             0 ****  ****    0  
+@<TRIPOS>CRYSIN
+   15.0572   15.0572   15.0572   90.0000   90.0000   90.0000   225     1

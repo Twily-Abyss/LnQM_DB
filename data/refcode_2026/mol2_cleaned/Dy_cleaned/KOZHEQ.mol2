@@ -1,0 +1,27 @@
+@<TRIPOS>MOLECULE
+KOZHEQ
+     7     3     4     0     0
+SMALL
+USER_CHARGES
+****
+Generated from the CSD
+
+@<TRIPOS>ATOM
+     1 Dy1      0.7352   2.0698   0.0000   Dy        1 RES1   3.0000
+     2 Dy2      0.0000   0.0000   2.4309   Dy        2 RES2   3.0000
+     3 C1       2.1297   0.7020   1.7016   C.2       3 RES3  -1.0000
+     4 C3       2.9089   1.4812   0.7293   C.2       3 RES3  -2.0000
+     5 C1       2.1297   0.7020   3.1602   C.3       3 RES3   0.0000
+     6 C1       2.9089   1.4812  -0.7293   C.3       3 RES3   0.0000
+     7 C2       0.0000   0.0000   0.0000   C.3       4 RES4  -3.0000
+@<TRIPOS>BOND
+     1     3     4   un
+     2     3     5    1
+     3     4     6    1
+@<TRIPOS>SUBSTRUCTURE
+     1 RES1        1 GROUP             0 ****  ****    0  
+     2 RES2        2 GROUP             0 ****  ****    0  
+     3 RES3        3 GROUP             0 ****  ****    0  
+     4 RES4        7 GROUP             0 ****  ****    0  
+@<TRIPOS>CRYSIN
+    7.2218    7.2218    4.8618   90.0000   90.0000   90.0000   128     1

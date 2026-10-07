@@ -1,0 +1,34 @@
+@<TRIPOS>MOLECULE
+ICECEY
+    11     0    11     0     0
+SMALL
+NO_CHARGES
+****
+Generated from the CSD - Crystal connectivity not present
+
+@<TRIPOS>ATOM
+     1 Sm2     10.4498   3.4851   3.1118   Sm        1 RES1   0.0000
+     2 Sm3      3.1158  10.4498   3.4807   Sm        2 RES2   0.0000
+     3 Sm4      3.4851  10.2327  10.4928   Sm        3 RES3   0.0000
+     4 Sm5     10.5062   3.4851  10.2196   Sm        4 RES4   0.0000
+     5 Sm6     10.2327  10.5062   3.4807   Sm        5 RES5   0.0000
+     6 Sm7     10.5993  10.3342  10.5519   Sm        6 RES6   0.0000
+     7 Sm8      5.7691   5.7691   5.7617   Sm        7 RES7   0.0000
+     8 Sm9      1.2801   1.2801   5.7617   Sm        8 RES8   0.0000
+     9 Sm11     1.2801   5.7691   1.2785   Sm        9 RES9   0.0000
+    10 Sm14     8.3294  -1.2801   1.2785   Sm       10 RES10   0.0000
+    11 Sm1      3.4851   3.1158  10.4364   Sm       11 RES11   0.0000
+@<TRIPOS>SUBSTRUCTURE
+     1 RES1        1 GROUP             0 ****  ****    0  
+     2 RES2        2 GROUP             0 ****  ****    0  
+     3 RES3        3 GROUP             0 ****  ****    0  
+     4 RES4        4 GROUP             0 ****  ****    0  
+     5 RES5        5 GROUP             0 ****  ****    0  
+     6 RES6        6 GROUP             0 ****  ****    0  
+     7 RES7        7 GROUP             0 ****  ****    0  
+     8 RES8        8 GROUP             0 ****  ****    0  
+     9 RES9        9 GROUP             0 ****  ****    0  
+    10 RES10      10 GROUP             0 ****  ****    0  
+    11 RES11      11 GROUP             0 ****  ****    0  
+@<TRIPOS>CRYSIN
+   28.1970   28.1970   28.1609   90.0000   90.0000   90.0000    61     3

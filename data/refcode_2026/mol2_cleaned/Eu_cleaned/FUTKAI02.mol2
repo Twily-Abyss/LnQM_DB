@@ -1,0 +1,13 @@
+@<TRIPOS>MOLECULE
+FUTKAI02
+     2     0     1     0     0
+SMALL
+USER_CHARGES
+****
+Generated from the CSD - Crystal connectivity not present
+
+@<TRIPOS>ATOM
+     1 Eu1      0.0000   0.0000   0.0000   Eu        1 RES1   2.0000
+     2 C1       0.0000   3.0690   0.0000   C.3       1 RES1   0.0000
+@<TRIPOS>SUBSTRUCTURE
+     1 RES1        1 GROUP             0 ****  ****    0  

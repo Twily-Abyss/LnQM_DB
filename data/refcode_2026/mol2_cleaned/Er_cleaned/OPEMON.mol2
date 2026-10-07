@@ -1,0 +1,35 @@
+@<TRIPOS>MOLECULE
+OPEMON
+    11     2     9     0     0
+SMALL
+USER_CHARGES
+****
+Generated from the CSD
+
+@<TRIPOS>ATOM
+     1 Er1A     0.0000   2.1041   4.4018   Er        1 RES1   3.0000
+     2 Er2A     0.0000   3.6221   1.1910   Er        2 RES2   3.0000
+     3 Er3A     0.0000   0.0000   0.3222   Er        3 RES3   3.0000
+     4 Ru1      1.5345   1.3613   2.2399   Ru.oh     4 RES4   1.0000
+     5 Ru2      1.7327   3.7892   6.2066   Ru.oh     5 RES5   1.0000
+     6 Ru3      1.5598   0.0000   4.7087   Ru.oh     6 RES6   1.0000
+     7 C1       1.8049   1.5148   6.2022   C.2       7 RES7  -2.0000
+     8 C2       1.8049   1.9135   7.5208   C.2       7 RES7  -2.0000
+     9 C3       1.8049   3.3109   2.9666   C.2       8 RES8  -2.0000
+    10 C4       1.8049   4.0376   4.1329   C.2       8 RES8  -2.0000
+    11 C5B      0.0000   0.0000   3.1124   C.3       9 RES9  -4.0000
+@<TRIPOS>BOND
+     1     7     8    2
+     2     9    10    2
+@<TRIPOS>SUBSTRUCTURE
+     1 RES1        1 GROUP             0 ****  ****    0  
+     2 RES2        2 GROUP             0 ****  ****    0  
+     3 RES3        3 GROUP             0 ****  ****    0  
+     4 RES4        4 GROUP             0 ****  ****    0  
+     5 RES5        5 GROUP             0 ****  ****    0  
+     6 RES6        6 GROUP             0 ****  ****    0  
+     7 RES7        7 GROUP             0 ****  ****    0  
+     8 RES8        9 GROUP             0 ****  ****    0  
+     9 RES9       11 GROUP             0 ****  ****    0  
+@<TRIPOS>CRYSIN
+    3.6097   18.6320    7.2890   90.0000   90.0000   90.0000    38     1

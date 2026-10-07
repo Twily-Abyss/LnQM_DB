@@ -1,0 +1,27 @@
+@<TRIPOS>MOLECULE
+FUTFIL
+     7     3     4     0     0
+SMALL
+USER_CHARGES
+****
+Generated from the CSD
+
+@<TRIPOS>ATOM
+     1 Gd1      0.2165   3.3264   4.1094   Gd        1 RES1   2.0000
+     2 Gd2      2.0288   1.5041   1.6127   Gd        2 RES2   3.0000
+     3 C1       0.2652   3.3221   1.4120   C.2       3 RES3  -2.0000
+     4 B1      -0.0154   3.6740   0.0000   B         3 RES3  -1.0000
+     5 C3      -0.2960   4.0259  -1.4120   C.2       3 RES3  -2.0000
+     6 C2       2.0645   1.4738   3.8964   C.2       4 RES4  -2.0000
+     7 B2       2.0484   1.4357   5.3448   B         4 RES4  -1.0000
+@<TRIPOS>BOND
+     1     3     4    2
+     2     4     5    2
+     3     6     7    2
+@<TRIPOS>SUBSTRUCTURE
+     1 RES1        1 GROUP             0 ****  ****    0  
+     2 RES2        2 GROUP             0 ****  ****    0  
+     3 RES3        3 GROUP             0 ****  ****    0  
+     4 RES4        6 GROUP             0 ****  ****    0  
+@<TRIPOS>CRYSIN
+    3.6370    3.6740   11.8500   93.3400   96.7700   90.2400     2     1

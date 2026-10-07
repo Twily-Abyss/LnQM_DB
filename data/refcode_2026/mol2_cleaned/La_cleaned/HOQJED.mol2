@@ -1,0 +1,21 @@
+@<TRIPOS>MOLECULE
+HOQJED
+     4     1     3     0     0
+SMALL
+USER_CHARGES
+****
+Generated from the CSD
+
+@<TRIPOS>ATOM
+     1 Cl1      7.0459  -1.1934   1.6664   Cl        1 RES1  -1.0000
+     2 C1       3.4481   2.6841   3.1468   C.2       2 RES2  -2.0000
+     3 C1F      2.5808   3.5970   3.5187   C.2       2 RES2  -2.0000
+     4 La1      4.7251   0.8343   2.3410   La        3 RES3   3.0000
+@<TRIPOS>BOND
+     1     2     3    2
+@<TRIPOS>SUBSTRUCTURE
+     1 RES1        1 GROUP             0 ****  ****    0  
+     2 RES2        2 GROUP             0 ****  ****    0  
+     3 RES3        4 GROUP             0 ****  ****    0  
+@<TRIPOS>CRYSIN
+   14.7699    4.1874    6.8020   90.0000  101.5000   90.0000    15     1

@@ -1,0 +1,15 @@
+@<TRIPOS>MOLECULE
+ETEPIE
+     4     0     1     0     0
+SMALL
+USER_CHARGES
+****
+Generated from the CSD - Crystal connectivity not present
+
+@<TRIPOS>ATOM
+     1 Eu1      0.0000   2.4398   1.4708   Eu        1 RES1   2.0000
+     2 B3       0.0000   0.0000   0.0000   B         1 RES1  -1.0000
+     3 H2      -2.1129   1.2199   1.4128   H         1 RES1  -1.0000
+     4 H8       0.0000   0.0000   3.7179   H         1 RES1  -1.0000
+@<TRIPOS>SUBSTRUCTURE
+     1 RES1        1 GROUP             0 ****  ****    0  

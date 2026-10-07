@@ -1,0 +1,21 @@
+@<TRIPOS>MOLECULE
+YUZJIM
+     4     3     1     0     0
+SMALL
+NO_CHARGES
+****
+Generated from the CSD
+
+@<TRIPOS>ATOM
+     1 Pt1      1.4513  -0.0019   4.0071   Pt        1 RES1   0.0000
+     2 Yb1     -0.5882   0.2874   1.4765   Yb        1 RES1   0.0000
+     3 P1       2.4747  -1.4953   5.3003   P.3       1 RES1   0.0000
+     4 P2       2.5464   1.3982   5.3999   P.3       1 RES1   0.0000
+@<TRIPOS>BOND
+     1     1     2   un
+     2     3     1   un
+     3     4     1   un
+@<TRIPOS>SUBSTRUCTURE
+     1 RES1        1 GROUP             0 ****  ****    0  
+@<TRIPOS>CRYSIN
+   11.9550   19.4200   19.9260   90.0000   90.0000   90.0000    19     1

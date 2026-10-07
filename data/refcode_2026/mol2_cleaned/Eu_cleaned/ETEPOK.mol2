@@ -1,0 +1,25 @@
+@<TRIPOS>MOLECULE
+ETEPOK
+     6     4     2     0     0
+SMALL
+USER_CHARGES
+****
+Generated from the CSD
+
+@<TRIPOS>ATOM
+     1 Eu1      0.0000   1.9055   2.9801   Eu        1 RES1   2.0000
+     2 B2       1.9615   3.1670   1.0814   B         2 RES2  -1.0000
+     3 H3       1.2974   2.4276   0.5432   H         2 RES2   0.0000
+     4 H4       2.8861   2.6365   1.4592   H         2 RES2   0.0000
+     5 H5       2.2641   3.9909   0.3676   H         2 RES2   0.0000
+     6 H6       1.3985   3.6121   1.9555   H         2 RES2   0.0000
+@<TRIPOS>BOND
+     1     2     3    1
+     2     2     4    1
+     3     2     5    1
+     4     2     6    1
+@<TRIPOS>SUBSTRUCTURE
+     1 RES1        1 GROUP             0 ****  ****    0  
+     2 RES2        2 GROUP             0 ****  ****    0  
+@<TRIPOS>CRYSIN
+    7.0205    7.6221    8.5281   90.0000   90.0000   90.0000    60     4

@@ -1,0 +1,20 @@
+@<TRIPOS>MOLECULE
+IKITAX
+     4     0     4     0     0
+SMALL
+USER_CHARGES
+****
+Generated from the CSD - Crystal connectivity not present
+
+@<TRIPOS>ATOM
+     1 C2       6.8536   5.0450   5.4334   C.3       1 RES1   0.0000
+     2 Sm1      2.6861   9.8478   5.8573   Sm        2 RES2   2.0000
+     3 Sm2      3.8367   5.2973   0.0217   Sm        3 RES3   2.0000
+     4 C1       0.0000   0.0000   0.0000   C.3       4 RES4   0.0000
+@<TRIPOS>SUBSTRUCTURE
+     1 RES1        1 GROUP             0 ****  ****    0  
+     2 RES2        2 GROUP             0 ****  ****    0  
+     3 RES3        3 GROUP             0 ****  ****    0  
+     4 RES4        4 GROUP             0 ****  ****    0  
+@<TRIPOS>CRYSIN
+   14.8800   10.0900   10.9300   90.0000   96.1600   90.0000     3     1

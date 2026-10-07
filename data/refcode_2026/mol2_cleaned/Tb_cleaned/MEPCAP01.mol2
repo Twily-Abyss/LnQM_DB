@@ -1,0 +1,16 @@
+@<TRIPOS>MOLECULE
+MEPCAP01
+     2     0     2     0     0
+SMALL
+USER_CHARGES
+****
+Generated from the CSD - Crystal connectivity not present
+
+@<TRIPOS>ATOM
+     1 Tb1      0.0000   0.0000   0.0000   Tb        1 RES1   3.0000
+     2 K1       0.0000   0.0000   6.8342   K         2 RES2   1.0000
+@<TRIPOS>SUBSTRUCTURE
+     1 RES1        1 GROUP             0 ****  ****    0  
+     2 RES2        2 GROUP             0 ****  ****    0  
+@<TRIPOS>CRYSIN
+   13.6684   13.6684   13.6684   90.0000   90.0000   90.0000   225     1
